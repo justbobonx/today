@@ -1,4 +1,233 @@
 {
+ "2026-11-28": {
+  "date": "Saturday Nov 28, 2026",
+  "intro": "Good morning. A crisp, sunny Saturday has settled over the Miami Valley, the last bright one before the rain returns. It is the main event of Rivalry Week: Michigan visits No. 21 Ohio State at noon for The Game, USC and UCLA meet at the Rose Bowl in the afternoon, and the Iron Bowl closes the night in Tuscaloosa.\n\nWall Street is resting after its best week in more than a year.",
+  "items": [
+   {
+    "title": "First, the weather, one fine day before Sunday's soaking.",
+    "text": "**Tipp City** gets the pick of the weekend today, mostly sunny with a southwest breeze. Sunday's rain is a sure thing, a quarter to half an inch, with gusty winds behind it Sunday night, and Monday turns noticeably colder.\n\n**The Thanksgiving storm** that soaked the East Coast is drifting toward Canada, still dragging rain and snow across New England and parts of the Tennessee Valley as crews restore power. Out West, heavy mountain snow is building over Montana, Wyoming and Colorado, up to 18 inches in places.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "Thanksgiving storm",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6055681/thanksgiving-storm-slowly-moves-toward-canada-bringing-rain-and-snow"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "46° / 34°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Sunday",
+      "align": "center",
+      "lines": [
+       "49° / 33°",
+       "Rain"
+      ]
+     },
+     {
+      "title": "Monday",
+      "align": "center",
+      "lines": [
+       "39° / 23°",
+       "Partly sunny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are closed for the weekend, after the best week in more than a year.",
+    "text": "**Wall Street** is closed until Monday. Friday's half day finished what Monday started: the oversold AI and chip names came roaring back, with Micron, Marvell and Sandisk among the leaders, and the S&P 500 posted its biggest weekly gain since April 2025. The bounce did little to repair November, still on track to be the worst since 2008 for the S&P 500 and Nasdaq, and traders remain almost fully priced for a Fed rate hike in December. Monday closes out the month.\n\n**The Muskonomy** finished the week strong. SpaceX climbed on Musk's pledge of a yearly share for every child in America, and Tesla rallied alongside it as the merger talk simmers. This morning Norway's sovereign wealth fund said it will vote against Musk's 2025 pay package at Tesla's Dec. 3 annual meeting, while still backing his reelection to the board.",
+    "links": [
+     {
+      "text": "Weekly rally",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     },
+     {
+      "text": "SpaceX share pledge",
+      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
+     },
+     {
+      "text": "Norway fund vote",
+      "url": "https://www.investing.com/news/company-news/norways-wealth-fund-to-vote-against-musks-tesla-pay-package-again-5054280"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "align": "center",
+      "lines": [
+       "7,297.49",
+       "+1.6% Fri",
+       "+5.6% week"
+      ]
+     },
+     {
+      "title": "Nasdaq",
+      "align": "center",
+      "lines": [
+       "24,129.50",
+       "+2.3% Fri",
+       "+6.7% week"
+      ]
+     },
+     {
+      "title": "Musk closes Fri",
+      "align": "left",
+      "lines": [
+       "TSLA $400.00 +5.2%",
+       "SPCX $133.59 +4.8%"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, Republicans test their independence.",
+    "text": "**Senate Republicans** are showing a new willingness to break with President Trump after the midterm drubbing, Axios reports. The flashpoints are the White House push to carve CBD products out of the coming ban on hemp-derived THC, which Sen. Tom Cotton warned could threaten the whole spending bill, and the president's role in Jensen Huang's return to Nvidia, which drew Republican promises of investigation. Majority Leader John Thune also signaled more distance on Iran.\n\n**The lame-duck session** still has the administration's request for $50 billion in FAA air traffic control money on its plate, and members of both parties have stayed skeptical since Transportation Secretary Sean Duffy's contentious pitch after the nationwide ground stop.",
+    "links": [
+     {
+      "text": "GOP finds its voice",
+      "url": "https://www.axios.com/2026/11/28/senate-republicans-trump-defiance-hemp-jensen-huang"
+     },
+     {
+      "text": "FAA funding fight",
+      "url": "https://www.nbcnews.com/politics/congress/sean-duffys-50-billion-demand-groundstop-fixes-congress-skepitcal-rcna609844"
+     }
+    ]
+   },
+   {
+    "title": "Sports, with The Game at noon and a full Rivalry Week Saturday behind it.",
+    "text": "**Ohio State**, No. 21 in the playoff rankings, hosts Michigan at noon on Fox. Freshman Luke Fahey starts again with Julian Sayin still sidelined by a fractured throwing elbow, and cornerbacks Jay Timmons and Jermaine Mathews Jr. are game-time decisions. Michigan's Bryce Underwood is cleared to play through a hamstring injury, which Fox's Jenny Taft confirmed this morning.\n\n**USC and No. 9 UCLA** meet at the Rose Bowl at 3:30 on CBS, with the Big Ten title race and a playoff bid riding on it. UCLA quarterback Ty Dieffenbach is a game-time decision with the hip injury that got him carted off last week; if he sits, the Bruins could turn to a freshman making his first start.\n\n**The rest of the slate** is stacked. No. 4 Notre Dame visits Syracuse at noon on ABC, No. 1 Georgia hosts Georgia Tech at 3:30 on ABC, College GameDay is in Winston-Salem for Duke at No. 8 Wake Forest, and No. 6 Alabama closes the night against Auburn in the Iron Bowl on ABC.\n\n**Sunday's NFL slate** is heavy on backups. Mac Jones starts for the 49ers against Seattle with Brock Purdy ruled out, and the Patriots and Chargers meet with Tommy DeVito and DJ Uiagalelei under center, after Drake Maye's fractured fibula and Justin Herbert's concussion. The Raiders visit Cleveland for Sunday Night Football at 8:20 on NBC.",
+    "links": [
+     {
+      "text": "The Game injury report",
+      "url": "https://www.elevenwarriors.com/ohio-state-football/2026/11/165755/the-game-injury-report-jay-timmons-questionable-christian-alliegro-out-for-ohio-state-bryce-underwood-among-eight-key-players-questionable-for-michigan"
+     },
+     {
+      "text": "Underwood and Dieffenbach",
+      "url": "https://www.si.com/fannation/college/cfb-hq/news/bryce-underwood-ty-dieffenbach-injury-updates-emerge-before-week-13-games"
+     },
+     {
+      "text": "Rivalry Week on ESPN",
+      "url": "https://espnpressroom.com/press-release/rivalry-week-takes-over-espn-16-cfp-top-25-teams-including-seven-of-the-top-10-headline-a-stacked-five-day-slate/"
+     },
+     {
+      "text": "Patriots and Chargers backups",
+      "url": "https://apnews.com/article/patriots-chargers-preview-68bd35647635b76a0e3c9d4075b43fcf"
+     },
+     {
+      "text": "Raiders at Browns",
+      "url": "https://www.nbcsports.com/nfl/news/how-to-watch-las-vegas-raiders-vs-cleveland-browns-tv-live-stream-info-kickoff-time-for-sunday"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Sat 12:00 ET · Fox",
+      "align": "left",
+      "lines": [
+       "MICH Wolverines",
+       "(6-5) o36.5",
+       "21 OSU Buckeyes",
+       "(7-4) -10"
+      ]
+     },
+     {
+      "title": "Sat 3:30 ET · CBS",
+      "align": "left",
+      "lines": [
+       "15 USC Trojans",
+       "(8-3) o45.5",
+       "9 UCLA Bruins",
+       "(10-1) +6.5"
+      ]
+     },
+     {
+      "title": "Sat 7:30 ET · ABC",
+      "align": "left",
+      "lines": [
+       "AUB Tigers",
+       "(7-4) o49.5",
+       "6 ALA Crimson Tide",
+       "(9-2) -14.5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Haymitch carves the turkey.",
+    "text": "**The Hunger Games: Sunrise on the Reaping** posted the franchise's second-best Thanksgiving Day, behind only Catching Fire, and has already passed the lifetime total of The Ballad of Songbirds & Snakes. Focker In-Law runs second, and Disney's Hexed is having a soft holiday in third.\n\n**Not Alone**, Illumination's alien rom-com with Timothée Chalamet and Selena Gomez, crashed the Macy's parade with a Thanksgiving teaser starring its three tiny aliens. It opens Apr. 16, 2027.\n\n**Mobile Suit Gundam SEED Freedom Zero** dropped its main trailer ahead of its February 2027 theatrical release.\n\nTheaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
+    "links": [
+     {
+      "text": "Thanksgiving box office",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+     },
+     {
+      "text": "Not Alone teaser",
+      "url": "https://www.polygon.com/not-alone-illumination-new-thanksgiving-teaser/"
+     },
+     {
+      "text": "Gundam SEED Freedom Zero",
+      "url": "https://en.gundam-official.com/seed/freedom/news/item.php?id=jj9nzqnw5973m5w1yypl6hn6"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thanksgiving Day",
+      "align": "left",
+      "lines": [
+       "Hunger Games\n$11.6M",
+       "Focker In-Law\n$7.7M",
+       "Hexed\n$4.5M"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, the holiday pours are lined up.",
+    "text": "Johnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**"
+   },
+   {
+    "title": "From the science desk, particles that shouldn't exist, a drumming mole rat and a plant that makes chemo.",
+    "text": "**Paraparticles**, a third class of quantum particle beyond bosons and fermions that physicists theorized in the 1950s and then largely dismissed, have been seen emerging in a quantum simulator at MIT. The team paired 16 superconducting qubits into ladder rungs, and each rung behaved like a paraparticle: they swapped them, crashed them together and checked how they pile up. Kaden Hazzard at Rice, whose 2025 math reopened the question, says the system obeys exactly the equations a paraparticle should, and one outside physicist suspects it may be impossible to reproduce faithfully on a conventional computer.\n\n**Blind mole rats** live alone in their tunnels and warn off neighbors by banging their heads against the walls. A Weizmann Institute and Tel Aviv University team ringed an underground enclosure with more than 30 vibration recorders and found the drumming is aimed: strongest toward the intruder, harder when the intruder is of the opposite sex, and each animal has its own signature beat.\n\n**Paclitaxel**, the chemotherapy drug sold as Taxol, has been produced by an engineered relative of tobacco in a proof-of-concept study, a step toward growing the drug more sustainably.",
+    "links": [
+     {
+      "text": "Paraparticles",
+      "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/"
+     },
+     {
+      "text": "Mole rat drumming",
+      "url": "https://www.weizmann.ac.il/pages/news/brain-behavior/knock-knock-whos-there"
+     },
+     {
+      "text": "Plant-made Taxol",
+      "url": "https://www.nature.com/articles/d41586-026-03801-w"
+     }
+    ]
+   },
+   {
+    "title": "Supper, circa 1626.",
+    "text": "Here is a dinner that might suit you. **Northern Spy**, a restaurant in Canton, Massachusetts, set inside a former copper mill once owned by Paul Revere, has chef and food historian Marc Sheehan cooking with Pilgrim-era technique: duck legs roasted over an open wood fire, beans simmered in 12-hour stretches, Boston brown bread steaming on the counter. It began as a 250th-anniversary dinner series with historians at the table, and Wampanoag educator Alyssa Harris built menus from Indigenous ingredients, like fire-roasted, sage-stuffed quail and venison with sunchokes and hominy. Sheehan says he is tricking people into a history lecture by giving them dinner.",
+    "links": [
+     {
+      "text": "Cooking like 1626",
+      "url": "https://www.foodandwine.com/marc-sheehan-northern-spy-new-england-culinary-history-12275204"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "I asked a Buckeye fan and a Wolverine fan to describe each other objectively, so that I could average the results. The output contained no printable characters. I have rounded it to \"that team up north.\""
+   }
+  ]
+ },
  "2026-11-27": {
   "date": "Friday Nov 27, 2026",
   "intro": "Good morning. It is Black Friday, and the Miami Valley is greeting the shoppers with a cold drizzle, so the couch remains a strategically sound position. Ohio and Toledo kick off at noon in Athens with a trip to the MAC title game on the line, the Broncos visit Pittsburgh at 3:00 in a Steelers locker room still settling after the Rodgers affair, and Wall Street works a half day that ends at 1:00.\n\nThe early mood on the trading floor is cheerful. Tech is bouncing back hard after a punishing week.",
@@ -1452,244 +1681,6 @@
    {
     "title": "And finally,",
     "text": "Researchers released meerkats far from home, and nearly all of them walked straight back. I ran the same experiment with a single sock from the dryer. It has been gone for 3 years, and I believe it is navigating by a mental map formed in a different dimension."
-   }
-  ]
- },
- "2026-11-21": {
-  "date": "Saturday Nov 21, 2026",
-  "intro": "Good morning, and happy Saturday. It is a full college football day, with No. 4 UCLA able to clinch a Big Ten title game berth in Ann Arbor and No. 1 Georgia under the lights in Columbia. Thanksgiving is five days out.\n\nOn Wall Street, the week ended about as badly as it began, and the scoreboard is in the market section.",
-  "items": [
-   {
-    "title": "First, the weather, one more warm day before the cold walks in.",
-    "text": "**Tipp City** gets another sunny, unseasonably mild afternoon, and Sunday holds on until a quick band of evening rain. Behind it, the cold front finally lands and Monday feels like late November again.\n\n**The East Coast storm** has already brought record rainfall to parts of Florida and is now spreading soaking rain into Georgia and the Carolinas. It rides up toward New York, Philadelphia and Boston Sunday night into Monday, with coastal flooding helped along by Tuesday's full-moon tides. The odds it becomes Subtropical Storm Kyle keep falling, and forecasters are already eyeing a second, possibly stronger coastal storm for Wednesday into Thanksgiving Day.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "East Coast storm",
-      "url": "https://weather.com/2026/11/21/forecast/regional/east-coast-storm-coastal-flooding-winds-rain-kyle"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "67° / 41°",
-       "Sunny"
-      ]
-     },
-     {
-      "title": "Sunday",
-      "align": "center",
-      "lines": [
-       "66° / 42°",
-       "Mostly sunny,\nrain at night"
-      ]
-     },
-     {
-      "title": "Monday",
-      "align": "center",
-      "lines": [
-       "49° / 30°",
-       "Sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed, after the roughest week in years.",
-    "text": "**Stocks** are closed for the weekend, and Friday was the worst day of a brutal week. The AI selloff spread to nearly everything, the S&P 500 stretched its losing streak to seven sessions, its longest since February 2020, and both the S&P and the Dow closed in correction territory, 10% off their records. The Nasdaq erased its gain for 2026, the Nasdaq-100 touched bear-market territory during the day, and the VIX fear gauge climbed above 30 for the first time since March. For the week, the Dow had its worst showing since March 2020 and the S&P its worst since the tariff shock of April 2025. Treasury yields fell hard as money ran for safety.\n\n**Anthropic** gave back most of its first-day gain on Friday and finished only a little above its $83 offer price. Part of the pressure is supply: its insider lockup was front-loaded, letting a large block of insider shares trade right away, and the underwriters also exercised their option for extra shares.\n\n**The Muskonomy** fell harder than the market. SpaceX slipped back below its $135 IPO price, weighed down by worries over the $32 billion in bonds it sold Thursday to buy AI chips, at yields above 8%. Tesla dropped despite an HSBC upgrade to hold, whose analyst values the stock at $507 a share in a SpaceX takeover but only $212 on its own. Both companies have special committees exploring a deal, with no terms yet.\n\n**Next week** is short. Markets close Thursday for Thanksgiving and at 1:00 PM on Friday. Dell, HP, Workday and Best Buy report Tuesday, and Wednesday brings the October PCE inflation report, the Fed's last inflation read before its Dec. 9 meeting, where a rate hike is now widely expected.",
-    "links": [
-     {
-      "text": "Friday's close",
-      "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Anthropic and SpaceX",
-      "url": "https://www.morningstar.com/news/marketwatch/20261120186/spacexs-stock-falls-back-below-its-ipo-price-and-anthropics-could-be-next"
-     },
-     {
-      "text": "HSBC on Tesla",
-      "url": "https://www.tikr.com/blog/tesla-sinks-8-spacex-down-7-rivian-down-8-as-ai-sell-off-swamps-hsbc-upgrade"
-     },
-     {
-      "text": "Week ahead",
-      "url": "https://www.cnbc.com/2026/11/20/stock-market-next-week-outlook-for-nov-23-27-2026.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "align": "center",
-      "lines": [
-       "6,910.39",
-       "-3.7% Fri",
-       "-8.6% week"
-      ]
-     },
-     {
-      "title": "Nasdaq",
-      "align": "center",
-      "lines": [
-       "22,617.73",
-       "-5.3% Fri",
-       "-10.0% week"
-      ]
-     },
-     {
-      "title": "Muskonomy",
-      "align": "left",
-      "lines": [
-       "TSLA $345.82\n-7.6% Fri",
-       "SPCX $127.79\n-7.7% Fri"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a fight over who can talk to Congress.",
-    "text": "**President Trump** signed an executive order late Friday requiring federal contractors and their subcontractors to notify the White House before answering any congressional request about their government work, and to withhold anything the administration deems privileged. Companies that do not comply risk losing contracts or being barred from future ones. It follows a White House counsel directive this week requiring agencies to approve employee testimony, and it sets up a court fight ahead of Democrats taking both chambers on Jan. 3.\n\n**Democrats** are preparing to roll out a first-100-days agenda in early December, once their Senate leadership race is settled. Early bills are expected to limit the president's war powers on Iran, reverse Medicaid and SNAP cuts and ban stock trading by members of Congress. Lawmakers leave town today for Thanksgiving, with a few House races still uncalled.",
-    "links": [
-     {
-      "text": "Contractor order",
-      "url": "https://www.cnbc.com/2026/11/21/trump-orders-federal-contractors-to-notify-white-house-before-giving-congress-information.html"
-     },
-     {
-      "text": "Executive order text",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/"
-     },
-     {
-      "text": "Democratic agenda",
-      "url": "https://www.investing.com/news/politics-news/democrats-won-big-in-the-midterms-so-now-what-5043382"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a stacked Saturday and a quarterback shuffle.",
-    "text": "**College football's** penultimate regular-season Saturday has playoff stakes all day. No. 10 BYU opens at Kansas at noon on ABC. At 3:30, No. 9 Tennessee hosts LSU on ABC needing to win out for a playoff spot, with the Tigers favored on the road, while No. 12 Texas Tech visits Baylor on FOX with its Big 12 title-game hopes on the line. SMU visits No. 6 Notre Dame at 7:30 on NBC, and unbeaten No. 2 Utah closes the night at TCU at 9:00 on FOX.\n\n**Around the NFL**, the Colts waived Daniel Jones and named Anthony Richardson their starter. Drake Maye's injury turns out to be a fractured right fibula; he will not need surgery, but ESPN reports he may not return this season, and A.J. Brown is expected to miss several weeks. Puka Nacua had surgery and is likely done for the year. Kyler Murray is out for Minnesota against San Francisco, and the 49ers decide on Mike Evans today.\n\n**Baseball's** non-tender deadline passed Friday. The Dodgers traded for Royce Lewis, sending Bobby Miller and a catching prospect to Minnesota, and Detroit locked up starter Troy Melton for six years. The Mets' opening offer to Tarik Skubal was reportedly 9 years and nearly $400 million. The **Reds** tendered all 11 of their arbitration-eligible players and added first baseman Carter Graham to the 40-man roster to protect him from the Rule 5 draft.",
-    "links": [
-     {
-      "text": "Week 12 previews",
-      "url": "https://www.pff.com/news/college-football-week-12-preview-and-predictions-for-the-five-biggest-games"
-     },
-     {
-      "text": "NFL Friday roundup",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-nov-20"
-     },
-     {
-      "text": "Lewis trade and Melton",
-      "url": "https://www.mlbtraderumors.com/2026/11/the-opener-lewis-miller-melton-loaisiga.html"
-     },
-     {
-      "text": "Skubal offer",
-      "url": "https://www.sportsnet.ca/mlb/article/report-mets-first-offer-to-skubal-was-for-nine-years-400m/"
-     },
-     {
-      "text": "Reds tenders",
-      "url": "https://www.mlb.com/reds/news/reds-decisions-at-2026-non-tender-deadline"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sat 12:00 ET · FOX",
-      "align": "left",
-      "lines": [
-       "14 OSU Buckeyes",
-       "(7-3) o41.5",
-       "NEB Cornhuskers",
-       "(6-4) +3.5"
-      ]
-     },
-     {
-      "title": "Sat 3:30 ET · CBS",
-      "align": "left",
-      "lines": [
-       "4 UCLA Bruins",
-       "(10-0) o36.5",
-       "MICH Wolverines",
-       "(5-5) +3.5"
-      ]
-     },
-     {
-      "title": "Sat 7:30 ET · ABC",
-      "align": "left",
-      "lines": [
-       "1 UGA Bulldogs",
-       "(9-1) o51.5",
-       "21 SC Gamecocks",
-       "(6-4) +14.5"
-      ]
-     },
-     {
-      "title": "Sat 9:00 ET · FOX",
-      "align": "left",
-      "lines": [
-       "2 UTAH Utes",
-       "(10-0) o46.5",
-       "TCU Horned Frogs",
-       "(5-5) +8.5"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the Reaping lands big.",
-    "text": "**The Hunger Games: Sunrise on the Reaping** is tracking toward the fourth-best opening in the franchise, and could climb to third if it holds up through the weekend. That would be well over double the opening of the last prequel, Ballad of Songbirds & Snakes, a rebound Deadline calls unheard of for a sixth film. Overseas could add close to as much again.\n\nIMAX · The Further Mis-Adventures of Cliff Booth · opens Wed Nov 25\n\nPrime Video · Blade Runner 2099 premieres · Wed Nov 25\n\nTheaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Reaping box office",
-      "url": "https://deadline.com/2026/11/box-office-hunger-games-sunrise-on-the-reaping-1237229925/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Reaping",
-      "align": "left",
-      "lines": [
-       "Friday $51M\nwith previews",
-       "Weekend est.\n$110M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, three holiday dates still on the books.",
-    "text": "Troy-Hayner Cultural Center, Troy · Golden Glow · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 12:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM"
-   },
-   {
-    "title": "From the science desk, a sprinting soft robot, an egg-peeling snake and a monkey on a bridge.",
-    "text": "**A six-legged soft robot** from UC San Diego is the fastest ever built from soft materials, and it has no electronics at all. It is 3D-printed in one piece from a single material and runs on compressed air, routed through internal chambers and valves borrowed from the design of the compound steam engine: the air works twice, first driving the valves at high pressure, then the legs at low pressure. The result is more than 100 times faster than the team's 2022 version. It runs on sand, gravel, mulch and concrete, goes down stairs, swims and keeps working underwater.\n\n**The white-throated egg-eater**, a new snake from the forests near Ethiopia's Bale Mountains, is about as thick as a knitting needle and lives entirely on tiny bird eggs. Like its relatives, it swallows an egg whole, slices the shell with spines of its backbone that project into its throat, squeezes out the contents and spits out the shell. It was nearly mistaken for a look-alike species until researchers noticed its white throat and a blue shimmer between its scales, and three more new egg-eaters are waiting to be described.\n\n**A new howler monkey**, Alouatta matogrossensis, turned up on a camera trap at the end of a rope bridge built to help tree-dwellers cross roads in the southern Amazon, shortly after the species was described. It had been filed for years under a more common howler until genetic work split it out, and it may have been isolated between rivers and savanna for about 500,000 years. Its home is one of the most heavily deforested stretches of Brazil, so the bridges may matter more than anyone planned.",
-    "links": [
-     {
-      "text": "Soft robot",
-      "url": "https://today.ucsd.edu/story/the-fastest-soft-robot-ever-built-doesnt-need-electronics-to-function"
-     },
-     {
-      "text": "Egg-eating snake",
-      "url": "https://www.popsci.com/environment/egg-eating-snake-discovered-ethiopia/"
-     },
-     {
-      "text": "Rope-bridge howler",
-      "url": "https://nautil.us/a-rope-bridge-camera-just-discovered-a-new-species-of-howler-monkey-1286866"
-     }
-    ]
-   },
-   {
-    "title": "On this day, the first people to fly free.",
-    "text": "**Jean-François Pilâtre de Rozier** and the Marquis d'Arlandes lifted off from the grounds of the Château de la Muette outside Paris on Nov. 21, 1783, in a Montgolfier hot-air balloon, the first untethered human flight. The science teacher and his passenger rose about 3,000 feet over Paris and drifted roughly 5.6 miles in 25 minutes before coming down outside the city walls on the Butte-aux-Cailles.",
-    "links": [
-     {
-      "text": "The first balloon flight",
-      "url": "https://www.museumofflight.org/exhibits-and-events/exhibits/montgolfier-brothers-balloon"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "I tried to inflate a hot-air balloon using this week's market commentary. It rose quickly, then fell 8.6%. I am told this is not how balloons are supposed to work."
    }
   ]
  }
