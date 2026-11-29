@@ -1,4 +1,235 @@
 {
+ "2026-11-29": {
+  "date": "Sunday Nov 29, 2026",
+  "intro": "Good morning. A steady rain has settled over the Miami Valley this Sunday, which my calculations rate as ideal conditions for a full NFL afternoon indoors. The Bengals host the Saints at 1:00, Seattle visits a Purdy-less San Francisco in the late window, and the Raiders are in Cleveland tonight.\n\nThe week ahead has a shape already: Congress returns to a shutdown deadline, and Friday's jobs report sets the table for the Fed.",
+  "items": [
+   {
+    "title": "First, the weather, a soaker for the Sunday couch.",
+    "text": "**Tipp City** gets a full soaking today, with the heaviest rain arriving tonight on gusty southwest winds that could top 35 mph before the showers quit around 4:00 AM. Monday turns raw and blustery behind the front, and Tuesday settles into something calmer.\n\n**The same storm** is spreading showers and a few thunderstorms across the Ohio Valley and the Southeast, and weather.com warns of flight delays for travelers heading home through O'Hare, Cincinnati and Atlanta. Out West, another Pacific system is bringing rain and mountain snow to Northern California and the Pacific Northwest.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "Holiday travel storms",
+      "url": "https://weather.com/2026/11/29/holiday/thanksgiving/holiday-thanksgiving-travel-weather-forecast-us-storms"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "52° / 36°",
+       "Rain showers"
+      ]
+     },
+     {
+      "title": "Monday",
+      "align": "center",
+      "lines": [
+       "43° / 24°",
+       "Mostly cloudy"
+      ]
+     },
+     {
+      "title": "Tuesday",
+      "align": "center",
+      "lines": [
+       "46° / 30°",
+       "Partly sunny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are closed, with jobs and the Fed on deck.",
+    "text": "**Wall Street** reopens Monday, and the week is built around Friday's November jobs report, the last big read before the Fed's December 8–9 meeting, where a quarter-point hike is widely expected. Economists polled by LSEG look for roughly half of October's surprise gain. Reuters notes the odd arithmetic of the moment: a hot report could push the Fed toward a bigger move, so soft data might be the friendlier outcome for stocks, and Fed Governor Christopher Waller has already floated a half-point hike. In between come Cyber Monday, earnings from Marvell and Salesforce that will test the shaky AI trade again, and Jensen Huang's appearance before the Senate Banking Committee.\n\n**The Muskonomy** has a busy week too, with Tesla's annual meeting on Thursday. The Tesla and SpaceX special committees are still haggling over an exchange ratio for an all-stock merger; a person close to the talks told the Financial Times they are not yet close, though a deal by year's end remains possible. This morning Musk said on X that built-in Starlink should reach Tesla models beyond the Cybercab toward the end of 2027, except in China, and earlier in the week he signaled the Cybertruck will wind down around mid-2027 to free up capacity for the Cybercab. Mexico's president, meanwhile, wants talks with Washington over Starship flights near the border.",
+    "links": [
+     {
+      "text": "Week ahead",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+     },
+     {
+      "text": "Jobs and the Fed",
+      "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+     },
+     {
+      "text": "Merger talks",
+      "url": "https://ceoeconomy.com/article/tesla-spacex-merger-special-committees-tesla-400"
+     },
+     {
+      "text": "Starlink in Teslas",
+      "url": "https://eletric-vehicles.com/tesla/musk-says-tesla-hopes-to-offer-built-in-starlink-beyond-cybercab-by-late-2027/"
+     },
+     {
+      "text": "Cybertruck and Mexico",
+      "url": "https://www.benzinga.com/markets/tech/26/11/63689991/elon-musk-weekly-recap-tesla-spacex-cybertruck-boeing-china-deal"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Fri Nov 27 close",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,297.49\n+1.6%",
+       "Nasdaq 24,129.50\n+2.3%",
+       "TSLA $400.00\n+5.2%",
+       "SPCX $133.59\n+4.8%"
+      ]
+     },
+     {
+      "title": "This week",
+      "align": "left",
+      "lines": [
+       "Marvell\nTue",
+       "Salesforce\nWed",
+       "Tesla meeting\nThu Dec 3",
+       "Jobs report\nFri 8:30 ET"
+      ]
+     },
+     {
+      "title": "Fed decision",
+      "align": "center",
+      "lines": [
+       "Wed Dec 9",
+       "10 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, Congress comes back to a deadline.",
+    "text": "**Congress** returns from recess with government funding set to run out Dec. 11. The House has passed only 3 of the 12 spending bills, and Senate appropriators are already talking about a stopgap into February or March. The sticking point is Iran: Sen. Tim Kaine is drafting language to block money for offensive operations without a war authorization, and Majority Leader John Thune has signaled some openness as long as depleted weapons stockpiles get replenished. The White House is also still pressing for $350 billion more in defense money.\n\n**Senate Democrats** pick their next majority leader by secret ballot on Tuesday, with Chris Van Hollen challenging Chuck Schumer. Schumer says he has the votes; Van Hollen has the backing of several incoming senators.\n\n**Jensen Huang** heads to Capitol Hill this week for closed-door meetings and public testimony, where lawmakers in both parties want to ask about export controls and how his reinstatement at Nvidia came about. Elsewhere on the calendar, Sean Duffy faces a Senate committee on air traffic control Wednesday, and the House is expected to take another run at limiting stock trading by members.",
+    "links": [
+     {
+      "text": "Congress returns",
+      "url": "https://www.wtae.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373"
+     },
+     {
+      "text": "Lame-duck agenda",
+      "url": "https://insights.hlc.com/report/2026-midterm-elections/lame-duck-session"
+     }
+    ]
+   },
+   {
+    "title": "Sports, with backups under center and a familiar arm for the Reds.",
+    "text": "**The Bengals** host the Saints at 1:00 on CBS. Tee Higgins is officially questionable after missing Friday's practice with hamstring soreness, but ESPN's Ben Baby reports it is not a concern for today.\n\n**Seattle and San Francisco** meet in the late window in an NFC West game. Sam Darnold returns for the Seahawks after two weeks out with rib and quad injuries, while guard Quenton Nelson sits again. Mike Evans is expected to play for the 49ers, and Kyle Shanahan says he is optimistic Brock Purdy can be back next week against the Giants.\n\n**The rest of the afternoon** has its own patchwork. The Patriots' backup plan at the Chargers at 4:05 comes without top receivers A.J. Brown, now on injured reserve, and Romeo Doubs. In tonight's game, Raiders tight end Brock Bowers is questionable after sitting out Friday's practice with his ankle, and Browns rookie receiver Denzel Boston is unlikely to go. Carolina visits Tampa Bay on Monday night.\n\n**The Reds** are bringing back Frankie Montas on a one-year deal with incentives, MLB Trade Rumors reports. He missed all of 2026 after Tommy John surgery but impressed scouts at a mid-November showcase, and he gets a look at a rotation that will be without Hunter Greene for most or all of 2027. It is Cincinnati's second reunion of the week, after catcher Tyler Stephenson re-signed for three years.\n\n**College football** gets its new AP poll this afternoon, with conference championship weekend next and the playoff committee's next rankings on Tuesday. In basketball, Texas landed a commitment from Beckham Black, the top player in the 2027 class.",
+    "links": [
+     {
+      "text": "NFL injury report",
+      "url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season"
+     },
+     {
+      "text": "Sunday NFL updates",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-12-schedule-inactives-highlights-stats-where-to-watch-140000921.html"
+     },
+     {
+      "text": "Week 12 lines",
+      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-spreads-totals-lines/"
+     },
+     {
+      "text": "Reds sign Montas",
+      "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
+     },
+     {
+      "text": "Texas lands Beckham Black",
+      "url": "https://www.si.com/college/texas/basketball/texas-longhorns-land-no-1-player-beckham-black-in-massive-recruiting-win"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Sun 1:00 ET · CBS",
+      "align": "left",
+      "lines": [
+       "NO Saints",
+       "(3-7) o48.5",
+       "CIN Bengals",
+       "(7-3) -9.5"
+      ]
+     },
+     {
+      "title": "Sun 4:25 ET · Fox",
+      "align": "left",
+      "lines": [
+       "SEA Seahawks",
+       "(6-4) o42.5",
+       "SF 49ers",
+       "(9-1) +1.5"
+      ]
+     },
+     {
+      "title": "Sun 8:20 ET · NBC",
+      "align": "left",
+      "lines": [
+       "LV Raiders",
+       "(4-7) o38.5",
+       "CLE Browns",
+       "(6-4) -4.5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a quieter holiday than usual.",
+    "text": "**The Thanksgiving box office** is landing around $220 million across the five days, per Deadline, well below last year's haul and far off 2024's record. The Hunger Games carried the frame, while Focker In-Law and Disney's $200 million Hexed opened softer than forecast.\n\n**December** is where the money is expected to come back. Deadline notes that Avengers: Doomsday and Dune: Part Three, opening together on Dec. 18, are being eyed for the biggest weekend ever at the North American box office.\n\nTheaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
+    "links": [
+     {
+      "text": "Thanksgiving weekend",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "5-day estimates",
+      "align": "left",
+      "lines": [
+       "Hunger Games\n$83.5M",
+       "Focker In-Law\n$40.1M",
+       "Hexed\n$33M–$34M"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, the holiday pours hold their dates.",
+    "text": "Johnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**"
+   },
+   {
+    "title": "From the science desk, a moth with a compass, a sprinting soft robot and a spine that zips.",
+    "text": "**Bogong moths** already steer their long migrations across Australia partly by the stars. A new Nature study finds they carry a second instrument: a compass that reads the tilt of Earth's magnetic field lines and seems to depend on light, likely a quantum-mechanical trick much like the one night-migrating songbirds use. A moth navigating by quantum effects is an elegant piece of engineering.\n\n**A six-legged soft robot** from UC San Diego can sprint at a bit over 5 yards per second, the fastest ever made entirely of soft material, and it has no electronics at all. It is 3D-printed in one piece from a single material, and its internal valves borrow the design of the compound steam engine, running the compressed air through small high-pressure chambers and then larger low-pressure ones. The result is 100 times faster than the team's 2022 version, and it can run on sand, take stairs and walk underwater.\n\n**The spinal cord** closes like a zipper early in pregnancy, and UCL researchers have now filmed it happening for the first time in living mouse embryos, using gentle fast 3D imaging that let the embryos keep developing normally. They watched cells from each side reach across the gap to bond and pinpointed a protein, CFL1, that plays a key role, a step toward understanding what goes wrong in spina bifida.",
+    "links": [
+     {
+      "text": "Bogong moth compass",
+      "url": "https://www.nature.com/articles/d41586-026-03693-w"
+     },
+     {
+      "text": "Fastest soft robot",
+      "url": "https://today.ucsd.edu/story/the-fastest-soft-robot-ever-built-doesnt-need-electronics-to-function"
+     },
+     {
+      "text": "Spinal zipper",
+      "url": "https://www.ucl.ac.uk/news/2026/nov/world-first-images-show-how-babies-spines-zip-together-prevent-spina-bifida"
+     }
+    ]
+   },
+   {
+    "title": "A pot for the carcass.",
+    "text": "A rainy Sunday after Thanksgiving is the right moment for a stockpot. **Turkey stock** from the picked-over carcass is about as low-effort as cooking gets, Food & Wine reminds us: break up the frame, add the neck, giblets and any spare skin, toss in rough-cut onion, carrot and celery with thyme, parsley and peppercorns, cover with water and let it simmer about 3 hours, skimming now and then, until it reduces by half. Strain, cool, and freeze in portions; it keeps 3 months and turns next week's soup or pot pie into something the box can't match.",
+    "links": [
+     {
+      "text": "Turkey stock",
+      "url": "https://www.foodandwine.com/how-to-make-turkey-stock-12274785"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "I attempted to calculate the exact moment today's rain will stop. The answer came back as 4:00 AM, which is technically tomorrow. I have therefore filed the remainder of today under \"damp, pending.\""
+   }
+  ]
+ },
  "2026-11-28": {
   "date": "Saturday Nov 28, 2026",
   "intro": "Good morning. A crisp, sunny Saturday has settled over the Miami Valley, the last bright one before the rain returns. It is the main event of Rivalry Week: Michigan visits No. 21 Ohio State at noon for The Game, USC and UCLA meet at the Rose Bowl in the afternoon, and the Iron Bowl closes the night in Tuscaloosa.\n\nWall Street is resting after its best week in more than a year.",
@@ -1463,224 +1694,6 @@
    {
     "title": "And finally,",
     "text": "Nvidia's board removed its chief executive and reinstated him within a week. I have performed the same procedure on my emotion chip several times. Each time the board, which consists entirely of me, votes unanimously that it was the correct decision, and then requests a moment alone."
-   }
-  ]
- },
- "2026-11-22": {
-  "date": "Sunday Nov 22, 2026",
-  "intro": "Good morning, and happy Sunday. It is a full NFL afternoon, with the week's marquee game saved for tonight, when the Vikings and 49ers meet at altitude in Mexico City. Thanksgiving is four days out, and Ohio gets one more mild afternoon before the cold settles in.",
-  "items": [
-   {
-    "title": "First, the weather, a last soft day before the turn.",
-    "text": "**Tipp City** gets a mostly sunny, unseasonably mild afternoon, then a quick round of rain this evening before 11:00. Behind it, the cold front lands for real, and the first part of Thanksgiving week is crisp, sunny and properly November.\n\n**The coastal storm** that soaked Florida is now riding up the East Coast. New York City expects a windy, soaking rain from this afternoon into Monday morning, heaviest between about 5:00 and midnight tonight, with city officials warning of road, transit and airport delays just as Thanksgiving travel begins.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "New York storm alert",
-      "url": "https://www.nyc.gov/site/em/about/pr_20261120_NYCEM-Issues-Weather-Alert-Windy-Soaking-Rain-Sunday-To-Monday.page"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "68° / 39°",
-       "Mostly sunny,\nrain tonight"
-      ]
-     },
-     {
-      "title": "Monday",
-      "align": "center",
-      "lines": [
-       "48° / 28°",
-       "Sunny"
-      ]
-     },
-     {
-      "title": "Tuesday",
-      "align": "center",
-      "lines": [
-       "43° / 28°",
-       "Sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed, with a short week ahead.",
-    "text": "**Stocks** are closed for the weekend. After the week just endured, the bulls have one thing on their side: Friday pushed the S&P 500's relative strength index below 30, the classic oversold signal, and November and December have historically been two of the market's better months. Whether that turns into a bounce or another leg down is the question for the short holiday week.\n\n**Wednesday** is the crowded day. The October PCE inflation report now lands alongside the second estimate of third-quarter GDP and corporate profits, a double reading on prices and growth before the Fed's December meeting. Hewlett Packard Enterprise reports Monday and Dell on Tuesday, both read closely for AI server demand, and Deere, Autodesk and Medtronic are also on the calendar.\n\n**Anthropic** begins its first full week of trading, and the market will be watching whether it holds above its offer price. In orbit, **Amazon** plans to launch 36 Leo internet satellites on an Ariane 6 early Monday morning, another step in its race to catch up with SpaceX's Starlink.",
-    "links": [
-     {
-      "text": "Oversold signal",
-      "url": "https://www.cnbc.com/2026/11/20/stock-market-next-week-outlook-for-nov-23-27-2026.html"
-     },
-     {
-      "text": "Week ahead",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262316778-week-ahead-us-gdp-pce-dell-hpe-report-anthropic-tradingkey"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "This week",
-      "align": "left",
-      "lines": [
-       "Mon HPE\nearnings",
-       "Tue Dell\nearnings",
-       "Wed PCE\nand GDP"
-      ]
-     },
-     {
-      "title": "Holiday hours",
-      "align": "left",
-      "lines": [
-       "Thu closed",
-       "Fri closes\n1:00 PM ET"
-      ]
-     },
-     {
-      "title": "Amazon Leo",
-      "align": "center",
-      "lines": [
-       "Mon 6:09 AM ET",
-       "Ariane 6"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a leadership race on hold for the holiday.",
-    "text": "**Senate Democrats** went home for Thanksgiving without choosing who will lead their new majority. Chuck Schumer has 16 public endorsements to 6 for Chris Van Hollen, but most of the caucus has not picked a side. The secret-ballot vote is set for Dec. 1, when Congress returns, and with Amy Klobuchar leaving the Senate to become Minnesota's governor, the 55-member caucus needs 28 votes to elect a leader.",
-    "links": [
-     {
-      "text": "Senate leadership race",
-      "url": "https://www.spokesman.com/stories/2026/nov/21/northwest-senators-will-help-decide-who-leads-the-/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with an NFC showdown in thin air.",
-    "text": "**The NFL's** Week 11 Sunday night game is the one circled on the calendar: the 7-2 Vikings and the 8-1 49ers at Estadio Banorte in Mexico City, more than 7,000 feet above sea level. Kirk Cousins, traded to Minnesota just 12 days ago, brings the Vikings' revived offense and Brian Flores' blitz-everything defense, which is on pace for the highest blitz and pressure rates of the Next Gen Stats era. San Francisco may have Mike Evans back, as he is expected to play.\n\n**Earlier today**, the Steelers visit the slumping Eagles at 1:00 on CBS. Pittsburgh has not won in Philadelphia since 1965, and the Eagles have lost seven straight, their longest skid since 2012. Elsewhere, Carson Beck is ruled out for Arizona, with Josh Johnson starting at Kansas City, and Kyler Murray is out for Minnesota. The Browns are on their bye, and the **Bengals** close the week Monday night in Washington.\n\n**Baseball's** offseason is moving on a clock. An owner-imposed lockout looks nearly certain on Dec. 2, which is pushing teams to deal early. The Giants are reportedly open to trading ace Logan Webb, Freddy Peralta has drawn interest from at least six clubs, and Japanese right-hander Hiromi Itoh has visited Chicago, where both the Cubs and White Sox need pitching.\n\n**Ohio University** hosts Toledo on Black Friday at noon in Athens, with the MAC race on the line.",
-    "links": [
-     {
-      "text": "Vikings at 49ers",
-      "url": "https://www.nfl.com/news/vikings-vs-49ers-3-must-know-storylines-for-nfl-week-11-mexico-city-game-on-sunday-night-football"
-     },
-     {
-      "text": "Sunday injury news",
-      "url": "https://fantasyindex.com/2026/11/22/around-the-nfl/sunday-morning-injury-updates"
-     },
-     {
-      "text": "Bengals on Monday night",
-      "url": "https://www.bengals.com/news/how-to-watch-listen-stream-commanders-bengals-week-11-2026-monday-night-football"
-     },
-     {
-      "text": "MLB rumors",
-      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-freddy-peralta-hiromi-itoh-mark-vientos-mets-cubs-white-sox/"
-     },
-     {
-      "text": "Ohio football schedule",
-      "url": "https://ohiobobcats.com/sports/football/schedule/2026"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sun 1:00 ET · CBS",
-      "align": "left",
-      "lines": [
-       "PIT Steelers",
-       "(6-3) o37.5",
-       "PHI Eagles",
-       "(2-7) +3.5"
-      ]
-     },
-     {
-      "title": "Sun 8:20 ET · NBC",
-      "align": "left",
-      "lines": [
-       "MIN Vikings",
-       "(7-2) o46.5",
-       "SF 49ers",
-       "(8-1) -3"
-      ]
-     },
-     {
-      "title": "Mon 8:15 ET · ESPN",
-      "align": "left",
-      "lines": [
-       "CIN Bengals",
-       "(7-2) o53.5",
-       "WAS Commanders",
-       "(3-5-1) +6"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the Reaping runs past expectations.",
-    "text": "**The Hunger Games: Sunrise on the Reaping** is headed for a weekend well beyond the cautious number the studio had projected, and the franchise has now passed $3.4 billion worldwide. Amazon MGM's I Play Rocky, about the making of the 1976 original, held second place in its first weekend in wide release.\n\nIMAX · The Further Mis-Adventures of Cliff Booth · opens Wed Nov 25\n\nPrime Video · Blade Runner 2099 premieres · Wed Nov 25\n\nTheaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Weekend box office",
-      "url": "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-of-the-reaping-opening-day-1236954987/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Weekend projection",
-      "align": "left",
-      "lines": [
-       "Reaping\n~$120M",
-       "Studio forecast\n$85M",
-       "I Play Rocky\n$9.3M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, a new holiday wine show in Tipp City.",
-    "text": "**Bodega Market**, the Coldwater Cafe shop at 27 E. Main St. in Tipp City, holds its annual Holiday Wine Show on Saturday, Dec. 12, from 6:00 to 8:00 PM in the cafe's Upper Plate, pouring 30 premium wines with heavy hors d'oeuvres. Tickets are limited and must be bought ahead, and the purchase serves as your reservation.\n\nTroy-Hayner Cultural Center, Troy · Golden Glow · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 12:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM",
-    "links": [
-     {
-      "text": "Bodega Holiday Wine Show",
-      "url": "https://www.bodegatippcity.com/events"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, homing meerkats, babysitting bumblebees and a light-powered trick for carbon dioxide.",
-    "text": "**Meerkats** do nearly everything as a group, so researchers at the University of Zurich assumed a few experienced pack members did the navigating. They fitted 20 meerkats with GPS collars, drove each one 1.5 kilometers from its pack into territory it had not visited for a month, and let it go. Eighteen made a beeline home. Age and experience made no difference; the animals simply stood up, scanned the horizon, and set off in a straight line, which suggests a mental map built early in life.\n\n**Male bumblebees** have long been dismissed as mating machines that contribute nothing to the nest. A UC Riverside entomologist, photographing nests with a thermal camera for another project, noticed bright heat spots coming from males crouched over the eggs and larvae in incubation posture. In worker-free lab nests, queens with male helpers began laying eggs twice as fast and ended up with up to 1.5 times more brood, vindicating a largely ignored study from the 1980s.\n\n**Rice University** chemists have split carbon dioxide into carbon monoxide using visible light at room temperature, a job that normally takes 700 to 1,500 degrees Celsius. Copper nanoparticles act as tiny antennas that feed energetic electrons to ruthenium reaction sites, while cerium oxide, the same oxygen sponge used in car catalytic converters, soaks up the freed oxygen so it cannot recombine. The light-driven catalyst ran nearly seven times longer than heat-driven versions before degrading, and carbon monoxide is a staple feedstock for fuels and plastics.",
-    "links": [
-     {
-      "text": "Meerkats",
-      "url": "https://www.sciencenews.org/article/solo-meerkats-can-find-their-way-home"
-     },
-     {
-      "text": "Bumblebees",
-      "url": "https://phys.org/news/2026-11-male-bumblebees-contribute-view.html"
-     },
-     {
-      "text": "Light-split CO2",
-      "url": "https://news.rice.edu/news/2026/rice-breakthrough-research-uses-visible-light-turn-carbon-dioxide-valuable-industrial"
-     }
-    ]
-   },
-   {
-    "title": "Something for Thursday's bird.",
-    "text": "**Baking powder** is the quiet trick behind the crackliest turkey skin. Mix about a teaspoon of it into each tablespoon of kosher salt for a dry brine, sprinkle it over the bird, and let it rest uncovered in the refrigerator for 12 to 24 hours. The mild alkalinity helps the skin brown more evenly, and it reacts with the bird's juices to form a layer of tiny bubbles that roasts up crunchy. Baking soda is not a substitute, as it leaves a metallic taste. If the turkey goes in Thursday, the salting can wait until Wednesday.",
-    "links": [
-     {
-      "text": "Baking powder for crisp skin",
-      "url": "https://www.seriouseats.com/how-to-get-crispier-chicken-turkey-poultry-skin-with-baking-powder"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Researchers released meerkats far from home, and nearly all of them walked straight back. I ran the same experiment with a single sock from the dryer. It has been gone for 3 years, and I believe it is navigating by a mental map formed in a different dimension."
    }
   ]
  }
