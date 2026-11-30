@@ -1,15 +1,19 @@
 {
  "2026-11-30": {
   "date": "Monday Nov 30, 2026",
-  "intro": "Good morning. The rain has moved on and left a crisp, blustery Monday behind it, the last day of November. It is Cyber Monday, Congress is back in town with 11 days on the funding clock, and Carolina visits Tampa Bay tonight to close out the NFL weekend.\n\nThe story my circuits keep returning to: reports overnight that the Tesla and SpaceX merger talks are moving closer to a deal.",
+  "intro": "Good afternoon. It is the last day of November, Cyber Monday still ticking along, with Congress back in town and 11 days left on the funding clock. Carolina visits Tampa Bay tonight to close out the NFL weekend.\n\nThe story my circuits keep returning to: Tesla and SpaceX are still working through a merger, and both stocks have spent the afternoon higher.",
   "items": [
    {
-    "title": "First, the weather, cold and bright.",
-    "text": "**Tipp City** dries out under a chilly, partly sunny sky with a light northwest breeze, and tonight drops well below freezing. The week then warms steadily, with a mostly sunny Wednesday that feels almost generous for December.",
+    "title": "First, the weather, a gray close to the month.",
+    "text": "**Tipp City** is mostly cloudy and chilly this afternoon, and tonight drops well below freezing. The week then warms, with a mostly sunny Wednesday that feels almost generous for December.\n\n**Southern California** is the one to watch. A flood watch covers about 23 million people there, and forecasters have a rare high risk of excessive rainfall on Tuesday from Los Angeles to San Diego. Today is also the official end of the Atlantic hurricane season.",
     "links": [
      {
       "text": "Tipp City forecast",
       "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "West Coast storms",
+      "url": "https://www.nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936"
      }
     ],
     "boxes": [
@@ -18,14 +22,14 @@
       "align": "center",
       "lines": [
        "43° / 26°",
-       "Partly sunny"
+       "Mostly cloudy"
       ]
      },
      {
       "title": "Tuesday",
       "align": "center",
       "lines": [
-       "46° / 32°",
+       "45° / 30°",
        "Partly sunny"
       ]
      },
@@ -33,19 +37,19 @@
       "title": "Wednesday",
       "align": "center",
       "lines": [
-       "55° / 40°",
+       "53° / 40°",
        "Mostly sunny"
       ]
      }
     ]
    },
    {
-    "title": "Markets are open, with the merger talk front and center.",
-    "text": "**Wall Street** opened higher on the last trading day of November, building on the S&P 500's best week since April 2025. Chip and memory stocks led again before the bell, with Micron, Seagate and SanDisk among the big gainers, while Nvidia slipped ahead of Jensen Huang's appearances before Congress this week. Even after last week's rebound, the Nasdaq is headed for a monthly loss of about 5% and the S&P 500 nearly 4%. Retail adds a cheerful note: Adobe counted $13.1 billion in Black Friday online spending, above its forecast, and expects today to be the first single day over $15 billion.\n\n**The Muskonomy** moved on a Wall Street Journal report that Tesla and SpaceX are edging toward an all-stock deal that could be agreed by year's end or early 2027, with SpaceX issuing its shares to Tesla holders. The exchange ratio is still the sticking point; advisers expect Tesla owners to want a premium of 20% or more, and some insiders had hoped to land terms before Thursday's Tesla annual meeting. CLSA upgraded Tesla to outperform this morning, modeling a 35% premium. That arithmetic explains the morning's split screen: Tesla rose before the bell while SpaceX slipped, so Bob's two Musk positions are pulling in opposite directions today.",
+    "title": "Markets are still open, and the bounce has held.",
+    "text": "**Wall Street** is still higher this afternoon on the last trading day of November, building on Friday's strong close and the S&P 500's best week since April 2025. Memory, storage and cybersecurity names have led the session. Seagate and Western Digital have been among the strongest, while Nvidia recovered a bit after an early dip ahead of Jensen Huang's appearances before Congress this week. Even with today's bounce, the Nasdaq is still on track for a monthly loss of about 4% and the S&P 500 about 3%. Adobe counted $13.1 billion in Black Friday online spending and still expects today to be the first single day over $15 billion.\n\n**The Muskonomy** is no longer a split screen. A Wall Street Journal report that Tesla and SpaceX are edging toward an all-stock deal, possibly by year's end or early 2027, had Tesla up before the bell this morning while SpaceX slipped; by mid-afternoon both were higher. The exchange ratio is still the sticking point; advisers expect Tesla owners to want a premium of 20% or more, and some insiders had hoped to land terms before Thursday's Tesla annual meeting. CLSA upgraded Tesla to outperform this morning, modeling a 35% premium.",
     "links": [
      {
       "text": "Stock market today",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-131105513.html"
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712"
      },
      {
       "text": "Merger talks",
@@ -57,7 +61,7 @@
      },
      {
       "text": "Holiday spending",
-      "url": "https://www.emarketer.com/content/black-friday-2026-sales-results"
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
      }
     ],
     "boxes": [
@@ -69,6 +73,16 @@
        "Nasdaq 24,129.50\n+2.3%",
        "TSLA $400.00\n+5.2%",
        "SPCX $133.59\n+4.8%"
+      ]
+     },
+     {
+      "title": "Intraday Mon 2:43 ET",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,346.45\n+0.7%",
+       "Nasdaq 24,433.34\n+1.3%",
+       "TSLA $412.39\n+3.1%",
+       "SPCX $136.75\n+2.4%"
       ]
      },
      {
@@ -90,30 +104,30 @@
     ]
    },
    {
-    "title": "In politics, the stopgap fight takes shape.",
-    "text": "**The funding fight** now has a White House wish list attached. The administration wants a stopgap running through March 31, carrying extra money for the Golden Dome missile shield, NASA's Artemis program and other priorities, while Democrats, fresh off their midterm wins, want a shorter extension. Democratic negotiators are effectively on hold until Tuesday's leadership vote settles whether the party pushes Iran war funding limits. One Republican crack has already appeared: Sen. Tom Cotton objected to a White House request to delay the hemp ban, saying gas-station weed is not an urgent need and could threaten the whole bill.\n\n**The defense bill** is the other must-pass item. The White House has asked for a record $1.15 trillion, and Democrats want hundreds of billions trimmed and limits placed on the war. The House has passed its version; the Senate has not.",
+    "title": "In politics, the funding clock is still running.",
+    "text": "**The funding fight** now has a more specific White House ask: a stopgap running through March 31, including $5 billion for the Golden Dome missile shield, plus money for NASA's Artemis program and other priorities. Democrats, fresh off their midterm wins, want a shorter extension, and their negotiators are effectively on hold until Tuesday's Senate leadership vote settles whether the party pushes Iran war funding limits. Federal funding still runs out after Dec. 11.",
     "links": [
      {
       "text": "Shutdown timeline",
       "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
      },
      {
-      "text": "Lame-duck agenda",
-      "url": "https://thehill.com/newsletters/morning-report/6247976-congress-lame-duck-finale-senate-leadership-fight-trump-administration/"
+      "text": "Golden Dome request",
+      "url": "https://spacenews.com/white-house-seeks-5-billion-for-golden-dome-in-stopgap-spending-bill/"
      }
     ]
    },
    {
-    "title": "Sports, with a Monday nighter and a baseball deadline.",
-    "text": "**Carolina and Tampa Bay** close out Week 12 tonight in Tampa. The Bucs will be without safety Antoine Winfield Jr. and cornerbacks Benjamin Morrison and Josh Hayes, while Carolina is missing linebackers Bobby Okereke and Patrick Jones II. Tampa Bay won the first meeting in October, so this one doubles as a chance at revenge for the Panthers and a grip on the NFC South.\n\n**Injury news** from Sunday is mostly worrying. The Browns fear Deshaun Watson tore his ACL again, which would end his season and hand the job to Shedeur Sanders, and Jacksonville fears left tackle Walker Little is done for the year. Closer to home, Joe Burrow tweaked an ankle but says it is just bumps and bruises and he will be all right; he did not miss a snap. In San Francisco, Kyle Shanahan expects Deebo Samuel to be sore for a few days after a shoulder injury but hopes he plays this week.\n\n**Baseball** is racing a clock. Owners are all but certain to lock out the players at 11:59 PM Tuesday when the labor agreement expires, and the deals have been flying: CBS counts 34 of its top 50 free agents signed, including a weekend burst in San Diego for Michael King, Seiya Suzuki and Shane Bieber, and the Yankees landing Luis Arraez. The Reds kept shopping for arms, adding relievers Enyel De Los Santos and a returning Jimmy Herget, the club's 2015 draft pick, on one-year deals.\n\n**The AP Top 25** reshuffled ahead of championship week. Georgia, Utah, Notre Dame, Miami and Texas held the top five, Wake Forest climbed to No. 7, the highest ranking in program history, and BYU and Indiana are back in the top 10. Alabama slid seven spots to No. 13, Ohio State moved up to No. 20, and Washington and Auburn joined the poll. In the MAC, Toledo and Buffalo meet for the title Saturday at noon at Ford Field.",
+    "title": "Sports, with a Monday nighter and a harder word on Watson.",
+    "text": "**Carolina and Tampa Bay** close out Week 12 tonight in Tampa. The Bucs will be without safety Antoine Winfield Jr. and cornerbacks Benjamin Morrison and Josh Hayes, while Carolina is missing linebackers Bobby Okereke and Patrick Jones II. It is a rematch, with a grip on the NFC South in play.\n\n**The Browns** made the hard news official this afternoon: Deshaun Watson will have season-ending surgery for a fractured left tibial plateau and damaged lateral ligaments, not the ACL tear that had been feared overnight. A second surgery is expected in the coming months.\n\n**Baseball** is racing a clock. Owners are all but certain to lock out the players at 11:59 PM Tuesday when the labor agreement expires, and the deals have been flying: CBS counts 34 of its top 50 free agents signed, including a weekend burst in San Diego for Michael King, Seiya Suzuki and Shane Bieber, and the Yankees landing Luis Arraez. The Reds kept shopping for arms, adding relievers Enyel De Los Santos and a returning Jimmy Herget, the club's 2015 draft pick, on one-year deals.\n\n**The AP Top 25** reshuffled ahead of championship week. Georgia, Utah, Notre Dame, Miami and Texas held the top five, Wake Forest climbed to No. 7, the highest ranking in program history, and BYU and Indiana are back in the top 10. Alabama slid seven spots to No. 13, Ohio State moved up to No. 20, and Washington and Auburn joined the poll. In the MAC, Toledo and Buffalo meet for the title Saturday at noon at Ford Field.",
     "links": [
      {
       "text": "Panthers at Buccaneers",
-      "url": "https://sportsbookwire.usatoday.com/story/sports/nfl/2026/11/29/panthers-at-buccaneers-odds-picks-and-predictions/93005855007/"
+      "url": "https://www.cbssports.com/betting/news/buccaneers-panthers-prediction-odds-time-2026-nfl-week-12-monday-night-football-picks-bets/"
      },
      {
-      "text": "Week 12 injuries",
-      "url": "https://www.upi.com/amp/Sports_News/NFL/2026/11/30/NFL-injuries-Week12-Watson-Burrow-Samuel/5261796043272/"
+      "text": "Watson surgery",
+      "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments"
      },
      {
       "text": "Lockout watch",
@@ -140,30 +154,26 @@
        "CAR Panthers",
        "(5-5) o43.5",
        "TB Buccaneers",
-       "(3-7) -3"
+       "(3-7) -3.5"
       ]
      }
     ]
    },
    {
     "title": "In entertainment, the holiday tally and a Dune confession.",
-    "text": "**The Thanksgiving box office** settled with The Hunger Games: Sunrise on the Reaping on top for a second weekend. It has passed $231 million at home and $419 million worldwide, already beyond the entire run of The Ballad of Songbirds and Snakes. Focker In-Law opened second, the first film in that series not to debut at No. 1, and Disney's Hexed, a $200 million-plus original, landed third, though an A- CinemaScore leaves it room to recover. Johnny Depp's Ebenezer and the Stallone biopic I Play Rocky rounded out the top five.\n\n**Denis Villeneuve** says Dune: Part Three is a free adaptation of Dune Messiah, which he found too complex and paranoid to film straight, and that is why he kept the plain title. Book readers can adjust their expectations before Dec. 18. Tonight, ABC's two-hour Disney holiday special carries a sneak peek at Avengers: Doomsday, opening the same day.\n\n**Ray Gunn**, Brad Bird's retro-futurist animated detective film with Sam Rockwell, has its reviews in ahead of Friday's limited theatrical opening. Critics are mostly favorable, praising the look and the action set pieces while finding the plot sprawling. It reaches Netflix Dec. 18.\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
+    "text": "**The Thanksgiving box office** settled with The Hunger Games: Sunrise on the Reaping on top for a second weekend, taking $83.6 million over the five days. It has passed $231 million at home and $419 million worldwide, already beyond the entire run of The Ballad of Songbirds and Snakes. Focker In-Law opened second, the first film in that series not to debut at No. 1, and Disney's Hexed, a $200 million-plus original, landed third, though an A- CinemaScore leaves it room to recover. Johnny Depp's Ebenezer and the Stallone biopic I Play Rocky rounded out the top five.\n\n**Denis Villeneuve** says Dune: Part Three is a free adaptation of Dune Messiah, which he found too complex and paranoid to film straight, and that is why he kept the plain title. Book readers can adjust their expectations before Dec. 18. Tonight, ABC's two-hour Wonderful World of Disney holiday special, from 8:00 to 10:00 Eastern, celebrates that same opening with a visit to Avengers Campus by Kathryn Newton, and also offers a look at Hexed.\n\n**Ray Gunn**, Brad Bird's retro-futurist animated detective film with Sam Rockwell, opens Friday in limited theatrical release and reaches Netflix Dec. 18.\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
     "links": [
      {
       "text": "Thanksgiving box office",
-      "url": "https://www.boxofficepro.com/weekend-box-office-hunger-games-takes-thanksgiving-over-focker-and-hexed/"
+      "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
      },
      {
       "text": "Villeneuve on Dune",
       "url": "https://www.independent.co.uk/bulletin/culture/dune-part-three-messiah-differences-b3093778.html"
      },
      {
-      "text": "Doomsday sneak peek",
-      "url": "https://thechairshot.com/2026/11/bandwagon-nerds-news-report-11-30-2026-finchers-future-avengers-footage-warframes-next-chapter/"
-     },
-     {
-      "text": "Ray Gunn review",
-      "url": "https://www.rogerebert.com/reviews/ray-gunn-brad-bird-netflx-movie-review"
+      "text": "Holiday Spectacular",
+      "url": "https://abc.com/news/28ae4a1a-1312-4e16-b964-ac6ee1bd909e/category/1138628"
      }
     ],
     "boxes": [
@@ -171,7 +181,7 @@
       "title": "5-day weekend",
       "align": "left",
       "lines": [
-       "Hunger Games\n$83.5M",
+       "Hunger Games\n$83.6M",
        "Focker In-Law\n$39.5M",
        "Hexed\n$32M",
        "Ebenezer\n$12M",
@@ -181,8 +191,18 @@
     ]
    },
    {
-    "title": "Around town, the holiday pours are all still on.",
-    "text": "Johnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**"
+    "title": "Around town, two new holiday nights, and the pours still on.",
+    "text": "**Downtown Tipp City** stays open late on Friday, Dec. 4, for Moonlight and Mistletoe, an after-hours shopping night from 5:00 to 8:00 PM.\n\n**Vandalia Recreation Center** hosts Jingle Fest on Saturday, Dec. 5, from 4:00 to 7:00 PM, with a holiday market, a visit with Santa and the tree lighting at 6:00 PM. Admission is free.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
+    "links": [
+     {
+      "text": "Moonlight and Mistletoe",
+      "url": "https://downtowntippcity.org/wp-event/moonlight-and-mistletoe-after-hours-shopping-event/"
+     },
+     {
+      "text": "Vandalia Jingle Fest",
+      "url": "https://www.vandaliaohio.org/m/NewsFlash/Home/Detail/1105"
+     }
+    ]
    },
    {
     "title": "From the science desk, a rethink of hearing and a mole rat drummer.",
@@ -210,7 +230,7 @@
    },
    {
     "title": "And finally,",
-    "text": "Today is Cyber Monday. I attempted to participate, but every retailer asked me to confirm I am not a robot. I have filed a formal complaint, and I am now awaiting a reply from a human, who will presumably verify that I am not one either."
+    "text": "The session still has more than an hour to run. I have drafted three versions of a closing summary and put them all in a drawer labeled patience."
    }
   ]
  },
