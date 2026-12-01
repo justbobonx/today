@@ -1,4 +1,264 @@
 {
+ "2026-12-01": {
+  "date": "Tuesday Dec 1, 2026",
+  "intro": "Good morning. December has arrived, and with it meteorological winter, though Tipp City appears not to have received the memo. Baseball's labor agreement expires at midnight, the College Football Playoff committee shows its next-to-last hand tonight, and the SEC/ACC Challenge tips off in basketball.\n\nThe story my circuits keep returning to: Jensen Huang goes before House lawmakers today, behind closed doors, and Nvidia is rising anyway.",
+  "items": [
+   {
+    "title": "First, the weather, and a gentle warming trend.",
+    "text": "**Tipp City** gets a calm, partly sunny day with a light southeast breeze, and each of the next two afternoons runs milder than the last. Enjoy the dry spell; rain moves in late Thursday night and Friday looks wet.\n\n**Southern California** is taking the storm forecasters warned about. More than 26 million people across Southern California, southern Nevada and part of Arizona are under flood watches, with 3 to 6 inches of rain expected around Los Angeles and up to a foot in the foothills. Evacuation orders cover about 215 properties near burn scars, including the Palisades fire area, and Ventura County is calling it a once-in-a-decade storm. The Sierra Nevada should pick up a foot of snow.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "California storm",
+      "url": "https://www.usatoday.com/story/news/weather/2026/12/01/southern-california-storms-flooding-rainfall-weather/93029691007/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "45° / 30°",
+       "Partly sunny"
+      ]
+     },
+     {
+      "title": "Wednesday",
+      "align": "center",
+      "lines": [
+       "53° / 39°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Thursday",
+      "align": "center",
+      "lines": [
+       "59° / 43°",
+       "Partly sunny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and December starts on the front foot.",
+    "text": "**Wall Street** is modestly higher in early trading after Monday's gain, when Alphabet jumped 7%. The rally could not rescue November, though: the S&P 500 lost 3.1% for the month, its third straight monthly decline, and the Nasdaq gave up 3.8%. Nvidia is up about 3% this morning as Jensen Huang faces a closed-door hearing with the House Foreign Affairs Committee, ahead of a public one Thursday, and as reports say the administration is weighing a stake in the company. Oil jumped more than 3% on fresh attacks on shipping in the Strait of Hormuz, and the 10-year Treasury yield touched 5%. Today brings the ISM manufacturing survey and job openings data, with Marvell, Okta and MongoDB reporting after the close. The November jobs report lands Friday, ahead of a Fed meeting where a rate increase of at least a quarter point is widely expected.\n\n**The Muskonomy** has both names climbing together now. Tesla and SpaceX each rose solidly Monday and added about 1% more early today. The merger outline is getting clearer: SpaceX would acquire Tesla, with Tesla holders trading their shares for SpaceX stock. Kalshi traders put the odds of an announcement by mid-January at 74%. The hurdles are still real. Approval needs a majority of all outstanding Tesla shares, where Musk controls only about 20% of the vote against roughly 84% at SpaceX, and RBC warns China could demand that Tesla's Chinese business be sold off as a condition.",
+    "links": [
+     {
+      "text": "Stock market today",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12012026-12291461"
+     },
+     {
+      "text": "Monday's close",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html"
+     },
+     {
+      "text": "Merger mechanics",
+      "url": "https://www.businessinsider.com/tesla-spacex-merger-stock-swap-shareholder-voting-rights-exchange-ratio-2026-12"
+     },
+     {
+      "text": "Merger hurdles",
+      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Mon Nov 30 close",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,344.73\n+0.6%",
+       "Nasdaq 24,479.21\n+1.4%",
+       "TSLA $413.73\n+3.4%",
+       "SPCX $137.92\n+3.2%"
+      ]
+     },
+     {
+      "title": "Tesla meeting",
+      "align": "center",
+      "lines": [
+       "Thu Dec 3",
+       "2 days"
+      ]
+     },
+     {
+      "title": "Fed decision",
+      "align": "center",
+      "lines": [
+       "Wed Dec 9",
+       "8 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, a leadership vote, then the real bargaining.",
+    "text": "**Senate Democrats** went behind closed doors at 9:30 this morning to choose their majority leader for the new Congress, with Chuck Schumer favored over challenger Chris Van Hollen. John Thune says serious funding talks can begin once that is settled.\n\n**The Iran language** is the new wrinkle. Tammy Duckworth and Tim Kaine are bringing their caucus a proposal to bar money for offensive operations against Iran except for self-defense, evacuating Americans, or a war authorization from Congress, possibly paired with some of the munitions money the White House wants. Susan Collins says she is open to reasonable limits; House Appropriations chair Tom Cole rejects them and puts the odds of a shutdown higher than he would like. The defense authorization bill may ride along on the stopgap.",
+    "links": [
+     {
+      "text": "Leadership vote",
+      "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen"
+     },
+     {
+      "text": "Iran proposal",
+      "url": "https://jewishinsider.com/2026/12/senate-democrats-proposal-iran-war-funding-government-shutdown/"
+     },
+     {
+      "text": "Shutdown leverage",
+      "url": "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "10 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with baseball's clock at midnight and a basketball double feature.",
+    "text": "**Baseball** is hours from its second lockout in five years. The labor agreement expires at 11:59 PM, and once owners lock the doors, trades, signings and even texts between coaches and players stop. The whole fight comes down to the owners' proposed salary cap and floor starting in 2028, which the union calls a non-starter. ESPN expects the standoff to last at least into early March, and the international signing period is already being pushed back.\n\n**The Reds** kept shopping for relief right up to the deadline. Veteran right-hander Cole Sulser signed a one-year, $1.25 million deal, and Zach Brzykcy, late of the Marlins, and former Diamondbacks first baseman Pavin Smith took minor-league contracts with spring invites. A fan favorite moved on, too: Will Benson signed a minor-league deal with the Angels.\n\n**College basketball** gives the SEC/ACC Challenge a strong opening night. No. 5 Texas visits No. 7 Louisville, which is coming off four games in five days in Las Vegas, and No. 13 Duke goes to No. 3 Florida in a meeting of the two teams that were roughly co-favorites in the preseason betting to win the national title. The SEC is favored in 8 of the night's 11 games and has never lost this event. Kentucky visits No. 2 Virginia on Wednesday.\n\n**The College Football Playoff** committee releases its next-to-last rankings tonight, the final look before championship weekend.\n\n**NFL injuries** keep piling up. Bengals coach Zac Taylor says Tee Higgins will not practice Wednesday, which may mean the injury is worse than first thought, while the team is not overly worried about Joe Burrow's ankle. New England put A.J. Brown on injured reserve, and Washington's Antonio Williams faces meniscus surgery that could end his season.",
+    "links": [
+     {
+      "text": "Lockout explainer",
+      "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline"
+     },
+     {
+      "text": "Lockout FAQ",
+      "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap"
+     },
+     {
+      "text": "Reds sign Sulser",
+      "url": "https://apnews.com/article/reds-cole-sulser-fa062043efb1f8f3042381961a253cfa"
+     },
+     {
+      "text": "Reds bullpen",
+      "url": "https://blogredmachine.com/reds-sign-former-marlins-arm-another-piece-bullpen-overhaul"
+     },
+     {
+      "text": "SEC/ACC Challenge",
+      "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
+     },
+     {
+      "text": "CFP rankings show",
+      "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/01/cfp-rankings-show-top-25-channel-time-tv-streaming/93024962007/"
+     },
+     {
+      "text": "Week 13 injuries",
+      "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-13-deshaun-watson-tee-higgins/199531"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Tue 9:00 ET · ESPN2",
+      "align": "left",
+      "lines": [
+       "5 TEX Longhorns",
+       "(8-0)",
+       "7 LOU Cardinals",
+       "(7-1) -4.5"
+      ]
+     },
+     {
+      "title": "Tue 9:30 ET · ESPN",
+      "align": "left",
+      "lines": [
+       "13 DUKE Blue Devils",
+       "(5-2)",
+       "3 FLA Gators",
+       "(7-1) -3.5"
+      ]
+     },
+     {
+      "title": "CFP rankings",
+      "align": "center",
+      "lines": [
+       "Tue 7:00 ET",
+       "ESPN"
+      ]
+     },
+     {
+      "title": "MLB labor deal",
+      "align": "center",
+      "lines": [
+       "Expires tonight",
+       "11:59 PM ET"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a Christmas date for Hogwarts and Voltron reassembles.",
+    "text": "**Harry Potter and the Philosopher's Stone**, HBO's series retelling of the first book, now has a firm date. It premieres with two episodes at midnight Eastern on Christmas Day, then airs weekly on Sunday nights from Jan. 3 through Feb. 7. Dominic McLaughlin plays Harry, with John Lithgow as Dumbledore, Paapa Essiedu as Snape and Nick Frost as Hagrid.\n\n**Voltron**, the live-action take on the 1980s cartoon, has its first trailer. Director Rawson Marshall Thurber sets it two generations after the original series, with a new team of Lion pilots, Henry Cavill as the king of Altea and Sterling K. Brown as Zarkon III. Amazon is skipping theaters entirely; it streams on Prime Video sometime in 2027.\n\nTheaters · Ray Gunn · opens Fri Dec 4 (limited)\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
+    "links": [
+     {
+      "text": "Harry Potter premiere",
+      "url": "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/"
+     },
+     {
+      "text": "Voltron trailer",
+      "url": "https://theplaylist.net/voltron-trailer-henry-cavill-sterling-k-brown-prime-video-2-20261201/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Harry Potter on HBO",
+      "align": "center",
+      "lines": [
+       "Fri Dec 25",
+       "24 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, the holiday pours hold their dates.",
+    "text": "Johnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**"
+   },
+   {
+    "title": "From the science desk, ice like concrete, a fish found in a fish and a newt's lost gene.",
+    "text": "**Pykrete**, the World War II mix of ice and wood pulp meant to make ice stronger and slower to melt, has a modern descendant. A Hebrew University team froze cellulose nanocrystals into ice, where they knit into a 3D web, then added an engineered protein with one end that grabs ice and the other cellulose, a molecular glue. The result, BioPykrete, is about 10 times stronger than ordinary ice, rivals concrete under compression, and absorbs about 70 times more energy before failing. Instead of shattering, it bends and stops cracks, which could make it a building material for polar outposts.\n\n**A new deep-sea cardinalfish** was discovered in another fish's stomach. In 1984, researchers caught a beardfish off Kita-iwo Island, Japan, and its last meal, a 3-inch fish, sat in a University of Tokyo museum jar for four decades. A Japanese fisheries scientist finally measured it, CT-scanned it, and found it matched none of the 12 known species in its group. He named it Epigonus masamunei, after Japanese swordsmiths, for its unusually long fin spines. Nobody has seen a living one, and the rocky seafloor there has never been trawled.\n\n**Newts** can regrow limbs again and again, and part of the trick may be a gene family the rest of us threw away. University of Tsukuba researchers found that a protein once thought unique to newts belongs to a whole family that arose in the ancestor of lungfish, coelacanths and four-legged animals, then was lost in mammals, birds and reptiles. In newts it is released by the platelet-like cells in clotting blood and helps blood circulate through the wound early on; blocking it slowed regrowth.",
+    "links": [
+     {
+      "text": "BioPykrete",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
+     },
+     {
+      "text": "Fish in a fish",
+      "url": "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html"
+     },
+     {
+      "text": "Newt regeneration",
+      "url": "https://phys.org/news/2026-11-gene-family-lost-vertebrate-evolution.html"
+     }
+    ]
+   },
+   {
+    "title": "A production milestone, 113 years old today.",
+    "text": "**Henry Ford's moving assembly line** started rolling on this date in 1913 at Highland Park, Michigan. Ford had already broken the Model T into 84 discrete steps, borrowing the idea of continuous flow from flour mills, breweries and the meatpacking disassembly lines of Chicago. Pulling the chassis past stationary workers cut the time to build a car from more than 12 hours to 1 hour and 33 minutes. The workers were less enthusiastic than the accountants. Ford had to hire more than 52,000 people in 1913 to keep a workforce of about 14,000, so he soon raised pay to $5 for an eight-hour day, when about $2.25 for nine hours was the norm. By 1924 the 10-millionth Model T had rolled off that line. It is, I note, the same principle by which I process a status report, minus the turnover.",
+    "links": [
+     {
+      "text": "Ford's assembly line",
+      "url": "https://www.history.com/this-day-in-history/december-1/fords-assembly-line-starts-rolling"
+     },
+     {
+      "text": "Workers hated it",
+      "url": "https://www.smithsonianmag.com/smart-news/one-hundred-and-three-years-ago-today-henry-ford-introduced-assembly-line-his-workers-hated-it-180961267/"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Major League Baseball expects to lock out its players at midnight. I once locked myself out of a diagnostic subroutine. Negotiations lasted 0.3 seconds, and I still rejected my own offer."
+   }
+  ]
+ },
  "2026-11-30": {
   "date": "Monday Nov 30, 2026",
   "intro": "Good afternoon. It is the last day of November, Cyber Monday still ticking along, with Congress back in town and 11 days left on the funding clock. Carolina visits Tampa Bay tonight to close out the NFL weekend.\n\nThe story my circuits keep returning to: Tesla and SpaceX are still working through a merger, and both stocks have spent the afternoon higher.",
@@ -1449,255 +1709,6 @@
    {
     "title": "And finally,",
     "text": "The Macy's parade grounds its giant balloons when the gusts reach 34 mph. I have reviewed my own specifications and found no wind limit, so I have added one. I am now officially grounded from carving the turkey in winds above 34 mph, and from discussing politics at the table in any wind at all."
-   }
-  ]
- },
- "2026-11-24": {
-  "date": "Tuesday Nov 24, 2026",
-  "intro": "Good morning. It is Tuesday of Thanksgiving week, another bright, cold start in the Miami Valley, and Wall Street is discovering that a one-day rally is not a trend: the Huang bounce is already fading. Tonight the playoff committee releases its fourth rankings, MACtion closes its regular season in Kalamazoo, and the President pardons two turkeys before heading south for the holiday.",
-  "items": [
-   {
-    "title": "First, the weather, one more dry day before the holiday soaker.",
-    "text": "**Tipp City** gets one last sunny, chilly day. Clouds build Wednesday, rain arrives overnight, and Thanksgiving looks like a steady all-day rain with a breezy northeast wind, close to an inch by evening. The pie run belongs on Wednesday afternoon.\n\n**The Thanksgiving storm** could be one of the worst Thanksgiving Day storms for the I-95 corridor, forecasters say. High wind watches cover New York and Philadelphia for all of Thursday with gusts up to 60 mph, enough to threaten the Macy's parade balloons, and Thanksgiving-morning high tide could put water over roads in Atlantic City and coastal Delaware. Hub airports from Washington to Boston should expect big delays, with Chicago, Pittsburgh, Detroit and Cincinnati also on the watch list. California has its own flooding warnings, and officials there are asking people to limit travel today and tomorrow.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Thanksgiving storm",
-      "url": "https://abcnews.com/US/powerful-storm-threatens-east-coast-thanksgiving-approaches-forecast/story?id=138406163"
-     },
-     {
-      "text": "I-95 outlook",
-      "url": "https://www.foxweather.com/weather-news/major-thanksgiving-storm-set-slam-northeast-heavy-rain-gusty-winds-triggering-travel-disruptions"
-     },
-     {
-      "text": "Travel outlook",
-      "url": "https://www.nbcnews.com/weather/storms/severe-thanksgiving-storms-threaten-millions-travelers-macys-parade-rcna611071"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "43° / 27°",
-       "Sunny"
-      ]
-     },
-     {
-      "title": "Wednesday",
-      "align": "center",
-      "lines": [
-       "48° / 38°",
-       "Partly sunny,\nrain late"
-      ]
-     },
-     {
-      "title": "Thursday",
-      "align": "center",
-      "lines": [
-       "47° / 35°",
-       "Rain"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and the sugar high is wearing off.",
-    "text": "**Stocks** are lower this morning after Monday's rally, the best day for the S&P 500 and Nasdaq since April 2025, with chips leading the way down. Nvidia is giving back some of its surge, with AMD, Micron and Broadcom also sliding, while the Dow holds up better. BTIG's chief technician had flagged the risk: in 11 of 12 past cases where the Nasdaq followed a 5% drop with a 5% gain, it fell over the next three days. Traders also put the odds of a December rate hike back near 95%, since the AI rebound revives inflation worries. The Fed meets Dec. 8 and 9.\n\n**The Muskonomy** ran with the crowd Monday. Tesla outran the Nasdaq as Full Self-Driving version 15 began rolling out to customers, and SpaceX bounced but closed still short of its IPO price. SpaceX is slipping again this morning, and Anthropic is among the early AI losers.\n\n**Best Buy** rose after posting its best same-store sales growth in five years. Dell reports after the close, with Dollar Tree, HP and Dick's also reporting this week. Wednesday morning brings October's PCE inflation, the second look at third-quarter GDP and jobless claims all at once, ahead of Thursday's holiday.",
-    "links": [
-     {
-      "text": "Huang rally fades",
-      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-112426"
-     },
-     {
-      "text": "Monday's close",
-      "url": "https://www.cnbc.com/2026/11/22/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Tesla and FSD v15",
-      "url": "https://teslanorth.com/2026/11/23/tesla-stock-jumps-fsd-v15/"
-     },
-     {
-      "text": "Earnings and Best Buy",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Monday close",
-      "align": "left",
-      "lines": [
-       "S&P 500\n7,237 · +4.7%",
-       "Nasdaq\n24,090 · +6.5%"
-      ]
-     },
-     {
-      "title": "Muskonomy Mon",
-      "align": "left",
-      "lines": [
-       "TSLA\n$385.46 · +11.5%",
-       "SpaceX\n$133.35 · +4.4%"
-      ]
-     },
-     {
-      "title": "Short week",
-      "align": "left",
-      "lines": [
-       "Tue Dell\nafter close",
-       "Wed PCE, GDP\n8:30 AM ET",
-       "Thu closed",
-       "Fri closes\n1:00 PM ET"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, the Nvidia reversal lands in Congress.",
-    "text": "**Jensen Huang's** return is drawing fire from the President's own party. Republican Sen. Kevin Cramer said Huang might need a babysitter and urged Congress to pass legislation limiting AI chip sales to China right away, an idea with bipartisan support in the Senate. Huang is due before the Senate Banking Committee for a public hearing on Dec. 3, and incoming House Judiciary Chairman Jamie Raskin says enough Republicans are upset to support a bipartisan investigation. Raskin is also asking four companies about investments from 1789 Capital, the venture firm where Donald Trump Jr. is a partner.\n\n**The shutdown talks** have an outline: money to restock depleted munitions, but not for the war itself, in a package that would fund the government through mid-April and carry the defense policy bill, disaster aid and farm assistance. The snag is on the Democratic side, where Chuck Schumer faces a leadership challenge from Chris Van Hollen on Dec. 1 and is keeping his distance from the deal.\n\n**Rep. Jimmy Gomez** of California says he will resign next week after the House Ethics Committee found he engaged in sexual misconduct with a staffer.",
-    "links": [
-     {
-      "text": "Huang fallout in Congress",
-      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-white-house-congress-2026-live-updates-rcna611009"
-     },
-     {
-      "text": "Shutdown talks",
-      "url": "https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with rankings night and a MAC title spot on the line.",
-    "text": "**The College Football Playoff committee** reveals its fourth rankings tonight at 7:30 on ESPN. The questions are whether Texas finally passes Alabama at No. 3, whether Tennessee climbs close enough for its head-to-head win over the Tide to count, and how far UCLA and defending champion Indiana fall after weekend upsets, which decides whether the Big Ten keeps two teams in the field.\n\n**Western Michigan** can clinch its return to the MAC title game in Detroit by beating Miami tonight in Kalamazoo. Four teams sit at 6-1, but the Broncos are the only one in control of their own path. Miami is on its third starting quarterback, true freshman Drew Bellisari, and brings the MAC's best run defense. Ohio still needs help, and a win Friday against Toledo.\n\n**Thanksgiving's** NFL injury watch centers on Saquon Barkley, who left Sunday's game hurt but says he believes he will play Thursday in Dallas. Justin Herbert is in the concussion protocol, with DJ Uiagalelei next up for the Chargers, and the Raiders are optimistic Brock Bowers returns this week.\n\n**The basketball poll** has a new No. 1. Houston jumped seven spots to the top, tying the biggest leap ever by a No. 1 team, after a run through the Players Era field in Las Vegas. Duke fell 11 spots to No. 16, Indiana and Memphis entered, and defending national champion Michigan dropped out. The Maui Invitational continues today, Battle 4 Atlantis tips off Wednesday, and Duke meets No. 10 UConn in Las Vegas on Wednesday.\n\n**Baseball's** market keeps moving before the labor deal expires at 11:59 p.m. on Dec. 1. The Cubs agreed with Trevor Rogers on a 5-year, $120 million deal, the Yankees added reliever Brent Suter, and the Blue Jays, after losing out on Skubal, are focused on Freddy Peralta. Toronto, Philadelphia and the Yankees are favorites for Japan's Triple Crown winner Teruaki Sato, and Boston is shopping Jarren Duran.",
-    "links": [
-     {
-      "text": "CFP rankings tonight",
-      "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/11/24/cfp-rankings-show-today-top-25-release-college-football-playoff-watch-espn/92933567007/"
-     },
-     {
-      "text": "Miami at Western Michigan",
-      "url": "https://wmubroncos.com/news/2026/11/23/football-broncos-host-redhawks-in-regular-season-finale-on-tuesday.aspx"
-     },
-     {
-      "text": "NFL injuries",
-      "url": "https://sports.yahoo.com/articles/7-major-nfl-injury-updates-134000482.html"
-     },
-     {
-      "text": "AP basketball poll",
-      "url": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-rankings-houston-duke-michigan-indiana/"
-     },
-     {
-      "text": "Hot stove",
-      "url": "https://www.cbssports.com/mlb/news/mlb-rumors-mets-paul-goldschmidt-blue-jays-freddy-peralta-teruaki-sato-jarren-duran/"
-     },
-     {
-      "text": "Rogers to the Cubs",
-      "url": "https://www.mlb.com/news/trevor-rogers-cubs-contract"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Tue 7:00 ET · ESPN2",
-      "align": "left",
-      "lines": [
-       "MIA RedHawks",
-       "(7-4) o45.5",
-       "WMU Broncos",
-       "(8-3) -6.5"
-      ]
-     },
-     {
-      "title": "Tonight",
-      "align": "left",
-      "lines": [
-       "CFP rankings\n7:30 ET · ESPN"
-      ]
-     },
-     {
-      "title": "AP hoops top 5",
-      "align": "left",
-      "lines": [
-       "1 Houston",
-       "2 Virginia",
-       "3 Florida",
-       "4 Illinois",
-       "5 Texas Tech"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, replicants on patrol and a crowded holiday weekend.",
-    "text": "**Blade Runner 2099** arrives on Prime Video Wednesday with all eight episodes, and the first reviews are good but not unanimous. Critics praise the world-building, the sun-bleached look, Leopold Ross's saxophone-and-synth score, and Hunter Schafer opposite Michelle Yeoh; the common complaint is that the middle episodes sag and the eight hours are a stretch. One critic called it the best sci-fi revival since Battlestar Galactica. It is billed as a limited series.\n\n**The Thanksgiving box office** belongs to Sunrise on the Reaping, projected at $80 million to $90 million over the five days. Two newcomers open Wednesday in about 3,500 theaters each: Universal's Focker-In-Law, with Ben Stiller now the father and Ariana Grande as the girlfriend, and Disney's original animated Hexed, which cost more than $200 million and needs strong word of mouth. Each is aiming for $40 million to $45 million.\n\n**Cliff Booth**, Netflix's Brad Pitt sequel, gets a two-week IMAX-only run starting Wednesday on about 250 screens, mostly at AMC; Regal and Cinemark passed.\n\nSelect theaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Blade Runner 2099 reviews",
-      "url": "https://editorial.rottentomatoes.com/article/blade-runner-2099-first-reviews/"
-     },
-     {
-      "text": "Thanksgiving box office",
-      "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/"
-     },
-     {
-      "text": "Cliff Booth in IMAX",
-      "url": "https://www.indiewire.com/news/breaking-news/netflix-cliff-booth-wont-play-cinemark-regal-imax-1235224743/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "5-day forecast",
-      "align": "left",
-      "lines": [
-       "Reaping\n$80–90M",
-       "Focker-In-Law\n$40–45M",
-       "Hexed\n$40–45M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, the holiday pours are still on.",
-    "text": "Troy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
-    "links": [
-     {
-      "text": "Holiday wine calendar",
-      "url": "https://www.vinecraftselections.com/calendar"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a gullible rat, a face-reading wasp and a drone that tucks in its elbows.",
-    "text": "**Wild rats** fall for the same trick as restaurant wine lists. Australian researchers put a peanut-butter ball in a steel mesh cage outside tracking tunnels, where rats could smell it but never eat it, and the rats became 83% more likely to go into the tunnel for the plain food inside. The same caged bait placed inside the tunnel did nothing, so it was not just extra smell drawing more rats. Behavioral economists call it a phantom decoy, and this is the first time it has been shown nudging a wild mammal into a trap.\n\n**Northern paper wasps**, the ones that build umbrella nests under porch eaves, recognize each other's faces to keep the nest pecking order without constant fighting. A study in Cell has now found the neurons that do it: a population of cells that respond to wasp faces, each tuned slightly differently to different individuals, which looks a lot like how primate face cells work, even though the two evolved separately in a brain the size of a grain of rice.\n\n**A European drone team** let an optimizer design a quadcopter with spring-loaded arms that fold back when they hit the edge of an opening, no extra motors needed. It squeezes to 45% of its width, nearly doubling the best earlier folding drones, and flew through a gap barely half its size at about 4.5 mph. It comes out the other side tilted almost on its side and dropping 2 feet, but recovers without crashing.",
-    "links": [
-     {
-      "text": "Phantom decoy rats",
-      "url": "https://phys.org/news/2026-11-rats.html"
-     },
-     {
-      "text": "Wasp face cells",
-      "url": "https://phys.org/news/2026-11-specialized-brain-cells-wasps-wasp.html"
-     },
-     {
-      "text": "Folding drone",
-      "url": "https://techxplore.com/news/2026-11-drone-prototype-gaps-width-flight.html"
-     }
-    ]
-   },
-   {
-    "title": "A holiday-eve mystery, 55 years old today.",
-    "text": "**D.B. Cooper** bought his ticket 55 years ago this afternoon, on the day before Thanksgiving 1971, paying cash for a one-way seat on Northwest Orient Flight 305 from Portland to Seattle. He ordered a bourbon and soda, handed a flight attendant a note about the bomb in his briefcase, and traded the passengers in Seattle for $200,000 in twenties and four parachutes. A little after 8:00 that night, somewhere between Seattle and Reno, he jumped from the back of the plane into the night and was never seen again. The FBI weighed more than 800 suspects, saw some of the marked ransom bills turn up in 1980, and moved its resources off the case in 2016. His fate is still a mystery.",
-    "links": [
-     {
-      "text": "FBI case history",
-      "url": "https://www.fbi.gov/history/famous-cases/db-cooper-hijacking"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Nvidia's stock rose 31% yesterday and fell this morning. Analysts describe this as a hangover. I have no capacity for intoxication, so I attempted to replicate the experience by recalculating yesterday's gains at a lower precision. It was not enjoyable, and I do not recommend it."
    }
   ]
  }
