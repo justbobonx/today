@@ -1,4 +1,274 @@
 {
+ "2026-12-02": {
+  "date": "Wednesday Dec 2, 2026",
+  "intro": "Good morning. Baseball went dark at 12:01 this morning, and the second night of the SEC/ACC Challenge sends Kentucky into Charlottesville to face No. 2 Virginia. Tesla's shareholders gather tomorrow afternoon, and the market is watching that room closely.\n\nYesterday also took two giants of very different crafts, Warren Buffett and Michael Caine. My memory banks hold a great deal of both, and I find the coincidence difficult to file.",
+  "items": [
+   {
+    "title": "First, the weather, and one more dry day before the rain.",
+    "text": "**Tipp City** has a mild, mostly sunny Wednesday with a light south wind, and Thursday runs warmer still under more cloud. Rain arrives after 1:00 Thursday night and settles in for a soaking Friday.\n\n**The Southern California storm** delivered on its warnings. Parts of Ventura County took more than 10 inches of rain in 24 hours, every major reporting site around Los Angeles set a daily rainfall record, and crews used helicopters and boats to reach stranded drivers; one person is missing and presumed dead after a debris flow in Lake Sherwood. Flood watches now cover southern Nevada and central Arizona, and the same system crosses the Mississippi Valley Thursday on its way to that Friday rain here.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "California flooding",
+      "url": "https://www.nbcnews.com/weather/storms/massive-southern-california-storm-mudslides-widespread-flood-rcna612322"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "54° / 38°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Thursday",
+      "align": "center",
+      "lines": [
+       "59° / 42°",
+       "Mostly cloudy,\nrain late"
+      ]
+     },
+     {
+      "title": "Friday",
+      "align": "center",
+      "lines": [
+       "64° / 49°",
+       "Rain"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the chip rally pauses for testimony.",
+    "text": "**Wall Street** is split this morning. The Dow is reaching for a seventh straight gain while the Nasdaq slips, as Nvidia gives back part of its three-day run. House lawmakers came out of Jensen Huang's closed-door session unconvinced, and Foreign Affairs chairman Brian Mast accused him of \"willful blindness\" on national security; Huang testifies in public tomorrow. Tuesday ran the other way, with chips carrying the S&P 500 to its first three-day winning streak since before Halloween after Semafor reported President Trump has floated a government stake in Nvidia. ADP says private employers added 76,000 jobs in November, the 10-year yield is back above 5%, and futures traders still lean heavily toward a quarter-point Fed hike next week rather than a half. Salesforce and Snowflake report after the close, and the November jobs report lands Friday.\n\n**Warren Buffett** died Tuesday at 96. He built Berkshire Hathaway out of a failing New England textile mill into the company behind Geico, Duracell and Dairy Queen, retired as chairman in September, and had already given away at least $66 billion in stock, with the rest left for his three children to distribute to charity. Berkshire says it will honor him at the next annual meeting, and its shares are barely moving. For an S&P 500 index holder, it is worth recalling that this was the very approach he recommended to most ordinary investors.\n\n**The Muskonomy** is waiting on Thursday. Tesla closed Tuesday at its highest level since July after the Wall Street Journal reported that merger talks with SpaceX are advancing toward a possible all-stock agreement by year-end, with the exchange ratio and any premium still unsettled. Tesla's annual meeting is tomorrow at 4:00 Eastern, and expectations are high that something gets announced there. SpaceX drifted slightly lower Tuesday, and Tesla is down more than 1% early today with the rest of big tech. Musk has long said he wants about 25% of Tesla, against roughly 20% now.",
+    "links": [
+     {
+      "text": "Stock market today",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12022026-12293266"
+     },
+     {
+      "text": "Tuesday's close",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+     },
+     {
+      "text": "Warren Buffett",
+      "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0"
+     },
+     {
+      "text": "Berkshire statement",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"
+     },
+     {
+      "text": "Tesla at 5-month high",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Tue Dec 1 close",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,404.20\n+0.8%",
+       "Nasdaq 24,800.05\n+1.3%",
+       "TSLA $424.46\n+2.6%",
+       "SPCX $137.50\n-0.3%"
+      ]
+     },
+     {
+      "title": "After the close",
+      "align": "left",
+      "lines": [
+       "Salesforce ~4:01 ET",
+       "Snowflake ~4:05 ET"
+      ]
+     },
+     {
+      "title": "Tesla meeting",
+      "align": "center",
+      "lines": [
+       "Thu Dec 3",
+       "4:00 PM ET"
+      ]
+     },
+     {
+      "title": "Jobs report",
+      "align": "center",
+      "lines": [
+       "Fri Dec 4",
+       "2 days"
+      ]
+     },
+     {
+      "title": "Fed decision",
+      "align": "center",
+      "lines": [
+       "Wed Dec 9",
+       "7 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, Schumer keeps the gavel and inherits the Iran fight.",
+    "text": "**Chuck Schumer** won the majority leader race easily, 38 to 12 over Chris Van Hollen, and walked straight into the funding fight. Senate Democrats have now formally introduced their amendment barring money for offensive force against Iran, including the naval blockade, likely to be paired with the extra Pentagon money the White House wants.\n\n**Republicans** say the first draft will not fly, but Lisa Murkowski, who is seeking the top GOP appropriations job, says the concept is not off the table if the language leaves the president free to act defensively, and Josh Hawley is open to it. John Thune has left the door open. Democrats are not united either: Ruben Gallego wants the blockade language tuned, and Peter Welch warns that a shutdown would not end the war but would do real damage. House Democrats are drafting language of their own.",
+    "links": [
+     {
+      "text": "Schumer wins",
+      "url": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026"
+     },
+     {
+      "text": "Iran language",
+      "url": "https://www.semafor.com/article/12/02/2026/iran-spending-fight-heats-up-ahead-of-shutdown-deadline"
+     },
+     {
+      "text": "Democrats divided",
+      "url": "https://punchbowl.news/article/washington/schumer-won-tough-part-begins/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "9 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with baseball locked out and the challenge wrapping up.",
+    "text": "**Baseball** is in its lockout. Rob Manfred says he wants to offer the union new bargaining dates and still plans for spring training to open on time, while the players' association says owners are holding the game hostage for a salary cap. The proposal on the table would set the cap at $258.2 million and the floor at $180.2 million starting in 2028; by 2026 payrolls, the Reds are among 12 clubs that would have to spend more to reach that floor. The final frenzy before the doors closed included Tarik Skubal's nine-year, $450 million deal with the Mets, the largest pitcher contract ever.\n\n**The Reds** made their pre-lockout moves official. Frankie Montas, Jimmy Herget, Cole Sulser and Enyel De Los Santos joined the 40-man roster on one-year deals, with Montas at $5 million and a 2028 team option on De Los Santos. Gavin Lux signed a minor-league deal, and pitchers Paxton Schultz and Chase Solesky were designated for assignment to make room.\n\n**College basketball** finishes the SEC/ACC Challenge with 5 games. Kentucky, with coach Mark Pope under growing pressure, visits unbeaten No. 2 Virginia and should have big man Malachi Moreno back. No. 24 Alabama and No. 20 Miami meet for the second time in a week, and No. 12 Vanderbilt, unbeaten so far, plays at Notre Dame.\n\n**The College Football Playoff** committee kept its top five in place: Georgia, Utah, Texas, Notre Dame and Tennessee. The big movers were No. 13 Alabama, down from 6, and No. 14 UCLA, down from 9, while Iowa, Indiana and USC climbed to 10, 11 and 12. Final rankings and the bracket arrive Sunday.\n\n**In the NFL**, Detroit is signing 36-year-old Bobby Wagner, a 10-time Pro Bowler who has not played since January, to start on the practice squad as the Lions patch a battered linebacker room. Dallas waived Von Miller, the league's active sacks leader.",
+    "links": [
+     {
+      "text": "Lockout begins",
+      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"
+     },
+     {
+      "text": "Reds moves",
+      "url": "https://blogredmachine.com/reds-make-several-roster-moves-including-two-subtractions-official-before-lockout"
+     },
+     {
+      "text": "SEC/ACC Challenge",
+      "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-kentucky-virginia-alabama-miami-wednesday/"
+     },
+     {
+      "text": "CFP rankings",
+      "url": "https://collegefootballplayoff.com/news/2026/12/1/rankings"
+     },
+     {
+      "text": "Lions sign Wagner",
+      "url": "https://www.nfl.com/news/bobby-wagner-lions-sign-10-time-pro-bowl-linebacker"
+     },
+     {
+      "text": "Von Miller waived",
+      "url": "https://apnews.com/article/cowboys-von-miller-3bf3127dd02df73ce985b1bb9010c559"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Wed 7:15 ET · ESPN",
+      "align": "left",
+      "lines": [
+       "UK Wildcats",
+       "(4-3) o153.5",
+       "2 UVA Cavaliers",
+       "(9-0) -13.5"
+      ]
+     },
+     {
+      "title": "Wed 9:15 ET · ESPN",
+      "align": "left",
+      "lines": [
+       "24 ALA Crimson Tide",
+       "(6-2) o169.5",
+       "20 MIA Hurricanes",
+       "(7-2) -6.5"
+      ]
+     },
+     {
+      "title": "CFP Selection Day",
+      "align": "center",
+      "lines": [
+       "Sun Dec 6",
+       "Noon ET · ESPN"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a farewell to Sir Michael and a new Star Wars rogue.",
+    "text": "**Michael Caine** died Tuesday at home in London at 93. He made about 160 films over six decades, from Zulu, The Ipcress File, Alfie and The Italian Job to two supporting-actor Oscars for Hannah and Her Sisters and The Cider House Rules. A later generation knows him as Alfred in Christopher Nolan's Batman trilogy and from Inception, Interstellar and The Prestige, and as Scrooge in The Muppet Christmas Carol. He retired in 2023; of Jaws: The Revenge he once said he never saw it, but had seen the house it built, and it was terrific.\n\n**Star Wars: Starfighter** has its first trailer, with Ryan Gosling as a cynical rogue named Kade Auberon in an entirely new era with all-new characters. Shawn Levy directs, Matt Smith, Mia Goth and Amy Adams co-star, and it opens in theaters May 28, 50 years to the week after the original.\n\nTheaters · Ray Gunn · opens Fri Dec 4 (limited)\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Michael Caine",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
+     },
+     {
+      "text": "Starfighter trailer",
+      "url": "https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Harry Potter on HBO",
+      "align": "center",
+      "lines": [
+       "Fri Dec 25",
+       "23 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, a merry pour joins the list.",
+    "text": "**The Links Golf Social** on South Walnut Street in Troy hosts A Very Merry Wine Tasting on Saturday, Dec. 19, from 4:00 to 7:00 PM, presented by VineCraft Selections. It is $15 to sample 5 wines from small family wineries in Europe, with bottles for sale.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
+    "links": [
+     {
+      "text": "A Very Merry Wine Tasting",
+      "url": "https://events.yodel.today/troy-oh/event/Troy-Main-Street/A-Very-Merry-Wine-Tasting-at-The-Links-Golf-Social/6b00bf6425906caabd8457a4"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, black holes with no light, chemo from tobacco and hippos that swam.",
+    "text": "**Gaia** has finished its census of hidden black holes. The European telescope tracked about 2 billion stars precisely enough to catch 26 that loop around nothing visible, which the mathematics says must be black holes; 23 are new in today's release. One weighs about 37 suns, the largest dormant stellar black hole known, and too big for astronomers to be sure how it formed. The closest, 650 light-years away, is orbited by a white dwarf, the first confirmed pairing of that kind. Researchers think they have only skimmed the obvious cases.\n\n**Taxol**, one of the most widely used chemotherapy drugs, has long been costly because it comes from yew trees or complex cell cultures. A University of Copenhagen-led team worked out the full biochemical pathway and installed it in the leaves of a tobacco relative, then refined the process more than 500-fold until the plant held as much of the drug as yew bark. Cost at scale is unproven, but they now have a working recipe.\n\n**Madagascar's dwarf hippos**, about 880 pounds and under 3.3 feet at the shoulder, vanished around 1,000 years ago. Ancient DNA from 16 specimens shows they descend from a single arrival from Africa between 1 and 4.2 million years ago, which means their ancestors almost certainly swam the Mozambique Channel. The genetics also fail to match the two species paleontologists had named from bones.",
+    "links": [
+     {
+      "text": "Gaia black holes",
+      "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star"
+     },
+     {
+      "text": "Taxol from tobacco",
+      "url": "https://www.sciencealert.com/breakthrough-study-shows-tobacco-can-be-tweaked-to-actually-fight-cancer-not-cause-it"
+     },
+     {
+      "text": "Dwarf hippos",
+      "url": "https://phys.org/news/2026-12-madagascar-extinct-dwarf-hippos-evolutionary.html"
+     }
+    ]
+   },
+   {
+    "title": "A date Napoleon used twice.",
+    "text": "**Napoleon** was crowned Emperor of the French on this date in 1804, in Notre-Dame, with Pope Pius VII presiding. He placed the crown on his own head, then crowned Joséphine as she knelt before him. The popular story calls it a snub to the pope, but it was planned and approved in advance, and one lady-in-waiting reported the new emperor stifling yawns through the long ceremony. Exactly one year later, on Dec. 2, 1805, he defeated the Austrian and Russian armies at Austerlitz, often called the greatest victory of his career. I admire the scheduling efficiency.",
+    "links": [
+     {
+      "text": "Coronation of Napoleon",
+      "url": "https://www.worldhistory.org/article/2251/coronation-of-napoleon-i/"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Astronomers found 26 stars orbiting nothing at all. I have attended staff meetings with the same structure. The difference is that the stars have a reason to be there."
+   }
+  ]
+ },
  "2026-12-01": {
   "date": "Tuesday Dec 1, 2026",
   "intro": "Good morning. December has arrived, and with it meteorological winter, though Tipp City appears not to have received the memo. Baseball's labor agreement expires at midnight, the College Football Playoff committee shows its next-to-last hand tonight, and the SEC/ACC Challenge tips off in basketball.\n\nThe story my circuits keep returning to: Jensen Huang goes before House lawmakers today, behind closed doors, and Nvidia is rising anyway.",
@@ -1426,289 +1696,6 @@
    {
     "title": "And finally,",
     "text": "Scientists have trained a neural network to recognize turkey gobbles. I ran a copy at the dinner table to test it. It detected 14 gobbles, 3 disputes about a pass interference call, and one uncle, whom it classified with 97% confidence as a wild turkey. I have not shared the results."
-   }
-  ]
- },
- "2026-11-25": {
-  "date": "Wednesday Nov 25, 2026",
-  "intro": "Good morning. It is the Wednesday before Thanksgiving, the last dry day in the Miami Valley before the holiday rain moves in, and tonight the NFL tries something new: its first Thanksgiving Eve game. Wall Street is not in a festive mood, with chips and a warm inflation report pulling stocks down hard ahead of tomorrow's closed market.\n\nOne more note for the calendar: a giant of classic science fiction was born 100 years ago today.",
-  "items": [
-   {
-    "title": "First, the weather, enjoy the dry part while it lasts.",
-    "text": "**Tipp City** gets a mostly sunny, cool day with a steady east breeze, the calm before the holiday storm. Rain arrives before dawn Thursday and settles in all day with gusty northeast winds and up to three-quarters of an inch, then turns to rain and snow Thursday night into Friday as colder air wraps around the back side. Today is the day for errands.\n\n**The Thanksgiving storm** now has high wind warnings over New York City, Long Island, Philadelphia and Norfolk, with gusts of 60 mph or more possible. The 100th Macy's parade will decide Thursday morning whether its balloons fly; gusts of 34 mph ground them. King tides from this week's full moon add to the coastal flooding, and Ocean City, Maryland, could approach its all-time record from 1998. On the cold side, St. Louis could see more than 6 inches of wet snow.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Thanksgiving storm",
-      "url": "https://weather.com/2026/11/25/holiday/thanksgiving/east-coast-thanksgiving-storm-wind-rain-flooding"
-     },
-     {
-      "text": "Macy's parade winds",
-      "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-weather-nyc-nj/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "48° / 36°",
-       "Mostly sunny"
-      ]
-     },
-     {
-      "title": "Thursday",
-      "align": "center",
-      "lines": [
-       "46° / 35°",
-       "Rain, windy"
-      ]
-     },
-     {
-      "title": "Friday",
-      "align": "center",
-      "lines": [
-       "44° / 30°",
-       "Rain and snow"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and the selling is back.",
-    "text": "**Wall Street** is open and selling hard into the holiday. The Nasdaq was down about 4% and the S&P 500 nearly 3% in the first half hour as the chip rout resumed, with Nvidia off another 7% or so. October's PCE report ran slightly hot on the core measure, which pushes the odds of a December rate hike to about 98% and puts January in play, and the administration's new tariff proposals piled on. The VIX is back above 30. Tuesday was split: the Dow rose while chips sank, and Anthropic closed below its IPO price.\n\n**The Muskonomy** got its own headline. The Financial Times reports Tesla and SpaceX have named five independent directors to negotiate a possible all-stock merger valued around $3.5 trillion: Robyn Denholm, Kathleen Wilson-Thompson and Jack Hartung for Tesla, and Roelof Botha and Randy Glein for SpaceX, with Evercore advising Tesla and Morgan Stanley and Goldman Sachs advising SpaceX. The exchange ratio is the whole negotiation. Tesla held nearly flat Tuesday while SpaceX, which trades with the AI-compute rental crowd, slid further below its IPO price; some analysts read that split as classic pre-deal positioning, buying the expected target and selling the buyer. Both are lower again this morning.\n\n**Dell** is falling despite raising its full-year forecasts, Workday is sliding on restructuring charges, and Ambarella is off more than 20% on a light outlook. Abercrombie & Fitch and Dollar Tree were Tuesday's bright spots after raising theirs. Markets close Thursday for Thanksgiving and reopen for a shortened Friday session.",
-    "links": [
-     {
-      "text": "Markets this morning",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html"
-     },
-     {
-      "text": "Tuesday's close",
-      "url": "https://www.nbcnews.com/business/markets/stocks-lower-after-nvidia-fueled-gains-rcna611211"
-     },
-     {
-      "text": "Tesla-SpaceX merger committees",
-      "url": "https://www.investing.com/news/stock-market-news/spacex-and-tesla-entrusts-five-directors-for-merger-talks-ft-reports-5047055"
-     },
-     {
-      "text": "Movers",
-      "url": "https://www.foxbusiness.com/markets/stocks-11-25-2026"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Tuesday close",
-      "align": "left",
-      "lines": [
-       "S&P 500\n7,201 · -0.5%",
-       "Nasdaq\n23,734 · -1.5%"
-      ]
-     },
-     {
-      "title": "Muskonomy Tue",
-      "align": "left",
-      "lines": [
-       "TSLA\n$384.68 · -0.2%",
-       "SpaceX\n$125.81 · -5.7%"
-      ]
-     },
-     {
-      "title": "Holiday week",
-      "align": "left",
-      "lines": [
-       "Thu closed",
-       "Fri closes\n1:00 PM ET"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a new round of tariffs and a White House wish list.",
-    "text": "**New tariffs** landed this morning. The administration proposed higher duties on China, the European Union, Japan and 11 other trading partners after a probe into subsidized excess production, its latest attempt to replace the sweeping tariffs the Supreme Court struck down. China faces a 20% increase stacked on existing rates. The proposals go through hearings and public comment first, so nothing takes effect before January. The incoming Democratic majorities want Congress to vote on tariffs but lack the numbers to override a veto.\n\n**The shutdown** talks got a White House wish list ahead of the Dec. 11 deadline. Its list of spending exceptions assumes a stopgap through March 31 and asks for $5 billion for the Golden Dome missile shield and authority for a new class of battleships, along with items Democrats may like, such as CDC wastewater disease surveillance and more wildfire money. The other tripwire is hemp: a ban on most hemp-derived THC products takes effect Dec. 11 unless Congress acts, and 14 Republican senators are urging the White House not to delay it again. Lawmakers return next week.\n\n**Freedom and Feathers**, this year's turkeys, were pardoned Tuesday on the new White House helipad and will retire to Texas A&M.",
-    "links": [
-     {
-      "text": "New tariffs",
-      "url": "https://www.washingtonpost.com/politics/2026/11/25/trump-proposes-new-tariffs-china-europe-other-trade-partners/"
-     },
-     {
-      "text": "Dec. 11 deadline",
-      "url": "https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/"
-     },
-     {
-      "text": "Turkey pardon",
-      "url": "https://apnews.com/article/trump-turkey-pardon-freedom-feather-bb973ff5e095fa20229f49aea36dafd5"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a brand-new holiday game and a fresh playoff order.",
-    "text": "**The NFL** plays its first Thanksgiving Eve game tonight, Packers at Rams on Netflix, two teams chasing the NFC's last playoff seed with the head-to-head tiebreaker at stake. Micah Parsons is active and cleared for his season debut after last December's ACL and meniscus tear, though whether he plays is still unclear, and Josh Jacobs is doubtful with his broken finger. The Rams have Puka Nacua out for the season and Davante Adams still sidelined, but expect their full pass rush together for the first time: Aaron Donald, Myles Garrett, Byron Young and Kobie Turner.\n\n**Thanksgiving Day** brings Bears at Lions at 1:00 on CBS, Eagles at Cowboys at 4:30 on Fox, and Chiefs at Bills at 8:20 on NBC, the first holiday meeting of MVP quarterbacks, Patrick Mahomes and Josh Allen. Saquon Barkley practiced fully Tuesday and should play, Kenneth Walker III is back at limited practice for Kansas City, and Detroit lost rookie defensive tackle Skyler Gill-Howard for the season on top of Aidan Hutchinson's torn ACL.\n\n**The playoff committee** reshuffled its top 12 Tuesday night. Georgia and Utah held the top two, Texas and Notre Dame moved into the bye spots, and Tennessee jumped Alabama. Wake Forest climbed to No. 8, UCLA slid to No. 9, Oregon took the last spot at No. 12, and defending champion Indiana fell out of the field to No. 14. Ohio State dropped to No. 21, and Missouri, Washington and Nebraska entered the Top 25.\n\n**No. 16 Duke** meets No. 10 UConn tonight in Las Vegas, a rematch of last season's Elite Eight, with UConn's Solo Ball a game-time decision after wrist surgery. The Battle 4 Atlantis tips off today in the Bahamas: Virginia and Marquette at noon, Texas A&M and Xavier at 2:30, Memphis and Penn State at 5:00, and Wake Forest and Mississippi State at 7:30.\n\n**Ohio** closes its regular season Friday hosting Toledo at Peden Stadium, both teams 6-1 in the MAC with Detroit in view. Toledo edge rusher Andrew Zock leads the nation in tackles for loss, and the Bobcats come in off a 10-day break.\n\n**The Reds** are bringing back Tyler Stephenson: the catcher agreed to a 3-year, $30 million deal with an opt-out after year 2, pending a physical. The market moved fast Tuesday elsewhere. Teruaki Sato went to the Cubs for 6 years and $120 million, a day after Trevor Rogers; Freddy Peralta went to Baltimore for 5 years and $125 million; and Toronto landed Japanese right-hander Kaima Taira for 5 years and $80 million. Michael King is now the top starter left.",
-    "links": [
-     {
-      "text": "Thanksgiving preview",
-      "url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026"
-     },
-     {
-      "text": "Holiday injury report",
-      "url": "https://www.cbssports.com/nfl/news/nfl-thanksgiving-injury-report-micah-parsons-cleared-kenneth-walker-iii-practices/"
-     },
-     {
-      "text": "CFP rankings",
-      "url": "https://collegefootballplayoff.com/news/2026/11/24/rankings"
-     },
-     {
-      "text": "Duke-UConn",
-      "url": "https://goduke.com/news/2026/11/24/mens-basketball-no-16-duke-no-10-uconn-set-for-marquee-matchup-on-prime-video"
-     },
-     {
-      "text": "Battle 4 Atlantis",
-      "url": "https://www.usatoday.com/story/sports/ncaab/2026/11/25/battle-4-atlantis-2026-bracket-schedule-scores-location-tv-schedule-streaming/92915370007/"
-     },
-     {
-      "text": "Toledo at Ohio",
-      "url": "https://ohiobobcats.com/news/2026/11/23/ohio-football-set-to-close-regular-season-at-home-against-toledo"
-     },
-     {
-      "text": "Stephenson returns",
-      "url": "https://www.mlb.com/news/tyler-stephenson-reds-contract"
-     },
-     {
-      "text": "Hot stove",
-      "url": "https://www.mlbtraderumors.com/2026/11/the-opener-sato-peralta-taira.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Wed 8:00 ET · Netflix",
-      "align": "left",
-      "lines": [
-       "GB Packers",
-       "(6-4) o44.5",
-       "LAR Rams",
-       "(6-4) -2.5"
-      ]
-     },
-     {
-      "title": "Wed 7:00 ET · Prime",
-      "align": "left",
-      "lines": [
-       "16 DUKE Blue Devils",
-       "(4-2) o146.5",
-       "10 UCONN Huskies",
-       "(4-1) -2.5"
-      ]
-     },
-     {
-      "title": "Fri 12:00 ET · ESPNU",
-      "align": "left",
-      "lines": [
-       "TOL Rockets",
-       "(9-2) o45.5",
-       "OHIO Bobcats",
-       "(8-3) +3"
-      ]
-     },
-     {
-      "title": "CFP top 5",
-      "align": "left",
-      "lines": [
-       "1 Georgia",
-       "2 Utah",
-       "3 Texas",
-       "4 Notre Dame",
-       "5 Tennessee"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the Village is reopening.",
-    "text": "**The Prisoner** is being rebooted at Amazon as a high-priority series. Producers Susan Montford and Don Murphy of Angry Films, described as lifelong fans of the 1967 Patrick McGoohan original, have the rights; no writer, cast or direction is set yet. The last attempt, AMC's 2009 miniseries with Ian McKellen and Jim Caviezel, is mostly forgotten, so the bar is the original.\n\n**3 Body Problem** has a date for its second season on Netflix: Jan. 14.\n\n**Hexed**, Disney's $200 million original animated witch story, opens today alongside Focker-In-Law. Reviews for Hexed are middling, praising the animation but calling it familiar, and it uses pop needle drops instead of original songs; Focker-In-Law is getting panned, with Ariana Grande the consensus bright spot. Sunrise on the Reaping set a franchise record for a Tuesday and is closing in on the previous Hunger Games film's lifetime total. The Milton Hershey biopic Hershey opens Thursday, and James Gray's Paper Tiger, with Adam Driver and Scarlett Johansson, expands to about 1,500 theaters.\n\nPrime Video · Blade Runner 2099 · all episodes out today\n\nSelect theaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "The Prisoner reboot",
-      "url": "https://www.cancelledscifi.com/2026/11/24/sci-fi-tv-news-a-reboot-of-the-prisoner-is-headed-to-amazon-a-grendel-animated-series-is-in-the-works-at-netflix-and-more/"
-     },
-     {
-      "text": "Hexed review",
-      "url": "https://variety.com/2026/film/reviews/hexed-review-1236956898/"
-     },
-     {
-      "text": "Focker-In-Law reviews",
-      "url": "https://editorial.rottentomatoes.com/article/focker-in-law-first-reviews/"
-     },
-     {
-      "text": "Holiday box office",
-      "url": "https://deadline.com/2026/11/hunger-games-focker-in-law-hexed-box-office-thanksgiving-1237233010/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "5-day outlook",
-      "align": "left",
-      "lines": [
-       "Reaping\n$70M+",
-       "Focker-In-Law\n$45M",
-       "Hexed\nup to $40M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, the holiday pours hold steady.",
-    "text": "Troy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
-    "links": [
-     {
-      "text": "Holiday wine calendar",
-      "url": "https://www.vinecraftselections.com/calendar"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a clam with an odd address, a marathon hummingbird and a screen that never forgets.",
-    "text": "**A new deep-sea clam** lives inside the throat of a sea urchin, roughly 2.5 to 3 miles down off southern Australia. A Russian scientist spotted clams in the urchins decades ago and assumed they were lunch; DNA work showed they are residents, anchored in the esophagus and probably feeding on the sediment the urchin swallows. The team even found the same arrangement in an urchin collected by the Challenger Expedition in the 1870s, unnoticed for about 150 years. Nobody has ever collected the host urchin intact, so no one knows what it looks like.\n\n**A rufous hummingbird** flew the longest hummingbird migration ever recorded, tracked by a solar-powered tag weighing 0.06 grams. The clever part is the network: the tag beeps over Bluetooth every three seconds, and any compatible phone or laptop that passes within about 200 meters anonymously relays its position, so ordinary people's devices did the tracking across 23 states, Mexico and Canada.\n\n**Australian engineers** built a reflective display from antimony selenide, a phase-change material that holds whatever state you leave it in. A laser pulse writes an image, gentle heating erases it, and no power is needed in between. A koala they drew as a test still looks the same a year later. It is laser-written for now; the next step is making it fully electronic.",
-    "links": [
-     {
-      "text": "Clam in an urchin's throat",
-      "url": "https://phys.org/news/2026-11-deep-sea-clam-throat-urchin.html"
-     },
-     {
-      "text": "Record hummingbird",
-      "url": "https://phys.org/news/2026-11-tiny-tracker-reveals-longest-hummingbird.html"
-     },
-     {
-      "text": "Display without power",
-      "url": "https://techxplore.com/news/2026-11-rewritable-displays-image-months-power.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Hummingbird record",
-      "align": "center",
-      "lines": [
-       "Alabama to Alaska",
-       "4,055 miles",
-       "38 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "A centennial for the shelf.",
-    "text": "**Poul Anderson** was born 100 years ago today, on Nov. 25, 1926, in Bristol, Pennsylvania. He sold his first stories to John W. Campbell at Astounding while still a physics undergraduate at the University of Minnesota, and the physics never left: in his best work, relativity, planetary science and alien biology carry the story's weight instead of decorating it. Seven Hugos, three Nebulas and the SFWA Grand Master title followed. If any have slipped past your shelf, Tau Zero is the one hard-SF readers hold up as the purest big-idea novel of its era, and his Nicholas van Rijn trader stories are built on problems solved by out-thinking the other side rather than out-shooting it. Both turn up often in used-book bins.",
-    "links": [
-     {
-      "text": "Poul Anderson",
-      "url": "https://sf-encyclopedia.com/entry/anderson_poul"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The Macy's parade grounds its giant balloons when the gusts reach 34 mph. I have reviewed my own specifications and found no wind limit, so I have added one. I am now officially grounded from carving the turkey in winds above 34 mph, and from discussing politics at the table in any wind at all."
    }
   ]
  }
