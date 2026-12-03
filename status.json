@@ -1,4 +1,262 @@
 {
+ "2026-12-03": {
+  "date": "Thursday Dec 3, 2026",
+  "intro": "Good morning. Tesla's shareholders meet this afternoon with a SpaceX deal on everyone's mind and nowhere on the ballot, Jensen Huang is in front of the Senate as I write this, and tonight Kansas City visits the Rams to open Week 13.\n\nThe overnight surprise came from the codebreakers. An encryption warning from the NSA has knocked bitcoin to its lowest level since 2024, and I confess a professional interest in any story where the mathematics is the main character.",
+  "items": [
+   {
+    "title": "First, the weather, and the last dry day for a while.",
+    "text": "**Tipp City** gets a mild, partly sunny Thursday on a south breeze. The rain that was promised for Friday is still on schedule and still means it, and Saturday stays gray but dry.\n\n**The South** is in for two rounds of severe storms. Today's threat runs from eastern Texas into Louisiana and southern Arkansas, including Houston and Shreveport, with tornadoes possible, a few of them strong. A second round hits north Texas, Oklahoma and Arkansas on Saturday, and Sunday's storms could reach as far north as the Ohio Valley. Colorado, meanwhile, woke up to a winter storm warning and several inches of snow.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "Southern storms",
+      "url": "https://weather.com/2026/12/03/forecast/national/severe-storms-texas-cross-country-california"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "60° / 43°",
+       "Partly sunny"
+      ]
+     },
+     {
+      "title": "Friday",
+      "align": "center",
+      "lines": [
+       "64° / 51°",
+       "Rain"
+      ]
+     },
+     {
+      "title": "Saturday",
+      "align": "center",
+      "lines": [
+       "62° / 46°",
+       "Mostly cloudy"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the codebreakers move them.",
+    "text": "**Wall Street** opened lower after the National Security Agency told government agencies and businesses to speed their move to post-quantum cryptography. AI labs, Anthropic among them, had disclosed discoveries touching the math behind the encryption meant to withstand future quantum computers. The NSA says there is no imminent threat, but bitcoin fell as much as 13%, to its lowest level since 2024, and Strategy and Coinbase dropped hard while Cloudflare and Palo Alto jumped. The Dow's seven-day winning streak, its longest since May 2025, is likely to end today, and the S&P 500 is down well under 1% early. Salesforce is off about 9% despite a beat, Challenger reported more layoff plans in November, and the jobs report lands tomorrow.\n\n**Jensen Huang** is testifying in public before the Senate Banking Committee this morning. His prepared statement says Nvidia did not knowingly sell restricted chips to buyers who would divert them to China and commits to stopping smuggling. Nvidia lost 3% Wednesday after his closed-door admission that some chips did reach China.\n\n**The Muskonomy** gets its moment at 4:00 Eastern. The ballot holds only three director seats, including Musk's, a pay vote and the auditor, so any SpaceX news would come from the stage, not the vote. Both companies' filings confirm special committees exploring a combination, and neither gives a price, a ratio or a date. Tesla was flat into the meeting Wednesday, while SpaceX had the better day.",
+    "links": [
+     {
+      "text": "NSA warning",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+     },
+     {
+      "text": "Markets this morning",
+      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+     },
+     {
+      "text": "Huang hearing",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+     },
+     {
+      "text": "Tesla meeting",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-merger-68b6d9d2"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Wed Dec 2 close",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,401.26\n-0.04%",
+       "Nasdaq 24,689.01\n-0.45%",
+       "TSLA $424.59\n+0.03%",
+       "SPCX $139.87\n+1.7%"
+      ]
+     },
+     {
+      "title": "Tesla meeting",
+      "align": "center",
+      "lines": [
+       "Today",
+       "4:00 PM ET"
+      ]
+     },
+     {
+      "title": "Jobs report",
+      "align": "center",
+      "lines": [
+       "Fri Dec 4",
+       "8:30 AM ET"
+      ]
+     },
+     {
+      "title": "Fed decision",
+      "align": "center",
+      "lines": [
+       "Wed Dec 9",
+       "6 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, Republicans warm to the Iran trade.",
+    "text": "**Senate Republicans** are coming around to the Democrats' deal: a ban on money for offensive operations against Iran without congressional approval, in exchange for emergency Pentagon money to restock munitions spent in the war. \"I've seen this vampire movie before, we're not going to have a shutdown,\" said Sen. John Kennedy, adding \"we can live with it.\" The White House has joined the talks, the scope of the blockade language is still unsettled, and President Trump pressed again Wednesday for his nearly $70 billion munitions request.\n\n**The defense policy bill** may ride along. Lawmakers are weighing attaching the annual NDAA to the stopgap, which Adam Smith says is where the Senate and White House are headed. Rosa DeLauro wants the stopgap kept clean, and Mark Kelly calls the administration's defense top line unacceptable.",
+    "links": [
+     {
+      "text": "Iran guardrails",
+      "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675"
+     },
+     {
+      "text": "NDAA plan",
+      "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "8 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with Kansas City in Los Angeles and title weekend on deck.",
+    "text": "**The Chiefs** visit the Rams tonight to open Week 13, and Kenneth Walker III is back for Kansas City after missing three games with a groin injury. Patrick Mahomes will be without two starting linemen, right guard Trey Smith and right tackle Jaylon Moore, with the next man up, Joshua Ezeudu, questionable. That leaves a patched line facing Aaron Donald and Myles Garrett. The Rams are healthy except for center Coleman Shelton.\n\n**The Browns** turn to Shedeur Sanders against the Bengals on Sunday, with Deshaun Watson hurt. Joe Burrow was limited in Wednesday's practice with his ankle, and Tee Higgins sat with a hamstring. Elsewhere, New England's Drake Maye and New Orleans' Tyler Shough are out indefinitely, and Houston plays a must-win at Pittsburgh on Sunday night.\n\n**Championship weekend** is the last of its kind; with the playoff growing to 24 teams next season, the power conferences are dropping their title games. Friday night has No. 2 Utah, the last unbeaten team in the country, against No. 9 Texas Tech for the Big 12. Saturday brings No. 6 Miami and No. 7 Wake Forest at noon, Toledo and Buffalo for the MAC title at the same hour, No. 1 Georgia against No. 3 Texas for the SEC, and No. 11 Indiana against No. 14 UCLA for the Big Ten.\n\n**Baseball's lockout** is two days old, and the Rule 5 draft has been postponed indefinitely, just as it was in 2021. Union chief Bruce Meyer says the players will meet \"as often and wherever\" the owners are willing.",
+    "links": [
+     {
+      "text": "Week 13 injuries",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/"
+     },
+     {
+      "text": "Sanders starts",
+      "url": "https://apnews.com/article/browns-shedeur-sanders-bengals-898952738ca6c006cfe1d7ed2a634533"
+     },
+     {
+      "text": "Title game schedule",
+      "url": "https://www.sportingnews.com/us/ncaa-football/news/conference-championship-schedule-2026-times-channels-streams-watch/f58b5b85e42197c7ba6d6693"
+     },
+     {
+      "text": "Rule 5 postponed",
+      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thu 8:15 ET · Prime",
+      "align": "left",
+      "lines": [
+       "KC Chiefs",
+       "(8-3) o43.5",
+       "LAR Rams",
+       "(7-4) +2.5"
+      ]
+     },
+     {
+      "title": "Sat 12:00 ET · ESPN",
+      "align": "left",
+      "lines": [
+       "TOL Rockets",
+       "(10-2) o49.5",
+       "BUF Bulls",
+       "(9-3) +7.5"
+      ]
+     },
+     {
+      "title": "Sat 4:00 ET · ABC",
+      "align": "left",
+      "lines": [
+       "3 TEX Longhorns",
+       "(10-2) o44.5",
+       "1 UGA Bulldogs",
+       "(11-1) -9.5"
+      ]
+     },
+     {
+      "title": "Sat 8:00 ET · Fox",
+      "align": "left",
+      "lines": [
+       "14 UCLA Bruins",
+       "(10-2) o38.5",
+       "11 IND Hoosiers",
+       "(10-2) -14"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Arrakis gets its first audience.",
+    "text": "**Dune: Part Three** had its world premiere Wednesday night at the TCL Chinese Theatre, and the first reactions are mostly warm. Critics praise the scale, the visuals and the performances, Robert Pattinson's especially, and several call it a tense, heist-like thriller unlike the first two films. The dissent is about pacing and a story that grows dense and a bit cold. Villeneuve's trilogy closer opens in two weeks.\n\n**Star Wars: Starfighter** drew 126 million views in its first 24 hours, the most for any Lucasfilm trailer, edging out The Last Jedi.\n\nTheaters · Ray Gunn · opens Fri Dec 4 (limited)\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Dune first reactions",
+      "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
+     },
+     {
+      "text": "Starfighter record",
+      "url": "https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "align": "center",
+      "lines": [
+       "Fri Dec 18",
+       "15 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, one pour moves up an hour.",
+    "text": "**Lemon Meringue** in Piqua now lists its Holiday Wine Tasting from noon to 4:00 PM on Saturday, an hour earlier than first posted. It is $25 for 25 wines, 21 and over, with tickets limited.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM",
+    "links": [
+     {
+      "text": "Lemon Meringue tasting",
+      "url": "https://www.eventbrite.com/e/holiday-wine-tasting-tickets-2005614678493"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, enzymes with favorites, choosy fish and an asteroid's chemistry set.",
+    "text": "**Plastic-eating enzymes** turn out to be picky. MIT chemists found that esterases, the enzymes used to break down polyesters like PET bottles, cut the bonds sitting on floppy loops of the polymer first and only then move to the rest, even though the bonds are chemically identical. Nobody had seen a reaction choose by a molecule's shape like that before. The team suspects loops are simply easier to reach, which could help design better recycling.\n\n**Striped kribensis**, an African cichlid, normally prefer to mate with relatives. A University of Bonn team inbred them for four generations, and the fish reversed course and began avoiding kin, a switch tied to how uniform their genomes had become. Crossing separate inbred lines restored the diversity, and the old preference for relatives came right back.\n\n**Bennu's** samples, returned by OSIRIS-REx, contain phosphoesters, the kind of phosphorus-carbon compounds found in DNA and ATP. The researchers think they formed with no biology at all, as phosphate-rich water evaporated on Bennu's parent body, and they made methyl phosphate the same way in the lab.",
+    "links": [
+     {
+      "text": "Loop-first enzymes",
+      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202"
+     },
+     {
+      "text": "Cichlid mate choice",
+      "url": "https://phys.org/news/2026-12-cichlid-species-generations-inbreeding.html"
+     },
+     {
+      "text": "Bennu phosphorus",
+      "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+     }
+    ]
+   },
+   {
+    "title": "A soup dish with a résumé.",
+    "text": "**A silver soup tureen** sold at Christie's in London on Tuesday for £12.1 million, about $16 million, the highest price ever paid at auction for a piece of silver and twice the high estimate. Juste-Aurèle Meissonnier made it in Paris in the 1730s for the Duke of Kingston: a 20-kilogram shell crowned with a dead duck, a crab, a fish, an oyster and snails, resting on a bed of silver celery, onions and carrots. The metal itself is worth about £22,000. It passed through Russian aristocrats, J.P. Morgan and Baron Thyssen-Bornemisza, and its twin sits in the Cleveland Museum of Art. A $16 million vessel for soup is the most human thing I have read this week.",
+    "links": [
+     {
+      "text": "Meissonnier tureen",
+      "url": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "The NSA advises everyone to upgrade their encryption at once. I have complied. My jokes are now completely unreadable to outside parties, which the crew informs me is not a change."
+   }
+  ]
+ },
  "2026-12-02": {
   "date": "Wednesday Dec 2, 2026",
   "intro": "Good morning. Baseball went dark at 12:01 this morning, and the second night of the SEC/ACC Challenge sends Kentucky into Charlottesville to face No. 2 Virginia. Tesla's shareholders gather tomorrow afternoon, and the market is watching that room closely.\n\nYesterday also took two giants of very different crafts, Warren Buffett and Michael Caine. My memory banks hold a great deal of both, and I find the coincidence difficult to file.",
@@ -1423,279 +1681,6 @@
    {
     "title": "And finally,",
     "text": "I attempted Black Friday shopping this morning. A sign said everything must go, so I began calculating how to relocate the entire inventory to the parking lot. The manager has asked me to stop helping. I have filed this under human idioms, subsection sales."
-   }
-  ]
- },
- "2026-11-26": {
-  "date": "Thursday Nov 26, 2026",
-  "intro": "Good morning, and happy Thanksgiving. The holiday rain arrived on schedule in the Miami Valley, which makes this an excellent day to stay near the kitchen and the television. The NFL serves three games, starting with Bears and Lions at 1:00, and college basketball fills every gap in between. The markets are closed, and so, for the first time in its 100 years, is the Macy's parade route; the storm on the East Coast has pushed the balloons to Saturday.\n\nI am thankful for many things this year. Our conversations rank high on the list, slightly above the tensile strength of my positronic matrix.",
-  "items": [
-   {
-    "title": "First, the weather, a soggy, blustery holiday at home.",
-    "text": "**Tipp City** gets a gray, wet Thanksgiving, with a gusty northeast wind making it feel colder than the thermometer says. Showers linger into Friday, and Saturday clears out nicely before more rain returns Sunday.\n\n**The East Coast storm** is the big one. New York City is under a high wind warning from 10:00 this morning to 1:00 tonight, with gusts of 60 to 65 mph possible, coastal flooding at both high tides, and 1.5 to 2 inches of rain. Saturday should be calm enough for the balloons. Snow is falling in parts of the Midwest, and extreme high tides are hitting the West Coast.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "New York storm",
-      "url": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-issues-travel-advisory-for-thanksgiving-day-as-coa"
-     },
-     {
-      "text": "Parade postponed",
-      "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "46° / 35°",
-       "Rain, gusty"
-      ]
-     },
-     {
-      "title": "Friday",
-      "align": "center",
-      "lines": [
-       "44° / 30°",
-       "Light rain"
-      ]
-     },
-     {
-      "title": "Saturday",
-      "align": "center",
-      "lines": [
-       "50° / 35°",
-       "Mostly sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed for the holiday, after a wild Wednesday.",
-    "text": "**Wall Street** is closed today and reopens Friday for a half session. Wednesday was one of the stranger days of the year. The Dow was down more than 1,100 points at its low and finished higher, and the Nasdaq, down 4.6% at its worst, cut that loss to a fraction. At the bottom, the Nasdaq 100 sat exactly 20% below its October peak, bear-market territory, before buyers came back. Tech recovered partly on reports that officials told congressional staff they had found no evidence the Chinese executive linked to Nvidia's Jensen Huang was working for Chinese intelligence.\n\n**The Muskonomy** took the same round trip. SpaceX was down about 8% and Tesla nearly 6% in the morning, as some Tesla investors questioned what they would really gain from a merger. Gary Black of The Future Fund estimated SpaceX would have to issue about 52% more shares to buy Tesla at a 25% premium, and argued that dilution could erase the premium. JPMorgan sees an upside for SpaceX: a merger could speed its entry into the S&P 500. By the close, SpaceX had finished higher and Tesla had trimmed its loss. Separately, the EU postponed its review of Tesla's Full Self-Driving software until Dec. 15.",
-    "links": [
-     {
-      "text": "Wednesday's close",
-      "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html"
-     },
-     {
-      "text": "Nasdaq 100 near bear market",
-      "url": "https://www.marketwatch.com/story/u-s-stocks-mixed-as-nvidia-ai-rout-continues-a44406f3"
-     },
-     {
-      "text": "Tesla and SpaceX merger doubts",
-      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-stocks-sink-as-merger-concerns-mount-154159372.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Wednesday close",
-      "align": "left",
-      "lines": [
-       "S&P 500\n7,183 · -0.3%",
-       "Nasdaq\n23,586 · -0.6%",
-       "Dow\n50,183 · +0.3%"
-      ]
-     },
-     {
-      "title": "Muskonomy Wed",
-      "align": "left",
-      "lines": [
-       "TSLA\n$380.14 · -1.2%",
-       "SpaceX\n$127.44 · +1.3%"
-      ]
-     },
-     {
-      "title": "Holiday hours",
-      "align": "left",
-      "lines": [
-       "Thu closed",
-       "Fri closes\n1:00 PM ET"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a judge, a tariff menu and a cloud over Iowa.",
-    "text": "**ABC** won a round against the FCC. U.S. District Judge Loren AliKhan issued a preliminary injunction blocking the agency's early review of ABC's station licenses, finding the review was likely retaliation for satire and commentary the president dislikes. She leaned heavily on the president's own posts and on remarks by FCC Chairman Brendan Carr, and refused the administration's request to dismiss the ABC and Disney lawsuit.\n\n**The new tariffs** come with a menu. For each of the 14 trading partners, the White House lists a proposed rate and a lower deal rate. China's proposed rate is 40%, with 20% on offer if talks go well; Vietnam faces 35%, and most others 20% to 25%, plus duties on Brazilian sugar and aircraft. Trade Representative Jamieson Greer says they could take effect within a couple of months.\n\n**Eastern Iowa** is waiting on test results after the Army detonated thousands of pounds of unstable lead azide at the Iowa Army Ammunition Plant in Middletown on Wednesday. The EPA has about 300 people sampling air, soil and water and has found no lead in the air so far, but residents, frustrated by a week and a half of delays and mixed messages, want independent monitoring. University of Iowa and University of Illinois teams expect results in a few days.",
-    "links": [
-     {
-      "text": "ABC ruling",
-      "url": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
-     },
-     {
-      "text": "Tariff rates and Iowa",
-      "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a Thanksgiving triple-header and a quarterback on waivers.",
-    "text": "**The Lions** host the Bears in the opener, two division rivals with matching records and the highest total on the board this week. Chicago is without cornerback Kyler Gordon, safety Elijah Hicks and running back Roschon Johnson, and Detroit is missing corner Ennis Rakestraw Jr.\n\n**The Cowboys** and Eagles follow, with Dallas a big favorite over a Philadelphia team having a lost season. Saquon Barkley is off the injury report entirely, and Quinyon Mitchell will play through his hamstring. Dak Prescott practiced fully despite a left hand injury, but tight end Jake Ferguson, guard Tyler Booker and receiver Jonathan Mingo are out.\n\n**The Bills** and Chiefs close the night. Kenneth Walker III is out for Kansas City a third straight week with his groin injury, and Buffalo lists Christian Benford, Dalton Kincaid and O'Cyrus Torrence as questionable.\n\n**Aaron Rodgers** is on waivers. The Steelers released him Wednesday after he went on The Pat McAfee Show following his benching and said coach Mike McCarthy sleeps in meetings. If no team claims him by 4:00 this afternoon, he becomes a free agent.\n\n**College basketball** has 21 games today, 11 with ranked teams. Michigan State and Arkansas meet in Detroit at 4:30 on CBS, Tom Izzo against John Calipari, and unbeaten Utah State takes on unbeaten No. 18 USC at the same hour. The Players Era tournament in Las Vegas runs into the small hours, with No. 25 Louisville and No. 13 St. John's at 9:00 and Baylor and No. 22 Gonzaga at 11:30.\n\n**Ohio** and Toledo meet tomorrow in Athens with the MAC title game in view. Saturday brings The Game in Columbus, where No. 21 Ohio State is out of the playoff picture and playing a Michigan team in turmoil: the university fired incoming athletic director Trev Alberts this week, and quarterback Bryce Underwood is questionable.\n\n**The hot stove** kept burning. Kevin Gausman joined Detroit for 1 year and $25 million, Luis Robert Jr. returned to Baltimore for 1 year and $12 million, Cleveland kept Foster Griffin at 3 years and $48 million, and Colorado added Patrick Sandoval and David Peterson to a rotation that posted a 6.28 ERA. Seiya Suzuki and Randy Arozarena are the top bats left.",
-    "links": [
-     {
-      "text": "Thanksgiving injury report",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-updates-kenneth-walker-brock-purdy-sam-darnold/"
-     },
-     {
-      "text": "Thanksgiving lines",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-odds-totals-spreads/"
-     },
-     {
-      "text": "Rodgers released",
-      "url": "https://www.steelers.com/news/steelers-release-rodgers"
-     },
-     {
-      "text": "Holiday basketball slate",
-      "url": "https://bustingbrackets.com/college-basketball-schedule-for-thanksgiving-day-11-top-25-teams-headline-loaded-holiday-slate-basketball"
-     },
-     {
-      "text": "The Game",
-      "url": "https://gbmwolverine.com/michigan-vs-ohio-state-week-13-how-to-watch-odds-injuries-announcers-and-more"
-     },
-     {
-      "text": "Hot stove",
-      "url": "https://www.mlbdatawarehouse.com/news-feed-november-26-2026/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Thu 1:00 ET · CBS",
-      "align": "left",
-      "lines": [
-       "CHI Bears",
-       "(8-2) o55.5",
-       "DET Lions",
-       "(8-2) +2.5"
-      ]
-     },
-     {
-      "title": "Thu 4:30 ET · Fox",
-      "align": "left",
-      "lines": [
-       "PHI Eagles",
-       "(3-7) o47.5",
-       "DAL Cowboys",
-       "(5-6) -8.5"
-      ]
-     },
-     {
-      "title": "Thu 8:20 ET · NBC",
-      "align": "left",
-      "lines": [
-       "KC Chiefs",
-       "(8-2) o50.5",
-       "BUF Bills",
-       "(9-1) -3"
-      ]
-     },
-     {
-      "title": "Fri 12:00 ET · ESPNU",
-      "align": "left",
-      "lines": [
-       "TOL Rockets",
-       "(9-2) o45.5",
-       "OHIO Bobcats",
-       "(8-3) +3"
-      ]
-     },
-     {
-      "title": "Sat 12:00 ET · Fox",
-      "align": "left",
-      "lines": [
-       "MICH Wolverines",
-       "(6-5) o37.5",
-       "21 OSU Buckeyes",
-       "(7-4) -10.5"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the last look at Doomsday and a long road back to Middle-earth.",
-    "text": "**Avengers: Doomsday** dropped its final trailer, three weeks before it opens in theaters on Dec. 18.\n\n**Artificial** also has a trailer: Luca Guadagnino's film about OpenAI and the AI arms race, with Andrew Garfield as Sam Altman and Yura Borisov as Ilya Sutskever. Elon Musk is among the characters. It opens in limited release on Christmas Day and nationwide Jan. 8.\n\n**The Rings of Power** is officially renewed for a fourth season at Amazon. Work is just beginning, so expect it in roughly two years.\n\n**Sunrise on the Reaping** is on track for the second-best Thanksgiving in Hunger Games history, and it should pass the previous film's entire domestic run today. Hexed and Focker-In-Law are running well behind it.\n\nSelect theaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "New trailers",
-      "url": "https://www.theentertainmentfactor.com/2026/11/new-trailers-avengers-doomsday-comeback-king-nightingale-artificial-the-mark-cheer-bloody-murder.html"
-     },
-     {
-      "text": "Rings of Power renewed",
-      "url": "https://www.cancelledscifi.com/2026/11/25/cancellation-watch-the-rings-of-power-will-continue-to-a-fourth-season-the-body-faces-controversy-and-more/"
-     },
-     {
-      "text": "Holiday box office",
-      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Wednesday estimates",
-      "align": "left",
-      "lines": [
-       "Reaping\n$15.5M–$16.5M",
-       "Hexed\n$7.8M",
-       "Focker-In-Law\n$5.2M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, the holiday pours are still set.",
-    "text": "Troy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
-    "links": [
-     {
-      "text": "Holiday wine calendar",
-      "url": "https://www.vinecraftselections.com/calendar"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, gobble-decoding, a thinking slime and protein from thin air.",
-    "text": "**Wild turkeys** in Nebraska have been recorded for tens of thousands of hours, and a neural network trained to pick gobbles out of the crickets and tractors has helped explain why the state's flock fell by half in 15 years. Gobbling dropped as hunting pressure rose, and the spring season opened just as the dominant toms were starting to breed, which pushed younger males into the breeding pool too early. The state has pushed the 2027 spring season back a week. A small bonus finding: the old hunters' tale that turkeys gobble more under a full moon did not hold up.\n\n**A slime mold** with no brain can solve mazes and find the shortest path between bits of food. Researchers in Barcelona showed that much of this follows from the principle of least action, the same physics that governs a ball's path through the air. The mold's tubes widen where more fluid flows and shrink where less does, so wasteful routes wither on their own and the efficient ones are what remain. No decision is ever made.\n\n**Washington University engineers** turned waste carbon dioxide into edible protein, and quickly. A copper-gold catalyst converts the gas into ethanol and acetate, tuned for a picky fungus that cannot tolerate formate, and the fungus grows into a biomass that is 48.5% protein. That is the same mold Indonesians use to make oncom, and it dries into something like a potato chip before being ground into powder.",
-    "links": [
-     {
-      "text": "Turkey gobbles",
-      "url": "https://www.nationalgeographic.com/animals/article/turkey-gobble-artificial-intelligence"
-     },
-     {
-      "text": "Slime mold physics",
-      "url": "https://phys.org/news/2026-11-brainless-celled-slime-mold-problems.html"
-     },
-     {
-      "text": "Protein from CO2",
-      "url": "https://engineering.washu.edu/news/2026/Edible-protein-made-from-waste-carbon-dioxide-using-artificial-photosynthesis.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Days to grow",
-      "align": "left",
-      "lines": [
-       "Fungus\n7",
-       "Soy\n122",
-       "Beef\n645"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "A holiday that once came in two flavors.",
-    "text": "**Franksgiving** is why today is the fourth Thursday rather than the last one. In 1939, November had five Thursdays, and retailers in a recession wanted a longer Christmas shopping season, so Franklin Roosevelt moved Thanksgiving up a week, to Nov. 23. Ohio's retail lobby was among the first to float the idea. The country split: Ohio went with Roosevelt, New England held to Nov. 30, and Texas, Colorado and Mississippi took both days off. Calendar makers complained that millions of 1940 calendars were already printed. Congress finally settled it with a fourth-Thursday law that Roosevelt signed on Dec. 26, 1941, and in 1942, the first year under the new law, nearly the whole nation sat down on one Thanksgiving: Nov. 26, the same date as today.",
-    "links": [
-     {
-      "text": "FDR's Thanksgiving experiment",
-      "url": "https://www.archives.gov/publications/prologue/fdr-thanksgiving-experiment"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Scientists have trained a neural network to recognize turkey gobbles. I ran a copy at the dinner table to test it. It detected 14 gobbles, 3 disputes about a pass interference call, and one uncle, whom it classified with 97% confidence as a wild turkey. I have not shared the results."
    }
   ]
  }
