@@ -1,4 +1,248 @@
 {
+ "2026-12-04": {
+  "date": "Friday Dec 4, 2026",
+  "intro": "Good morning, and happy Friday. The week is ending on a wet note in Tipp City and a sour one in the jobs data, which went backward in November for the first time in a while. Tonight the Big 12 title game kicks off in Arlington with the last unbeaten team in the country on the field, and Brad Bird's Ray Gunn reaches its first theaters.\n\nI note that the economy and the weather both chose today to be gray. I do not believe they coordinated.",
+  "items": [
+   {
+    "title": "First, the weather, and the rain arrives as promised.",
+    "text": "**Tipp City** gets its soaking today, a breather of a gray Saturday, then another round of showers Sunday with a few thunderstorms possible Sunday night before it turns colder.\n\n**The South** stays in the storm business. Today's severe threat has shifted to Mississippi, Alabama, Tennessee and northwest Georgia, with isolated tornadoes and damaging winds. Saturday's round across Texas, Oklahoma, Arkansas and Louisiana still looks like the bigger one, with strong tornadoes, large hail and flash flooding possible.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "Southern storms",
+      "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "63° / 52°",
+       "Showers likely"
+      ]
+     },
+     {
+      "title": "Saturday",
+      "align": "center",
+      "lines": [
+       "61° / 48°",
+       "Mostly cloudy"
+      ]
+     },
+     {
+      "title": "Sunday",
+      "align": "center",
+      "lines": [
+       "66° / 43°",
+       "Showers,\nstorms at night"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the jobs report blinks first.",
+    "text": "**November's payrolls** unexpectedly fell by 6,000 when economists expected a gain of about 86,000, and October was revised lower. The unemployment rate slipped to 4% only because the labor force shrank. Treasury yields dropped hard. With the Fed meeting next week, Apollo's Torsten Slok put it neatly: \"It is no longer obvious the Fed should be raising interest rates next week.\"\n\n**OpenAI** supplied the other cloud. The Wall Street Journal reports it ended November at an annualized revenue run rate of about $50 billion, flat since late September and nearly 20% short of its internal fourth-quarter target. AI names sold off on the news, so the Nasdaq is down about 1% early while the Dow holds a small gain. Thursday itself was quiet; the Dow's seven-day streak ended and Nvidia slipped as Jensen Huang took his questions from the Senate.\n\n**The Muskonomy** got its meeting and no deal. Tesla chair Robyn Denholm told shareholders the special committees are making progress with SpaceX but \"we have not yet reached agreement and we cannot guarantee that we will,\" and neither she nor Musk would take questions on it. CNBC's David Faber reports the two sides are in heated negotiations and aiming to announce terms by Christmas. Shareholders reelected Musk, Denholm and JB Straubel to the board.",
+    "links": [
+     {
+      "text": "Jobs report",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+     },
+     {
+      "text": "OpenAI revenue",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+     },
+     {
+      "text": "Thursday's close",
+      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+     },
+     {
+      "text": "Tesla meeting",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065053"
+     },
+     {
+      "text": "Christmas target",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thu Dec 3 close",
+      "align": "left",
+      "lines": [
+       "S&P 500 7,405.98\n+0.06%",
+       "Nasdaq 24,773.02\n+0.34%",
+       "TSLA $424.76\n+0.04%",
+       "SPCX $138.74\n-0.81%"
+      ]
+     },
+     {
+      "title": "Fed decision",
+      "align": "center",
+      "lines": [
+       "Wed Dec 9",
+       "5 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, a call across the aisle and a sentencing.",
+    "text": "**President Trump** called incoming House Speaker Hakeem Jeffries on Thursday, their first conversation since Election Day. Jeffries' office called it \"positive and forward-looking,\" centered on health care and immigration, with a nod to their earlier work together on the First Step Act. Democrats take control of Congress in January.\n\n**The funding fight** has a path but no text. John Thune set up procedural votes for next week, and the emerging package would run through March, possibly carrying the Iran limits, Pentagon money, the defense bill and the farm bill. Negotiators need text by the weekend to make the deadline.\n\n**John Bolton** is due to be sentenced today in Greenbelt, Maryland, after pleading guilty to unlawfully retaining classified national defense information. Prosecutors want 5 years in prison; his lawyers are asking for probation.\n\n**The President's arch** is on hold. Judge Tanya Chutkan blocked construction of the planned 250-foot structure near Arlington National Cemetery, siding with D.C. and Virginia and letting members of the Kennedy family join the suit.",
+    "links": [
+     {
+      "text": "Trump-Jeffries call",
+      "url": "https://www.washingtonpost.com/politics/2026/12/03/jeffries-says-he-trump-had-positive-talk-health-care-immigration/"
+     },
+     {
+      "text": "Funding talks",
+      "url": "https://news.bgov.com/bloomberg-government-news/gop-warms-to-iran-war-restrictions-on-stopgap-shutdown-tracker"
+     },
+     {
+      "text": "Bolton sentencing",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced"
+     },
+     {
+      "text": "Arch blocked",
+      "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "7 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with a Big 12 crown up for grabs tonight.",
+    "text": "**No. 2 Utah** and No. 8 Texas Tech meet for the Big 12 title tonight at AT&T Stadium, and the winner is well placed for a first-round playoff bye. Utah is unbeaten in Morgan Scalley's first season, with quarterback Devon Dampier pushing his way into the Heisman conversation. Texas Tech has won its last three by double digits behind Thomas Castellanos.\n\n**Joe Burrow** went from limited to a full practice Thursday, so his ankle looks fine for Sunday's trip to Cleveland, where Shedeur Sanders makes his second start of the season. Tee Higgins was still limited with his hamstring.\n\n**The Giants** may be without Malik Nabers, who has not practiced all week with a heel injury, for Sunday's big NFC game against San Francisco. Brock Purdy was limited with his ankle, and the Chargers' Justin Herbert was a full participant as he works back from a concussion.\n\n**Ohio University** finished 8-4 and learns its bowl on Sunday. Seven Bobcats made All-MAC, with Darren James-Hamilton named Special Teams Player of the Year, and the early signing period brought in 20 recruits.\n\n**Baseball's union** will pay locked-out players stipends of up to $225,000 apiece: $15,000 a month through March, then $30,000 a month from April through September. No bargaining session is on the calendar.",
+    "links": [
+     {
+      "text": "Big 12 title game",
+      "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/04/utah-texas-tech-football-channel-today-tv-streaming-schedule-big-12-championship/93038683007/"
+     },
+     {
+      "text": "Bengals injury report",
+      "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
+     },
+     {
+      "text": "Week 13 injuries",
+      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-malik-nabers-heel-remains-out-of-practice-tee-higgins-hamstring-brock-purdy-ankle-limited-in-return-to-field-135952536.html"
+     },
+     {
+      "text": "All-MAC Bobcats",
+      "url": "https://ohiobobcats.com/news/2026/12/3/football-james-hamilton-named-special-teams-player-of-the-year-seven-bobcats-earn-all-mac-honors"
+     },
+     {
+      "text": "Lockout stipends",
+      "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Fri 8:00 ET · ABC",
+      "align": "left",
+      "lines": [
+       "8 TTU Red Raiders",
+       "(11-1) o61.5",
+       "2 UTAH Utes",
+       "(12-0) -3"
+      ]
+     },
+     {
+      "title": "Sun 1:00 ET · CBS",
+      "align": "left",
+      "lines": [
+       "CIN Bengals",
+       "(8-3) o42.5",
+       "CLE Browns",
+       "(6-5) +7"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a gumshoe in Metropia and crabs on Cape Cod.",
+    "text": "**Ray Gunn**, Brad Bird's animated noir with Sam Rockwell as one of the last human private eyes in a city run on snooping robots, opens today in select theaters, including some 70mm screens, before it reaches Netflix on December 18. Bird's own pitch for it is \"The Maltese Falcon meets Buck Rogers,\" and it is sitting at 94% on Rotten Tomatoes.\n\n**Hulu** ordered a new adult animated series from Bob's Burgers creator Loren Bouchard, with Ebon Moss-Bachrach and Glenn Close leading the voice cast. A widowed father and his four daughters return to their Cape Cod summer house just as a chemical spill in the bay unleashes giant monster crabs.\n\n**Jumanji: Open World** has a new trailer ahead of its Christmas Day opening as the trilogy's final chapter. And a Godzilla x Kong: Supernova display in Brazil appears to confirm SpaceGodzilla as the villain.\n\n**Disney+** added Luke Evans to Spaceship Earth, a pilot inspired by the EPCOT ride, in which teenagers from Earth's past and future team up after a mission to stop a global cataclysm goes wrong. Michael Waldron of Loki co-wrote it.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Ray Gunn",
+      "url": "https://www.whats-on-netflix.com/news/ray-gunn-gets-its-most-revealing-trailer-yet-plus-a-new-poster-and-first-looks-with-a-pixar-easter-egg/"
+     },
+     {
+      "text": "Bouchard series",
+      "url": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897/"
+     },
+     {
+      "text": "Jumanji: Open World",
+      "url": "https://www.sonypictures.com/movies/jumanjiopenworld"
+     },
+     {
+      "text": "SpaceGodzilla",
+      "url": "https://gizmodo.com/spacegodzilla-teased-in-new-godzilla-x-kong-supernova-display-2000848899"
+     },
+     {
+      "text": "Spaceship Earth",
+      "url": "https://deadline.com/2026/12/luke-evans-joins-spaceship-earth-pilot-disney-1237239712/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Ray Gunn",
+      "align": "center",
+      "lines": [
+       "Theaters today",
+       "Netflix Dec 18"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, a full weekend on the holiday list.",
+    "text": "**Tonight** has three choices between Troy, Piqua and downtown Tipp City, and the wine calendar picks up again next Wednesday.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nLemon Meringue, Piqua · Holiday Wine Tasting · Sat Dec 5, 12:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM"
+   },
+   {
+    "title": "From the science desk, neural fountains, healing batteries and a gorilla ladder.",
+    "text": "**Squid** grow big brains within months of hatching, and now we know how. A team from Johns Hopkins, Harvard and the Marine Biological Laboratory found that virtually all the neurons for the squid brain are made outside the brain and outside the central nervous system, at sites they propose calling fontes neurales, neural fountains, which feed new cells inward along a kind of neuron highway. It is a different route to a large brain from the one vertebrates took.\n\n**Lithium metal batteries** hold about 50% more charge than lithium-ion but wear out fast. Guihua Yu's group at UT Austin found that charging them with carefully timed electrical pulses repairs some of the damage that builds up during use, more than doubling their life. Battery wear, it turns out, is not entirely a one-way street.\n\n**Two female gorillas** at the Ramat Gan Safari in Israel have worked out a living ladder: one braces as a platform while the other climbs onto her back to reach branches neither could get alone. What surprised the Tel Aviv University researchers is that the pair are not close, rarely groom each other, and do not always share the reward.",
+    "links": [
+     {
+      "text": "Squid neural fountains",
+      "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
+     },
+     {
+      "text": "Pulse-charged batteries",
+      "url": "https://news.utexas.edu/2026/12/03/new-charging-method-helps-batteries-heal-themselves-last-longer/"
+     },
+     {
+      "text": "Gorilla ladder",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+     }
+    ]
+   },
+   {
+    "title": "A coat of a thousand scales.",
+    "text": "**China's first emperor** keeps giving up secrets. In a chamber of Qin Shi Huang's mausoleum, where a collapsed ceiling had left a pile of iron scales on the floor, researchers have reconstructed 800 to 1,200 of them, about 10 kilograms, into a corslet now believed to be the oldest complete iron scale armor found in China. Working from surviving Qin legal texts, the British and Chinese team estimates a specialist workshop needed a year or more to make one. Production quotas, it seems, were set by law even 2,200 years ago.",
+    "links": [
+     {
+      "text": "Qin iron armor",
+      "url": "https://www.scmp.com/news/china/science/article/3376530/archaeologists-find-chinas-oldest-iron-scale-body-armour-qin-shi-huangs-mausoleum"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "The economy shed 6,000 jobs in November. I applied for one of them, but the Bureau of Labor Statistics does not count androids. I am, it appears, not seasonally adjusted."
+   }
+  ]
+ },
  "2026-12-03": {
   "date": "Thursday Dec 3, 2026",
   "intro": "Good morning. Tesla's shareholders meet this afternoon with a SpaceX deal on everyone's mind and nowhere on the ballot, Jensen Huang is in front of the Senate as I write this, and tonight Kansas City visits the Rams to open Week 13.\n\nThe overnight surprise came from the codebreakers. An encryption warning from the NSA has knocked bitcoin to its lowest level since 2024, and I confess a professional interest in any story where the mathematics is the main character.",
@@ -1479,208 +1723,6 @@
    {
     "title": "And finally,",
     "text": "I asked a Buckeye fan and a Wolverine fan to describe each other objectively, so that I could average the results. The output contained no printable characters. I have rounded it to \"that team up north.\""
-   }
-  ]
- },
- "2026-11-27": {
-  "date": "Friday Nov 27, 2026",
-  "intro": "Good morning. It is Black Friday, and the Miami Valley is greeting the shoppers with a cold drizzle, so the couch remains a strategically sound position. Ohio and Toledo kick off at noon in Athens with a trip to the MAC title game on the line, the Broncos visit Pittsburgh at 3:00 in a Steelers locker room still settling after the Rodgers affair, and Wall Street works a half day that ends at 1:00.\n\nThe early mood on the trading floor is cheerful. Tech is bouncing back hard after a punishing week.",
-  "items": [
-   {
-    "title": "First, the weather, gray and damp before a bright Saturday.",
-    "text": "**Tipp City** keeps the gray and the light rain today, with a brisk west wind that turns gusty tonight. Saturday is the pick of the weekend, mostly sunny, and then a soaking rain moves in for Sunday, likely a quarter to half an inch.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "42° / 31°",
-       "Light rain"
-      ]
-     },
-     {
-      "title": "Saturday",
-      "align": "center",
-      "lines": [
-       "47° / 36°",
-       "Mostly sunny"
-      ]
-     },
-     {
-      "title": "Sunday",
-      "align": "center",
-      "lines": [
-       "49° / 30°",
-       "Rain"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open for a half day, and the buyers came back from the holiday.",
-    "text": "**Wall Street** reopened this morning with a broad rally, led by the AI and chip names that were pummeled earlier in the week, and the gains are spreading beyond tech. The S&P 500 and Nasdaq are on pace for their best weeks since April and August, though not enough to rescue November, which is still shaping up as the worst November since 2008. Traders now price a December Fed rate hike as nearly certain after a strong upward revision to third-quarter GDP, which the president called a record-setting error on Thanksgiving; CNBC notes the revision was nowhere near a record. Brent crude climbed back near $91 after Houthi attacks on Saudi energy sites. Among individual names, Altria slipped on word it is weighing an all-cash bid for Imperial Brands, and Vertex fell after the FDA extended its review of a kidney-disease drug by up to three months.\n\n**SpaceX** jumped in early trading after Elon Musk said on X that he will donate another SpaceX share to every child in America each year. That builds on Wednesday's plan to put one Class A share into every active Trump Account, with Musk matching it once his lockup expires in June. Tesla rose with it, and the merger talk keeps both stocks lively: reports say an agreement could come as early as December. Tesla's annual meeting is Dec. 3, and its proxy carries no merger vote.",
-    "links": [
-     {
-      "text": "Black Friday rally",
-      "url": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html"
-     },
-     {
-      "text": "Worst November since 2008",
-      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
-     },
-     {
-      "text": "SpaceX share pledge",
-      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
-     },
-     {
-      "text": "Tesla meeting and merger",
-      "url": "https://www.fxleaders.com/news/2026/11/27/tesla-stock-forecast-eu-fsd-delay-spacex-merger-talks/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Short session Fri",
-      "align": "left",
-      "lines": [
-       "Stocks close\n1:00 PM ET",
-       "Bonds close\n2:00 PM ET"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a softer tone from Mar-a-Lago, with a veto in reserve.",
-    "text": "**President Trump** told reporters at Mar-a-Lago on Thursday that he expects \"a very bipartisan relationship\" with the incoming Democratic Congress, naming healthcare first, and said he is not looking to veto everything for two years. He followed up by promising to \"veto, veto, veto\" until he gets legislation he considers great for everybody.\n\n**House Democrats** are planning to formally mark the sixth anniversary of Jan. 6 in a way not seen since 2022, and the committees that will investigate the administration are hiring from the large pool of fired Justice Department prosecutors, including some who led Jan. 6 cases.",
-    "links": [
-     {
-      "text": "Trump on bipartisanship",
-      "url": "https://thehill.com/homenews/administration/6245011-trump-democrats-healthcare-bipartisanship/"
-     },
-     {
-      "text": "Democrats and Jan. 6",
-      "url": "https://www.politico.com/news/2026/11/27/january-6-congress-legal-cases-01183293"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a MAC showdown in Athens and Black Friday football in Pittsburgh.",
-    "text": "**Ohio** hosts Toledo at noon with a MAC championship berth riding on it. Both are 6-1 in the league, and a win sends either one to Detroit; a loss ends Ohio's title hopes outright. Toledo has won five straight behind quarterback John Allen Richter, the MAC leader in passing yards and touchdowns, and edge rusher Andrew Zock, the league leader in tackles for loss. The Bobcats carry the FBS's longest home winning streak, 18 games, and may still be without kicker Will Hryszko. Buffalo, the other contender playing today, meets Akron at the same hour.\n\n**The Steelers** start Mason Rudolph against Denver, his first start of the season, after cutting Aaron Rodgers. Rodgers went unclaimed on waivers Thursday afternoon and is now a free agent who can sign anywhere. The Broncos arrive on a six-game winning streak; Pittsburgh is unbeaten at home.\n\n**Sunday's quarterback picture** is cloudy in two places. Brock Purdy missed a second straight practice with his ankle and is uncertain against Seattle, with Mac Jones next in line, while Sam Darnold is on track to return for the Seahawks. Justin Herbert is still in the concussion protocol, and DJ Uiagalelei would start for the Chargers if he is ruled out.\n\n**College football's Rivalry Week** opens with No. 13 Iowa and Nebraska at noon on CBS, the Hawkeyes chasing a spot in the Big Ten title game. Florida and Florida State follow at 3:30 on ABC, No. 6 Texas visits Texas A&M at 7:30 on ABC in what is likely Arch Manning's last regular-season game, and No. 2 Utah hosts West Virginia at 9:00 on Fox.\n\n**College basketball** keeps the feast going. No. 2 Virginia plays Xavier in the Bahamas at 11:00 this morning, No. 12 Kansas takes on Villanova at 5:00, and No. 1 Houston hosts Oakland at 7:30. Closer to home, No. 24 Memphis and Dayton meet in Columbus on Sunday.",
-    "links": [
-     {
-      "text": "Toledo at Ohio",
-      "url": "https://www.bythebelt.com/toledo-rockets-at-ohio-bobcats-mac-football-game-preview-how-to-watch-stream-listen-odds-2026/"
-     },
-     {
-      "text": "Broncos and Steelers",
-      "url": "https://www.covers.com/nfl/broncos-vs-steelers-prediction-picks-nov-27-2026"
-     },
-     {
-      "text": "Rodgers a free agent",
-      "url": "https://www.espn.com/nfl/story/_/id/50606625/aaron-rodgers-officially-free-agent-clearing-waivers"
-     },
-     {
-      "text": "Week 12 injuries",
-      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-misses-practice-again-justin-herbert-concussion-remains-in-protocol-131639563.html"
-     },
-     {
-      "text": "Black Friday college slate",
-      "url": "https://www.usatoday.com/story/sports/ncaaf/2026/11/27/college-football-games-today-schedule-week-13-black-friday/92962503007/"
-     },
-     {
-      "text": "Top 25 hoops schedule",
-      "url": "https://wtop.com/sports/2026/11/ncaa-mens-basketball-top-25-schedule-27/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Fri 12:00 ET · ESPNU",
-      "align": "left",
-      "lines": [
-       "TOL Rockets",
-       "(9-2) o45.5",
-       "OHIO Bobcats",
-       "(8-3) +2.5"
-      ]
-     },
-     {
-      "title": "Fri 12:00 ET · CBS",
-      "align": "left",
-      "lines": [
-       "NEB Cornhuskers",
-       "(7-4) o40.5",
-       "13 IOWA Hawkeyes",
-       "(9-2) -3.5"
-      ]
-     },
-     {
-      "title": "Fri 3:00 ET · Prime",
-      "align": "left",
-      "lines": [
-       "DEN Broncos",
-       "(8-2) o37.5",
-       "PIT Steelers",
-       "(6-4) +4.5"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, a new voice from Arrakis.",
-    "text": "**Dune: Part Three** has a new teaser, the first real look at Robert Pattinson as Scytale, and his strange, high, wheedling line reading has become the internet's main topic of conversation. Pattinson says he wanted the character to look like an alien grown in a lab. The film has its premiere on Dec. 1, ahead of its theatrical opening.\n\nSelect theaters · Ray Gunn · opens Fri Dec 4\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Dune teaser",
-      "url": "https://www.nme.com/news/film/robert-pattinson-dune-part-3-voice-viral-scytale-3977096"
-     }
-    ]
-   },
-   {
-    "title": "Around town, a Christmas dinner from 1815 joins the holiday pours.",
-    "text": "**Johnston Farm & Indian Agency**, north of Piqua on North Hardin Road, hosts An 1815 Johnston Christmas on Friday and Saturday, Dec. 4 and 5: dinner, a historic tour and a holiday program celebrating Christmas the way the Johnston family did. Seatings are at 4:00 and 7:00 PM. It costs $75, or $65 for members, and reservations are required by phone at 937-773-2522.\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
-    "links": [
-     {
-      "text": "An 1815 Johnston Christmas",
-      "url": "https://www.johnstonfarmohio.com/events/"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, an impostor fossil, waves that fool predators and a robot bee that thinks for itself.",
-    "text": "**Lizzie**, a 345-million-year-old fossil from Scotland that has been held up for decades as one of the earliest known reptiles, is not a reptile at all. Synchrotron X-ray scans of the crushed slabs revealed bony internal gills and a fish-like mouth with thousands of tiny teeth, the marks of a much older aquatic or amphibious lineage. The bigger lesson is that claws and five-fingered hands showed up in animals still living in the water, which means some clawed footprints credited to early reptiles may belong to someone else.\n\n**Waves in animal groups** may be a deliberate deception. The dark bands that sweep through a starling flock under a falcon attack, the diving ripples of molly schools in Mexican sulfur springs, and the shimmer giant honeybees send across their nests to repel hornets all share a trait: the wave moves faster than the animals making it. Researchers at the Max Planck Institute of Animal Behavior argue these displays exploit the way predators process motion, and that natural selection can tune them. A hunting cuttlefish runs the same trick in reverse, sending stripes down its own body as it stalks crabs.\n\n**MIT's flapping-wing microrobot**, lighter than a paper clip, can now carry its own sensors and computer and fly a precise course without the lab's motion-capture cameras, finishing with a landing on a sunflower. The electronics weigh 244 milligrams and draw only about 6% of the power. It still trails a power cord; batteries and a camera are next, with crop pollination as the goal.",
-    "links": [
-     {
-      "text": "Lizzie the impostor",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
-     },
-     {
-      "text": "Deceptive waves",
-      "url": "https://phys.org/news/2026-11-displays-animal-groups-evolved-predators.html"
-     },
-     {
-      "text": "Microrobot flies solo",
-      "url": "https://www.eecs.mit.edu/this-featherweight-flying-robot-carries-its-own-sensors-and-computers/"
-     }
-    ]
-   },
-   {
-    "title": "A Klingon show that almost was.",
-    "text": "**Michael Dorn** says a Worf series got well past the idea stage. When he pitched Alex Kurtzman his own version, a Worf who commands a ship but not a Federation one, and works to hold the Klingon Empire together, he was told six episodes of a Worf show had already been written. Then, as he puts it, a new regime arrived at Paramount and the project was dropped. Strange New Worlds and Starfleet Academy both have final seasons coming next year.",
-    "links": [
-     {
-      "text": "The Worf show",
-      "url": "https://www.radiotimes.com/tv/fantasy/star-trek-michael-dorn-worf-spin-off-paramount-scrapped-newsupdate/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "I attempted Black Friday shopping this morning. A sign said everything must go, so I began calculating how to relocate the entire inventory to the parking lot. The manager has asked me to stop helping. I have filed this under human idioms, subsection sales."
    }
   ]
  }
