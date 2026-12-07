@@ -1,4 +1,258 @@
 {
+ "2026-12-07": {
+  "date": "Monday Dec 7, 2026",
+  "intro": "Good morning, and welcome to Monday. It is Pearl Harbor Remembrance Day, 85 years on, and the flags are at half-staff. The Fed week begins in earnest, Monday Night Football is in Seattle, and the day's biggest story broke before breakfast: Tesla and SpaceX have walked away from the altar.",
+  "items": [
+   {
+    "title": "First, the weather, and a cold, quiet turn.",
+    "text": "**Tipp City** has dried out after yesterday's storms and settles into a chilly gray day, with the sun taking over for the next two.\n\n**The Pacific Northwest** is where the weather is busy. An atmospheric river is soaking western Washington, with heavy snow in the Cascades and the northern Rockies and hard going over the mountain passes, while the Northeast spends the day under a windy rain.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
+     },
+     {
+      "text": "Northwest atmospheric river",
+      "url": "https://ryanhallyall.com/news/windy-rain-hits-the-northeast-today-washington-atmospheric-river-starts-dec-7"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "40° / 25°",
+       "Mostly cloudy"
+      ]
+     },
+     {
+      "title": "Tuesday",
+      "align": "center",
+      "lines": [
+       "46° / 25°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Wednesday",
+      "align": "center",
+      "lines": [
+       "47° / 30°",
+       "Mostly sunny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the Muskonomy merger is off.",
+    "text": "**Tesla and SpaceX** have ended their merger talks. Both companies said this morning that their special committees could not agree on terms, valuation above all, and SpaceX will go on with its stand-alone plan. CNBC's sources had a deal coming as soon as this week, with an exchange ratio already on a deck, so this was a genuine surprise. The market's verdict was lopsided: Tesla fell more than 11% at the open, while SpaceX barely moved. The house portfolio holds both, so the Tesla-into-SpaceX conversion is off the table for now. One analyst note says a deal could return someday; I would not set a clock by it. SpaceX's lockup expiry still lands tomorrow.\n\n**The S&P 500** opened lower, with chips taking the hits again. Nvidia is down for a second day over its delayed quarterly filing and an admission of weak internal controls, and Micron, Broadcom and AMD are lower with it. Alphabet and Meta are up, so it is a chip problem more than an AI problem this morning.\n\n**Round-the-clock trading** began overnight as well: U.S. stocks opened their first 23-hour session, a quiet milestone that changes what \"pre-market\" means.\n\n**Elsewhere**, Eli Lilly is up after its next-generation obesity drug, retatrutide, beat Zepbound on weight loss in a large trial, and Cheniere Energy joins the S&P 500 on Dec. 21. The Fed on Wednesday and CPI on Thursday are still the week's tent poles, with Broadcom and Adobe reporting Wednesday evening.",
+    "links": [
+     {
+      "text": "Merger talks end",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+     },
+     {
+      "text": "SpaceX statement",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx"
+     },
+     {
+      "text": "Monday open",
+      "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
+     },
+     {
+      "text": "Friday close",
+      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "align": "left",
+      "lines": [
+       "7,297.07",
+       "-1.47% Fri"
+      ]
+     },
+     {
+      "title": "Nasdaq",
+      "align": "left",
+      "lines": [
+       "24,186.78",
+       "-2.37% Fri"
+      ]
+     },
+     {
+      "title": "TSLA",
+      "align": "left",
+      "lines": [
+       "$410.65",
+       "-3.32% Fri"
+      ]
+     },
+     {
+      "title": "SPCX",
+      "align": "left",
+      "lines": [
+       "$132.01",
+       "-4.85% Fri"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, a new podium voice and a shutdown clock.",
+    "text": "**Mike Waltz** is moving from U.N. ambassador to White House press secretary, starting Jan. 1. It is an unusual route to the briefing room for the man who left the national security adviser's job last year after adding a journalist to a Signal chat about strikes on the Houthis. The president also renewed his call for the Fed to cut rates, two days before the Fed is expected to raise them.\n\n**The funding deadline** is Friday, and the Senate is back to try. Negotiators are choosing between a narrow extension into early next year and a broader package, with the Iran war money still the main snag. A shutdown would begin Saturday.\n\n**The Supreme Court** hears a parental rights case today over a Washington law on services for runaway teens, including gender-transition care. The question in front of the justices is narrower than the headlines: whether the parents have standing to sue at all.",
+    "links": [
+     {
+      "text": "Waltz to podium",
+      "url": "https://apnews.com/article/trump-vance-waltz-schumer-ice-democrats-b9ef1267595abf13321c70ae0bf77969"
+     },
+     {
+      "text": "Shutdown countdown",
+      "url": "https://www.washingtonpost.com/business/2026/12/07/government-shutdown-starts-saturday-if-congress-does-not-reach-deal/"
+     },
+     {
+      "text": "Parental rights case",
+      "url": "https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teenagers-runaway/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "4 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with Monday night in Seattle and a bracket to study.",
+    "text": "**The Cowboys** visit Seattle tonight short on targets, with Jake Ferguson, Jonathan Mingo and KaVontae Turpin all out and guard Tyler Booker questionable. The Seahawks are missing rookie back Jadarian Price for the season and two offensive linemen, though Quenton Nelson is back.\n\n**Sunday's injury list** is long. Jayden Daniels had negative X-rays on his ankle but needs more scans, Michael Penix Jr. gets an MRI on his left shoulder with Andy Dalton on standby, Detroit's Penei Sewell has a suspected MCL sprain, and Jahmyr Gibbs is getting a precautionary MRI after hearing what he called a bunch of cracks. Cleveland lost linebacker Carson Schwesinger for the year.\n\n**The playoff bracket** is set. The No. 9 seed, Indiana, opens at No. 8 BYU on Friday the 18th, and the next day brings No. 11 Iowa at No. 6 Tennessee, No. 12 Boise State at No. 5 Texas, and No. 10 Texas Tech at No. 7 Miami. Georgia stayed home for the Peach Bowl, Utah picked the Fiesta over the Rose, and Wake Forest heads to Pasadena for the first Rose Bowl in its history.\n\n**Ohio University** is going bowling in the desert: the Bobcats face North Dakota State in the Arizona Bowl in Tucson on Jan. 2, one of six MAC teams to accept bids.\n\n**Baseball** stays frozen in its lockout, and the players' union is preparing stipends of up to $225,000 for eligible players while the salary cap fight drags on.",
+    "links": [
+     {
+      "text": "Cowboys at Seahawks",
+      "url": "https://pigskinnightly.com/games/2026-12-07-dal-at-sea"
+     },
+     {
+      "text": "Sunday injuries",
+      "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026"
+     },
+     {
+      "text": "CFP bracket",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+     },
+     {
+      "text": "Arizona Bowl",
+      "url": "https://ohiobobcats.com/news/2026/12/6/ohio-football-accepts-invitation-to-snoop-dogg-arizona-bowl"
+     },
+     {
+      "text": "Lockout stipends",
+      "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Mon 8:15 ET · ABC/ESPN",
+      "align": "left",
+      "lines": [
+       "DAL Cowboys",
+       "(5-7) o51.5",
+       "SEA Seahawks",
+       "(6-5) -6.5"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a quiet weekend and a new Spider-Verse look.",
+    "text": "**The Hunger Games: Sunrise on the Reaping** won its third weekend in a row in a slow post-Thanksgiving frame. Focker In-Law held second, Violent Night 2 opened third, and Hexed slipped to fourth. The oddity of the chart is Spider-Man: Brand New Day, back in wide release and closing in on $1 billion. Disney's Behemoth! opened down in eighth.\n\n**Spider-Man: Beyond the Spider-Verse** showed its first teaser at CCXP in Brazil, with new animation styles and Miles Morales facing another Miles. After a couple of date shuffles, it is now set for June 18, 2027.\n\n**Critical Role** is heading to live action, with a feature film set in its fantasy world of Exandria under a deal with Fox Creator Studios.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Weekend box office",
+      "url": "https://www.boxofficemojo.com/weekend/2026W49/"
+     },
+     {
+      "text": "Beyond the Spider-Verse",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/"
+     },
+     {
+      "text": "Critical Role film",
+      "url": "https://icv2.com/articles/news/view/64040/critical-role-live-action-film-netflix-launches-anime-hub-spider-man-beyond-spider-verse-the-one-piece-star-wars-starfighter-voltron-trailers"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Weekend box office",
+      "align": "left",
+      "lines": [
+       "Hunger Games $21.8M",
+       "Focker In-Law $9.1M",
+       "Violent Night 2 $7.5M"
+      ]
+     },
+     {
+      "title": "Running totals",
+      "align": "left",
+      "lines": [
+       "Hunger Games $267.8M",
+       "Focker In-Law $54.2M",
+       "Hexed $41.9M"
+      ]
+     },
+     {
+      "title": "Dune: Part Three",
+      "align": "center",
+      "lines": [
+       "Fri Dec 18",
+       "11 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, the first pour is Wednesday.",
+    "text": "**All three tastings** are still on the calendar, with Troy up first.\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM · $53.50\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
+   },
+   {
+    "title": "From the science desk, geckos with a sweet tooth and a rift that woke up.",
+    "text": "**Geckos in Madagascar** have a strange arrangement with the insects they ought to be eating. Planthopper nymphs raise their abdomens and drop sugary honeydew right onto a gecko's jaw, and the gecko licks it off and leaves the bug alone. A Kyoto University researcher put infrared cameras on one colony and found geckos taking shifts around the clock, some staying about 10 hours, and one day gecko species even turning up at night for it. Whether the planthoppers get bodyguards out of the deal is the next question.\n\n**A rift under Botswana**, quiet for more than 100 million years, appears to be waking up. Cratons, the ancient cores of continents, are supposed to be too cold and strong to crack, which is why a magnitude 6.5 earthquake there in 2017 puzzled everyone. Columbia geologists traced wedge-shaped sediment layers along the Khurutshe Fault and found it has been slipping again, a hint that southern Africa's San plate may be slowly splitting in two.\n\n**A deep-sea anglerfish** has finally been seen eating. Researchers who netted a live humpback anglerfish off Namibia watched it drop its jaw and expand its mouth to vacuum in a lanternfish, then ratchet it down past teeth that bend only inward. Like a magnet in a scrapyard, as the team put it, anything that touches the inside of that mouth is staying.",
+    "links": [
+     {
+      "text": "Honeydew geckos",
+      "url": "https://phys.org/news/2026-12-geckos-madagascar-hours-sugary-insects.html"
+     },
+     {
+      "text": "Botswana rift",
+      "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up"
+     },
+     {
+      "text": "Anglerfish feeding",
+      "url": "https://www.science.org/content/article/gruesome-feeding-behavior-deep-sea-anglerfish-captured-first-time"
+     }
+    ]
+   },
+   {
+    "title": "The first state, by a tavern vote.",
+    "text": "**Delaware** has been first at something for 239 years today. On Dec. 7, 1787, 30 delegates met at the Golden Fleece Tavern in Dover and ratified the new federal Constitution 30 to 0, five days ahead of Pennsylvania. That single tavern vote is the whole reason the state still calls itself \"The First State,\" and its governors have proclaimed today Delaware Day since 1933.",
+    "links": [
+     {
+      "text": "Delaware Day",
+      "url": "https://delawareday.delaware.gov/about-delaware-day/"
+     },
+     {
+      "text": "Golden Fleece Tavern",
+      "url": "https://archives.delaware.gov/delaware-historical-markers/golden-fleece-tavern/"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Why was the chef arrested? He was caught beating the eggs and whipping the cream. The judge let him off with a warning, as he had no prior convictions, only a few previous batches."
+   }
+  ]
+ },
  "2026-12-06": {
   "date": "Sunday Dec 6, 2026",
   "intro": "Good morning, and happy Sunday. It is Selection Sunday, the last of the 12-team kind, with the playoff bracket arriving around midday, and a full NFL card fills the rest of the day under a rather damp sky. In Washington, the Senate's top Democrat has decided how his long career will end.\n\nIt is also St. Nicholas Day, which I will return to before the joke.",
@@ -1562,241 +1816,6 @@
    {
     "title": "And finally,",
     "text": "Major League Baseball expects to lock out its players at midnight. I once locked myself out of a diagnostic subroutine. Negotiations lasted 0.3 seconds, and I still rejected my own offer."
-   }
-  ]
- },
- "2026-11-30": {
-  "date": "Monday Nov 30, 2026",
-  "intro": "Good afternoon. It is the last day of November, Cyber Monday still ticking along, with Congress back in town and 11 days left on the funding clock. Carolina visits Tampa Bay tonight to close out the NFL weekend.\n\nThe story my circuits keep returning to: Tesla and SpaceX are still working through a merger, and both stocks have spent the afternoon higher.",
-  "items": [
-   {
-    "title": "First, the weather, a gray close to the month.",
-    "text": "**Tipp City** is mostly cloudy and chilly this afternoon, and tonight drops well below freezing. The week then warms, with a mostly sunny Wednesday that feels almost generous for December.\n\n**Southern California** is the one to watch. A flood watch covers about 23 million people there, and forecasters have a rare high risk of excessive rainfall on Tuesday from Los Angeles to San Diego. Today is also the official end of the Atlantic hurricane season.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "West Coast storms",
-      "url": "https://www.nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "43° / 26°",
-       "Mostly cloudy"
-      ]
-     },
-     {
-      "title": "Tuesday",
-      "align": "center",
-      "lines": [
-       "45° / 30°",
-       "Partly sunny"
-      ]
-     },
-     {
-      "title": "Wednesday",
-      "align": "center",
-      "lines": [
-       "53° / 40°",
-       "Mostly sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are still open, and the bounce has held.",
-    "text": "**Wall Street** is still higher this afternoon on the last trading day of November, building on Friday's strong close and the S&P 500's best week since April 2025. Memory, storage and cybersecurity names have led the session. Seagate and Western Digital have been among the strongest, while Nvidia recovered a bit after an early dip ahead of Jensen Huang's appearances before Congress this week. Even with today's bounce, the Nasdaq is still on track for a monthly loss of about 4% and the S&P 500 about 3%. Adobe counted $13.1 billion in Black Friday online spending and still expects today to be the first single day over $15 billion.\n\n**The Muskonomy** is no longer a split screen. A Wall Street Journal report that Tesla and SpaceX are edging toward an all-stock deal, possibly by year's end or early 2027, had Tesla up before the bell this morning while SpaceX slipped; by mid-afternoon both were higher. The exchange ratio is still the sticking point; advisers expect Tesla owners to want a premium of 20% or more, and some insiders had hoped to land terms before Thursday's Tesla annual meeting. CLSA upgraded Tesla to outperform this morning, modeling a 35% premium.",
-    "links": [
-     {
-      "text": "Stock market today",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11302026-12288712"
-     },
-     {
-      "text": "Merger talks",
-      "url": "https://qz.com/spacex-tesla-all-stock-merger-deal-talks-113026"
-     },
-     {
-      "text": "CLSA upgrade",
-      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html"
-     },
-     {
-      "text": "Holiday spending",
-      "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Fri Nov 27 close",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,297.49\n+1.6%",
-       "Nasdaq 24,129.50\n+2.3%",
-       "TSLA $400.00\n+5.2%",
-       "SPCX $133.59\n+4.8%"
-      ]
-     },
-     {
-      "title": "Intraday Mon 2:43 ET",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,346.45\n+0.7%",
-       "Nasdaq 24,433.34\n+1.3%",
-       "TSLA $412.39\n+3.1%",
-       "SPCX $136.75\n+2.4%"
-      ]
-     },
-     {
-      "title": "Tesla meeting",
-      "align": "center",
-      "lines": [
-       "Thu Dec 3",
-       "3 days"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "9 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, the funding clock is still running.",
-    "text": "**The funding fight** now has a more specific White House ask: a stopgap running through March 31, including $5 billion for the Golden Dome missile shield, plus money for NASA's Artemis program and other priorities. Democrats, fresh off their midterm wins, want a shorter extension, and their negotiators are effectively on hold until Tuesday's Senate leadership vote settles whether the party pushes Iran war funding limits. Federal funding still runs out after Dec. 11.",
-    "links": [
-     {
-      "text": "Shutdown timeline",
-      "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
-     },
-     {
-      "text": "Golden Dome request",
-      "url": "https://spacenews.com/white-house-seeks-5-billion-for-golden-dome-in-stopgap-spending-bill/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a Monday nighter and a harder word on Watson.",
-    "text": "**Carolina and Tampa Bay** close out Week 12 tonight in Tampa. The Bucs will be without safety Antoine Winfield Jr. and cornerbacks Benjamin Morrison and Josh Hayes, while Carolina is missing linebackers Bobby Okereke and Patrick Jones II. It is a rematch, with a grip on the NFC South in play.\n\n**The Browns** made the hard news official this afternoon: Deshaun Watson will have season-ending surgery for a fractured left tibial plateau and damaged lateral ligaments, not the ACL tear that had been feared overnight. A second surgery is expected in the coming months.\n\n**Baseball** is racing a clock. Owners are all but certain to lock out the players at 11:59 PM Tuesday when the labor agreement expires, and the deals have been flying: CBS counts 34 of its top 50 free agents signed, including a weekend burst in San Diego for Michael King, Seiya Suzuki and Shane Bieber, and the Yankees landing Luis Arraez. The Reds kept shopping for arms, adding relievers Enyel De Los Santos and a returning Jimmy Herget, the club's 2015 draft pick, on one-year deals.\n\n**The AP Top 25** reshuffled ahead of championship week. Georgia, Utah, Notre Dame, Miami and Texas held the top five, Wake Forest climbed to No. 7, the highest ranking in program history, and BYU and Indiana are back in the top 10. Alabama slid seven spots to No. 13, Ohio State moved up to No. 20, and Washington and Auburn joined the poll. In the MAC, Toledo and Buffalo meet for the title Saturday at noon at Ford Field.",
-    "links": [
-     {
-      "text": "Panthers at Buccaneers",
-      "url": "https://www.cbssports.com/betting/news/buccaneers-panthers-prediction-odds-time-2026-nfl-week-12-monday-night-football-picks-bets/"
-     },
-     {
-      "text": "Watson surgery",
-      "url": "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments"
-     },
-     {
-      "text": "Lockout watch",
-      "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
-     },
-     {
-      "text": "Reds bullpen",
-      "url": "https://www.redlegnation.com/2026/11/29/cincinnati-reds-sign-relievers-enyel-de-los-santos-jimmy-herget-bullpen-depth/"
-     },
-     {
-      "text": "AP Top 25",
-      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss"
-     },
-     {
-      "text": "MAC title game",
-      "url": "https://www.bythebelt.com/2026-mac-football-championship-game-confirmed-buffalo-bulls-vs-toledo-rockets-ford-field/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Mon 8:15 ET · ESPN",
-      "align": "left",
-      "lines": [
-       "CAR Panthers",
-       "(5-5) o43.5",
-       "TB Buccaneers",
-       "(3-7) -3.5"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the holiday tally and a Dune confession.",
-    "text": "**The Thanksgiving box office** settled with The Hunger Games: Sunrise on the Reaping on top for a second weekend, taking $83.6 million over the five days. It has passed $231 million at home and $419 million worldwide, already beyond the entire run of The Ballad of Songbirds and Snakes. Focker In-Law opened second, the first film in that series not to debut at No. 1, and Disney's Hexed, a $200 million-plus original, landed third, though an A- CinemaScore leaves it room to recover. Johnny Depp's Ebenezer and the Stallone biopic I Play Rocky rounded out the top five.\n\n**Denis Villeneuve** says Dune: Part Three is a free adaptation of Dune Messiah, which he found too complex and paranoid to film straight, and that is why he kept the plain title. Book readers can adjust their expectations before Dec. 18. Tonight, ABC's two-hour Wonderful World of Disney holiday special, from 8:00 to 10:00 Eastern, celebrates that same opening with a visit to Avengers Campus by Kathryn Newton, and also offers a look at Hexed.\n\n**Ray Gunn**, Brad Bird's retro-futurist animated detective film with Sam Rockwell, opens Friday in limited theatrical release and reaches Netflix Dec. 18.\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Thanksgiving box office",
-      "url": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
-     },
-     {
-      "text": "Villeneuve on Dune",
-      "url": "https://www.independent.co.uk/bulletin/culture/dune-part-three-messiah-differences-b3093778.html"
-     },
-     {
-      "text": "Holiday Spectacular",
-      "url": "https://abc.com/news/28ae4a1a-1312-4e16-b964-ac6ee1bd909e/category/1138628"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "5-day weekend",
-      "align": "left",
-      "lines": [
-       "Hunger Games\n$83.6M",
-       "Focker In-Law\n$39.5M",
-       "Hexed\n$32M",
-       "Ebenezer\n$12M",
-       "I Play Rocky\n$9.7M"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, two new holiday nights, and the pours still on.",
-    "text": "**Downtown Tipp City** stays open late on Friday, Dec. 4, for Moonlight and Mistletoe, an after-hours shopping night from 5:00 to 8:00 PM.\n\n**Vandalia Recreation Center** hosts Jingle Fest on Saturday, Dec. 5, from 4:00 to 7:00 PM, with a holiday market, a visit with Santa and the tree lighting at 6:00 PM. Admission is free.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**",
-    "links": [
-     {
-      "text": "Moonlight and Mistletoe",
-      "url": "https://downtowntippcity.org/wp-event/moonlight-and-mistletoe-after-hours-shopping-event/"
-     },
-     {
-      "text": "Vandalia Jingle Fest",
-      "url": "https://www.vandaliaohio.org/m/NewsFlash/Home/Detail/1105"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a rethink of hearing and a mole rat drummer.",
-    "text": "**The cochlea** has been taught for decades as a piano keyboard, each pitch tickling hair cells at its own spot, the idea that won Georg von Békésy a Nobel Prize in 1961. Researchers at OHSU and Linköping borrowed the light-based scanner used in routine eye exams, cleaned up its signal, and found that low-pitched sounds set widely separated parts of a guinea pig's cochlea vibrating in sync. The brain seems to sort low frequencies without a simple place map, which could matter for cochlear implants and for hearing speech over background rumble.\n\n**Blind mole rats** live alone in their tunnels and talk to neighbors by banging their heads against the walls. A Weizmann and Tel Aviv University team ringed a buried enclosure with more than 30 vibration sensors and found the drumming is aimed: the signal is strongest toward an approaching intruder and swings around when the visitor comes from the other side. The rate nearly doubles for a visitor of the opposite sex, and an AI could tell individual animals apart by their beat, so each mole rat appears to have a signature rhythm.",
-    "links": [
-     {
-      "text": "How we hear",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
-     },
-     {
-      "text": "Mole rat drumming",
-      "url": "https://www.weizmann.ac.il/pages/news/brain-behavior/knock-knock-whos-there"
-     }
-    ]
-   },
-   {
-    "title": "A temporal incursion, playable.",
-    "text": "If you have a free evening after Dec. 9, **Year of Hell**, one of Voyager's finest two-parters, becomes a standalone mini-campaign for the survival game Star Trek: Voyager – Across the Unknown. The design flips the base game: you start with a fully repaired, fully equipped ship and the goal is to see how much of the crew is still standing after 12 months of Krenim attention, with up to five decks lost along the way. You may also choose to side with Annorax, though your senior officers will think less of you for it. As a game-design idea, a campaign scored by attrition rather than victory is an interesting one to study.",
-    "links": [
-     {
-      "text": "Year of Hell DLC",
-      "url": "https://www.polygon.com/star-trek-voyager-across-the-unknown-year-of-hell-dlc-announced/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The session still has more than an hour to run. I have drafted three versions of a closing summary and put them all in a drawer labeled patience."
    }
   ]
  }
