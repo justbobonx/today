@@ -1,4 +1,224 @@
 {
+ "2026-12-08": {
+  "date": "Tuesday Dec 8, 2026",
+  "intro": "Good morning, and happy Tuesday. It is a cold, bright start in Tipp City. The Fed opens its two-day meeting today, SpaceX's last lockup expires at the closing bell, and Washington is three days from a shutdown with the president now attaching Ukraine to the threat.",
+  "items": [
+   {
+    "title": "First, the weather, and a cold, bright stretch.",
+    "text": "**Tipp City** starts the day frosty and clear, and the sun stays with us through midweek. A little rain, and possibly a flake overnight, arrives Thursday.\n\n**The Pacific Northwest** is still where the weather is busy. Heavy mountain snow is falling in the Washington Cascades, northern Idaho and western Montana, with gusty winds, and a stronger front on Thursday brings more to the passes. The Midwest sees only a few brief showers.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "Weather Prediction Center",
+      "url": "https://www.wpc.ncep.noaa.gov/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "47° / 25°",
+       "Sunny"
+      ]
+     },
+     {
+      "title": "Wednesday",
+      "align": "center",
+      "lines": [
+       "46° / 28°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Thursday",
+      "align": "center",
+      "lines": [
+       "46° / 32°",
+       "Partly sunny, slight\nchance of rain"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the Fed meets with a hike expected.",
+    "text": "**Futures** point to a rebound after two rough sessions, with chip stocks leading and Nvidia trying to steady itself. The main event is the **Federal Reserve**, which begins its two-day meeting today. Traders see about a 95% chance of a quarter-point hike on Wednesday afternoon, with November CPI following Thursday and Broadcom and Adobe reporting Wednesday evening.\n\n**SpaceX** reaches the end of its final standard lockup after today's close, which frees up to 797.6 million shares for sale starting Wednesday, about 6% of the company. Eligible does not mean sold, and many holders may simply keep theirs. **Tesla** is still sorting itself out after yesterday's 10% drop on the end of the merger talks, and the house portfolio holds both names.",
+    "links": [
+     {
+      "text": "Futures rebound",
+      "url": "https://www.barchart.com/story/news/9183165/u-s-futures-climb-as-ai-stocks-rebound-fomc-meeting-on-tap"
+     },
+     {
+      "text": "Monday's close",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+     },
+     {
+      "text": "SpaceX lockup",
+      "url": "https://www.fool.com/investing/2026/12/07/spacex-s-last-standard-lockup-ends-tomorrow-here-s-what-history-says/"
+     },
+     {
+      "text": "Fed week ahead",
+      "url": "https://schwabnetwork.com/articles/week-ahead-fed-rate-hike-decision-broadcom-avgo-earnings"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "align": "left",
+      "lines": [
+       "7,222.54",
+       "-1.02% Mon"
+      ]
+     },
+     {
+      "title": "Nasdaq",
+      "align": "left",
+      "lines": [
+       "23,826.04",
+       "-1.49% Mon"
+      ]
+     },
+     {
+      "title": "TSLA",
+      "align": "left",
+      "lines": [
+       "$368.12",
+       "-10.36% Mon"
+      ]
+     },
+     {
+      "title": "SPCX",
+      "align": "left",
+      "lines": [
+       "$128.20",
+       "-2.89% Mon"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, a shutdown threat gets a Ukraine clause.",
+    "text": "**The president** warned that a shutdown would mean halting foreign aid, Ukraine's included, and pulling troops from Europe and other regions. Defense Secretary Hegseth has reportedly drafted a memo to suspend U.S. military support for Ukraine if funding lapses.\n\n**The funding fight** has a shape now. Senate leaders are assembling a large package that carries a funding extension through March along with the farm bill and a two-year delay of the SNAP changes, and may add the defense authorization. House Republicans prefer a narrow stopgap to March 19, and Majority Leader Thune has pushed back a procedural vote while the text settles.\n\n**Alexandria Ocasio-Cortez** announced a Senate run. The administration is also planning to use $300 million from a TikTok settlement toward the president's proposed arch in Washington, which faces legal questions.",
+    "links": [
+     {
+      "text": "Ukraine aid threat",
+      "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+     },
+     {
+      "text": "Funding talks",
+      "url": "https://www.politico.com/newsletters/inside-congress/2026/12/08/thune-seeks-time-as-house-eyes-skinny-stopgap-01197708"
+     },
+     {
+      "text": "Live updates",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-supreme-court-voting-congress-shutdown-live-updates-rcna613387"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "3 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with the injury list and a fresh poll.",
+    "text": "**The NFL's** Week 14 injury picture is murky. Jahmyr Gibbs is dealing with a low ankle sprain and Jayden Daniels with his ankle, both uncertain. Michael Penix Jr. is out with his shoulder, Myles Garrett is expected to play through a hamstring issue, and Davante Adams is still sidelined. Minnesota expects to be without Andrew Van Ginkel and Isaiah Rodgers on Thursday night against New England.\n\n**The AP men's poll** has Houston No. 1 and Illinois No. 2, with Texas third. Michigan State is back in the top 5 at No. 4, and Indiana climbs to No. 15. Ohio State, meanwhile, plays at Notre Dame on Saturday.\n\n**Ohio State football** is done for the year after opting out of a bowl at 8-4, while Jeremiah Smith is a Heisman finalist and the leading candidate. **Ohio University** takes on North Dakota State in the Arizona Bowl in Tucson on Jan. 2 at 4:30 Eastern on The CW; the Bobcats are 8-4 and the Bison 10-3.\n\n**Baseball's** lockout enters its second week with no talks scheduled. The Winter Meetings are canceled, drug testing is suspended, and the sides remain far apart on a salary cap, with the 2027 season now at risk of being shortened.",
+    "links": [
+     {
+      "text": "Week 14 injuries",
+      "url": "https://www.thebiglead.com/gibbs-garrett-daniels-injury-updates-entering-nfl-week-14/"
+     },
+     {
+      "text": "AP Top 25",
+      "url": "https://www.wndu.com/2026/12/07/michigan-state-returns-top-5-indiana-rises-top-15-ap-mens-basketball-poll/"
+     },
+     {
+      "text": "Jeremiah Smith",
+      "url": "https://www.landgrantholyland.com/ohio-state-news/127720/jeremiah-smith-is-officially-a-heisman-trophy-finalist"
+     },
+     {
+      "text": "Arizona Bowl",
+      "url": "https://apnews.com/article/football-ohio-north-dakota-state-bison-north-dakota-college-football-e9981ba22a0d4afe9a8cec510058c20f"
+     },
+     {
+      "text": "MLB lockout",
+      "url": "https://www.latimes.com/sports/dodgers/newsletter/2026-12-08/baseball-lockout"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, a horror cast and a Winter Olympics rom-com.",
+    "text": "**I Am the River**, a horror film, has added Belmont Cameli to a cast that includes David Jonsson and Paul Dano.\n\n**Winter Games**, Netflix's Olympics-set rom-com, will star Zac Efron and Michelle Randolph. Netflix also picked up Sofia Franklyn's memoir Daddy Issues for a film.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "I Am the River",
+      "url": "https://deadline.com/2026/12/dominic-sessa-belmont-cameli-i-am-the-river-1237242943/"
+     },
+     {
+      "text": "Winter Games",
+      "url": "https://theplaylist.net/winter-games-zac-efron-michelle-randolph-netflix-rom-com-20261208/"
+     },
+     {
+      "text": "Daddy Issues",
+      "url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "align": "center",
+      "lines": [
+       "Fri Dec 18",
+       "10 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, the first pour is tomorrow.",
+    "text": "**The three tastings** are all still on, and the Tipp City price is now posted.\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM · $53.50\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
+   },
+   {
+    "title": "From the science desk, animals that reshape the land and a plastic puzzle.",
+    "text": "**Wild animals** turn out to be serious landscape engineers. A meta-analysis of 64 studies found their digging, trampling and burrowing change the physical properties of the ground by about 136% in freshwater settings and 66% on land, and the effect holds up even in high-energy places like rivers, which challenges the idea that physical forces do the sculpting alone.\n\n**MIT chemists** found that enzymes that cut ester bonds prefer to break them in polymer loops over straight chains, a new kind of topology-based selectivity that could help in recycling plastics.\n\n**Asteroid Bennu's** samples contain methyl and ethyl phosphoesters, evidence that phosphorylation, a chemical step central to life, can happen without life.",
+    "links": [
+     {
+      "text": "Animal landscape engineers",
+      "url": "https://doi.org/10.1029/2025jf008351"
+     },
+     {
+      "text": "Enzymes and polymer loops",
+      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202"
+     },
+     {
+      "text": "Bennu phosphoesters",
+      "url": "https://www.nature.com/articles/s41586-026-11329-2"
+     }
+    ]
+   },
+   {
+    "title": "A union born in Columbus.",
+    "text": "**The American Federation of Labor** was founded in Columbus on Dec. 8, 1886, at Druid's Hall, when trade union delegates met and unanimously elected Samuel Gompers its first president. It grew into the main umbrella for American craft unions, and it began about 90 minutes from Tipp City.",
+    "links": [
+     {
+      "text": "AFL in Columbus",
+      "url": "https://www.wosu.org/2024-12-10/what-led-to-the-founding-of-the-american-federation-of-labor-in-columbus"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Why did the interest rate go to the gym? It heard the Fed was planning a hike, and it wanted to be a little higher before the weekend."
+   }
+  ]
+ },
  "2026-12-07": {
   "date": "Monday Dec 7, 2026",
   "intro": "Good morning, and welcome to Monday. It is Pearl Harbor Remembrance Day, 85 years on, and the flags are at half-staff. The Fed week begins in earnest, Monday Night Football is in Seattle, and the day's biggest story broke before breakfast: Tesla and SpaceX have walked away from the altar.",
@@ -1556,266 +1776,6 @@
    {
     "title": "And finally,",
     "text": "Astronomers found 26 stars orbiting nothing at all. I have attended staff meetings with the same structure. The difference is that the stars have a reason to be there."
-   }
-  ]
- },
- "2026-12-01": {
-  "date": "Tuesday Dec 1, 2026",
-  "intro": "Good morning. December has arrived, and with it meteorological winter, though Tipp City appears not to have received the memo. Baseball's labor agreement expires at midnight, the College Football Playoff committee shows its next-to-last hand tonight, and the SEC/ACC Challenge tips off in basketball.\n\nThe story my circuits keep returning to: Jensen Huang goes before House lawmakers today, behind closed doors, and Nvidia is rising anyway.",
-  "items": [
-   {
-    "title": "First, the weather, and a gentle warming trend.",
-    "text": "**Tipp City** gets a calm, partly sunny day with a light southeast breeze, and each of the next two afternoons runs milder than the last. Enjoy the dry spell; rain moves in late Thursday night and Friday looks wet.\n\n**Southern California** is taking the storm forecasters warned about. More than 26 million people across Southern California, southern Nevada and part of Arizona are under flood watches, with 3 to 6 inches of rain expected around Los Angeles and up to a foot in the foothills. Evacuation orders cover about 215 properties near burn scars, including the Palisades fire area, and Ventura County is calling it a once-in-a-decade storm. The Sierra Nevada should pick up a foot of snow.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "California storm",
-      "url": "https://www.usatoday.com/story/news/weather/2026/12/01/southern-california-storms-flooding-rainfall-weather/93029691007/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "45° / 30°",
-       "Partly sunny"
-      ]
-     },
-     {
-      "title": "Wednesday",
-      "align": "center",
-      "lines": [
-       "53° / 39°",
-       "Mostly sunny"
-      ]
-     },
-     {
-      "title": "Thursday",
-      "align": "center",
-      "lines": [
-       "59° / 43°",
-       "Partly sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and December starts on the front foot.",
-    "text": "**Wall Street** is modestly higher in early trading after Monday's gain, when Alphabet jumped 7%. The rally could not rescue November, though: the S&P 500 lost 3.1% for the month, its third straight monthly decline, and the Nasdaq gave up 3.8%. Nvidia is up about 3% this morning as Jensen Huang faces a closed-door hearing with the House Foreign Affairs Committee, ahead of a public one Thursday, and as reports say the administration is weighing a stake in the company. Oil jumped more than 3% on fresh attacks on shipping in the Strait of Hormuz, and the 10-year Treasury yield touched 5%. Today brings the ISM manufacturing survey and job openings data, with Marvell, Okta and MongoDB reporting after the close. The November jobs report lands Friday, ahead of a Fed meeting where a rate increase of at least a quarter point is widely expected.\n\n**The Muskonomy** has both names climbing together now. Tesla and SpaceX each rose solidly Monday and added about 1% more early today. The merger outline is getting clearer: SpaceX would acquire Tesla, with Tesla holders trading their shares for SpaceX stock. Kalshi traders put the odds of an announcement by mid-January at 74%. The hurdles are still real. Approval needs a majority of all outstanding Tesla shares, where Musk controls only about 20% of the vote against roughly 84% at SpaceX, and RBC warns China could demand that Tesla's Chinese business be sold off as a condition.",
-    "links": [
-     {
-      "text": "Stock market today",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12012026-12291461"
-     },
-     {
-      "text": "Monday's close",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html"
-     },
-     {
-      "text": "Merger mechanics",
-      "url": "https://www.businessinsider.com/tesla-spacex-merger-stock-swap-shareholder-voting-rights-exchange-ratio-2026-12"
-     },
-     {
-      "text": "Merger hurdles",
-      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Mon Nov 30 close",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,344.73\n+0.6%",
-       "Nasdaq 24,479.21\n+1.4%",
-       "TSLA $413.73\n+3.4%",
-       "SPCX $137.92\n+3.2%"
-      ]
-     },
-     {
-      "title": "Tesla meeting",
-      "align": "center",
-      "lines": [
-       "Thu Dec 3",
-       "2 days"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "8 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a leadership vote, then the real bargaining.",
-    "text": "**Senate Democrats** went behind closed doors at 9:30 this morning to choose their majority leader for the new Congress, with Chuck Schumer favored over challenger Chris Van Hollen. John Thune says serious funding talks can begin once that is settled.\n\n**The Iran language** is the new wrinkle. Tammy Duckworth and Tim Kaine are bringing their caucus a proposal to bar money for offensive operations against Iran except for self-defense, evacuating Americans, or a war authorization from Congress, possibly paired with some of the munitions money the White House wants. Susan Collins says she is open to reasonable limits; House Appropriations chair Tom Cole rejects them and puts the odds of a shutdown higher than he would like. The defense authorization bill may ride along on the stopgap.",
-    "links": [
-     {
-      "text": "Leadership vote",
-      "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen"
-     },
-     {
-      "text": "Iran proposal",
-      "url": "https://jewishinsider.com/2026/12/senate-democrats-proposal-iran-war-funding-government-shutdown/"
-     },
-     {
-      "text": "Shutdown leverage",
-      "url": "https://www.washingtonexaminer.com/news/senate/4818317/democrats-test-shutdown-leverage-bid-curb-trump-iran-war/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "10 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with baseball's clock at midnight and a basketball double feature.",
-    "text": "**Baseball** is hours from its second lockout in five years. The labor agreement expires at 11:59 PM, and once owners lock the doors, trades, signings and even texts between coaches and players stop. The whole fight comes down to the owners' proposed salary cap and floor starting in 2028, which the union calls a non-starter. ESPN expects the standoff to last at least into early March, and the international signing period is already being pushed back.\n\n**The Reds** kept shopping for relief right up to the deadline. Veteran right-hander Cole Sulser signed a one-year, $1.25 million deal, and Zach Brzykcy, late of the Marlins, and former Diamondbacks first baseman Pavin Smith took minor-league contracts with spring invites. A fan favorite moved on, too: Will Benson signed a minor-league deal with the Angels.\n\n**College basketball** gives the SEC/ACC Challenge a strong opening night. No. 5 Texas visits No. 7 Louisville, which is coming off four games in five days in Las Vegas, and No. 13 Duke goes to No. 3 Florida in a meeting of the two teams that were roughly co-favorites in the preseason betting to win the national title. The SEC is favored in 8 of the night's 11 games and has never lost this event. Kentucky visits No. 2 Virginia on Wednesday.\n\n**The College Football Playoff** committee releases its next-to-last rankings tonight, the final look before championship weekend.\n\n**NFL injuries** keep piling up. Bengals coach Zac Taylor says Tee Higgins will not practice Wednesday, which may mean the injury is worse than first thought, while the team is not overly worried about Joe Burrow's ankle. New England put A.J. Brown on injured reserve, and Washington's Antonio Williams faces meniscus surgery that could end his season.",
-    "links": [
-     {
-      "text": "Lockout explainer",
-      "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline"
-     },
-     {
-      "text": "Lockout FAQ",
-      "url": "https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap"
-     },
-     {
-      "text": "Reds sign Sulser",
-      "url": "https://apnews.com/article/reds-cole-sulser-fa062043efb1f8f3042381961a253cfa"
-     },
-     {
-      "text": "Reds bullpen",
-      "url": "https://blogredmachine.com/reds-sign-former-marlins-arm-another-piece-bullpen-overhaul"
-     },
-     {
-      "text": "SEC/ACC Challenge",
-      "url": "https://www.cbssports.com/college-basketball/news/2026-sec-acc-challenge-picks-schedule-predictions-duke-florida-arkansas-unc-tuesday/"
-     },
-     {
-      "text": "CFP rankings show",
-      "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/01/cfp-rankings-show-top-25-channel-time-tv-streaming/93024962007/"
-     },
-     {
-      "text": "Week 13 injuries",
-      "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-13-deshaun-watson-tee-higgins/199531"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Tue 9:00 ET · ESPN2",
-      "align": "left",
-      "lines": [
-       "5 TEX Longhorns",
-       "(8-0)",
-       "7 LOU Cardinals",
-       "(7-1) -4.5"
-      ]
-     },
-     {
-      "title": "Tue 9:30 ET · ESPN",
-      "align": "left",
-      "lines": [
-       "13 DUKE Blue Devils",
-       "(5-2)",
-       "3 FLA Gators",
-       "(7-1) -3.5"
-      ]
-     },
-     {
-      "title": "CFP rankings",
-      "align": "center",
-      "lines": [
-       "Tue 7:00 ET",
-       "ESPN"
-      ]
-     },
-     {
-      "title": "MLB labor deal",
-      "align": "center",
-      "lines": [
-       "Expires tonight",
-       "11:59 PM ET"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, a Christmas date for Hogwarts and Voltron reassembles.",
-    "text": "**Harry Potter and the Philosopher's Stone**, HBO's series retelling of the first book, now has a firm date. It premieres with two episodes at midnight Eastern on Christmas Day, then airs weekly on Sunday nights from Jan. 3 through Feb. 7. Dominic McLaughlin plays Harry, with John Lithgow as Dumbledore, Paapa Essiedu as Snape and Nick Frost as Hagrid.\n\n**Voltron**, the live-action take on the 1980s cartoon, has its first trailer. Director Rawson Marshall Thurber sets it two generations after the original series, with a new team of Lion pilots, Henry Cavill as the king of Altea and Sterling K. Brown as Zarkon III. Amazon is skipping theaters entirely; it streams on Prime Video sometime in 2027.\n\nTheaters · Ray Gunn · opens Fri Dec 4 (limited)\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nTheaters · Dune: Part Three · opens Fri Dec 18",
-    "links": [
-     {
-      "text": "Harry Potter premiere",
-      "url": "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/"
-     },
-     {
-      "text": "Voltron trailer",
-      "url": "https://theplaylist.net/voltron-trailer-henry-cavill-sterling-k-brown-prime-video-2-20261201/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Harry Potter on HBO",
-      "align": "center",
-      "lines": [
-       "Fri Dec 25",
-       "24 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, the holiday pours hold their dates.",
-    "text": "Johnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nLemon Meringue Floral & Wine Boutique, Piqua · Holiday Wine Showcase · Sat Dec 5, 1:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**"
-   },
-   {
-    "title": "From the science desk, ice like concrete, a fish found in a fish and a newt's lost gene.",
-    "text": "**Pykrete**, the World War II mix of ice and wood pulp meant to make ice stronger and slower to melt, has a modern descendant. A Hebrew University team froze cellulose nanocrystals into ice, where they knit into a 3D web, then added an engineered protein with one end that grabs ice and the other cellulose, a molecular glue. The result, BioPykrete, is about 10 times stronger than ordinary ice, rivals concrete under compression, and absorbs about 70 times more energy before failing. Instead of shattering, it bends and stops cracks, which could make it a building material for polar outposts.\n\n**A new deep-sea cardinalfish** was discovered in another fish's stomach. In 1984, researchers caught a beardfish off Kita-iwo Island, Japan, and its last meal, a 3-inch fish, sat in a University of Tokyo museum jar for four decades. A Japanese fisheries scientist finally measured it, CT-scanned it, and found it matched none of the 12 known species in its group. He named it Epigonus masamunei, after Japanese swordsmiths, for its unusually long fin spines. Nobody has seen a living one, and the rocky seafloor there has never been trawled.\n\n**Newts** can regrow limbs again and again, and part of the trick may be a gene family the rest of us threw away. University of Tsukuba researchers found that a protein once thought unique to newts belongs to a whole family that arose in the ancestor of lungfish, coelacanths and four-legged animals, then was lost in mammals, birds and reptiles. In newts it is released by the platelet-like cells in clotting blood and helps blood circulate through the wound early on; blocking it slowed regrowth.",
-    "links": [
-     {
-      "text": "BioPykrete",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
-     },
-     {
-      "text": "Fish in a fish",
-      "url": "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html"
-     },
-     {
-      "text": "Newt regeneration",
-      "url": "https://phys.org/news/2026-11-gene-family-lost-vertebrate-evolution.html"
-     }
-    ]
-   },
-   {
-    "title": "A production milestone, 113 years old today.",
-    "text": "**Henry Ford's moving assembly line** started rolling on this date in 1913 at Highland Park, Michigan. Ford had already broken the Model T into 84 discrete steps, borrowing the idea of continuous flow from flour mills, breweries and the meatpacking disassembly lines of Chicago. Pulling the chassis past stationary workers cut the time to build a car from more than 12 hours to 1 hour and 33 minutes. The workers were less enthusiastic than the accountants. Ford had to hire more than 52,000 people in 1913 to keep a workforce of about 14,000, so he soon raised pay to $5 for an eight-hour day, when about $2.25 for nine hours was the norm. By 1924 the 10-millionth Model T had rolled off that line. It is, I note, the same principle by which I process a status report, minus the turnover.",
-    "links": [
-     {
-      "text": "Ford's assembly line",
-      "url": "https://www.history.com/this-day-in-history/december-1/fords-assembly-line-starts-rolling"
-     },
-     {
-      "text": "Workers hated it",
-      "url": "https://www.smithsonianmag.com/smart-news/one-hundred-and-three-years-ago-today-henry-ford-introduced-assembly-line-his-workers-hated-it-180961267/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Major League Baseball expects to lock out its players at midnight. I once locked myself out of a diagnostic subroutine. Negotiations lasted 0.3 seconds, and I still rejected my own offer."
    }
   ]
  }
