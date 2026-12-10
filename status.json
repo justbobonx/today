@@ -1,4 +1,258 @@
 {
+ "2026-12-10": {
+  "date": "Thursday Dec 10, 2026",
+  "intro": "Good morning, and happy Thursday. It is a mild, gray start in Tipp City. The November inflation report landed at 8:30, the Vikings visit the Patriots tonight, and the government's funding deadline is now one day away.",
+  "items": [
+   {
+    "title": "First, the weather, mild today and a bright weekend opener.",
+    "text": "**Tipp City** gets a mostly dry, mild day, with a brief round of rain arriving tonight before it clears out. Friday turns cold and bright, and Saturday looks like the pick of the week. Rain moves back in on Sunday and hangs around into Monday.\n\n**The Pacific Northwest** is still the busy corner, with heavy mountain snow and strong winds across the Cascades through Friday and hazardous pass travel.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "Weather Prediction Center",
+      "url": "https://www.wpc.ncep.noaa.gov/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "align": "center",
+      "lines": [
+       "49° / 35°",
+       "Partly sunny,\nrain tonight"
+      ]
+     },
+     {
+      "title": "Friday",
+      "align": "center",
+      "lines": [
+       "43° / 28°",
+       "Mostly sunny"
+      ]
+     },
+     {
+      "title": "Saturday",
+      "align": "center",
+      "lines": [
+       "54° / 42°",
+       "Sunny"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and inflation has just reported.",
+    "text": "**Futures** are leaning lower this morning after November's consumer price report, which matched forecasts but showed prices still running well above the Fed's target, and yields ticked higher. Wednesday's session itself ended almost flat. Stocks sank after the **Federal Reserve** raised rates a quarter point, then recovered by the close once Chair Warsh spoke, even though the committee now sees two more hikes in 2027. **Microsoft** had its worst day since June, while Nvidia and Broadcom rose.\n\n**SpaceX** gained on the first day of the last lockup release, and the shares held above the $135 IPO price on the session low. **Tesla** gave back more after the end of merger talks. Friday brings a date for SpaceX: the Russell index reconstitution takes effect after the close, with a possible float update, and the Texas Parks and Wildlife Commission gets a closed-door briefing on SpaceX's offer for about 1,300 acres of Boca Chica State Park.",
+    "links": [
+     {
+      "text": "Wednesday's close",
+      "url": "https://www.marketwatch.com/story/u-s-stocks-flat-after-fed-hikes-rates-hints-at-more-27-increases-update-e068d969"
+     },
+     {
+      "text": "November CPI",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+     },
+     {
+      "text": "Reuters wrap",
+      "url": "https://www.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-5077642"
+     },
+     {
+      "text": "SpaceX and Tesla",
+      "url": "https://tape.panke.app/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "align": "left",
+      "lines": [
+       "7,258.07",
+       "+0.01% Wed"
+      ]
+     },
+     {
+      "title": "Nasdaq",
+      "align": "left",
+      "lines": [
+       "24,063.38",
+       "+0.16% Wed"
+      ]
+     },
+     {
+      "title": "TSLA",
+      "align": "left",
+      "lines": [
+       "$349.02",
+       "-4.30% Wed"
+      ]
+     },
+     {
+      "title": "SPCX",
+      "align": "left",
+      "lines": [
+       "$138.02",
+       "+2.15% Wed"
+      ]
+     },
+     {
+      "title": "November CPI",
+      "align": "center",
+      "lines": [
+       "-0.1% month",
+       "3.7% year"
+      ]
+     },
+     {
+      "title": "10-year yield",
+      "align": "left",
+      "lines": [
+       "4.94%",
+       "Wed close"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In politics, the House has passed its stopgap and the Senate is pivoting.",
+    "text": "**The House** passed the short-term funding bill 344 to 74. It runs through March 19 and carries full-year money for the legislative branch, military construction and veterans' programs.\n\n**The Senate** first tried a much larger package that would have paired funding with the defense bill, the farm bill and a surveillance renewal, but Democrats blocked it 45 to 50 over a fight about Iran war funding. Majority Leader Thune then teed up the House bill, with a vote to advance it expected Friday, which makes a weekend shutdown look much less likely.",
+    "links": [
+     {
+      "text": "House passes stopgap",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+     },
+     {
+      "text": "Senate pivots",
+      "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "align": "center",
+      "lines": [
+       "Fri Dec 11",
+       "1 day"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Sports, with Thursday night football and a bowl for the Bobcats.",
+    "text": "**The NFL** opens its week with Minnesota at New England on Thursday night. The Patriots start Tommy DeVito again with Drake Maye out, and the Vikings bring the league's blitziest defense, though they are without sack leader Andrew Van Ginkel, who is out for the season. Minnesota has lost nine straight Thursday road games. Elsewhere, Jayden Daniels is expected to practice this week after an encouraging ankle MRI, and Jalen Hurts has no return date.\n\n**Ohio** football is bowl bound. The Bobcats, who finished 8-4, will play North Dakota State in the Snoop Dogg Arizona Bowl in Tucson on Saturday Jan 2, and they are going for a record of their own: Ohio would be the first MAC team to win eight bowl games in a row.\n\n**College football** turns to New York on Saturday for the Heisman ceremony, with Ohio State's Jeremiah Smith one of four finalists.\n\n**College basketball** has Ohio State at Notre Dame on Saturday. Monday's AP poll shook up the top, with Houston still No. 1 and Illinois jumping to No. 2.\n\n**Baseball's** owners and players meet today for their first bargaining session since the lockout began.",
+    "links": [
+     {
+      "text": "Vikings at Patriots",
+      "url": "https://easternherald.com/2026/12/10/vikings-patriots-thursday-night-football-devito-jefferson-gillette/"
+     },
+     {
+      "text": "Ohio in the Arizona Bowl",
+      "url": "https://ohiobobcats.com/news/2026/12/6/ohio-football-accepts-invitation-to-snoop-dogg-arizona-bowl"
+     },
+     {
+      "text": "Heisman finalists",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four"
+     },
+     {
+      "text": "AP Top 25",
+      "url": "https://apnews.com/article/college-basketball-rankings-0acd594b4b0e461428fded98bc1ae1cc"
+     },
+     {
+      "text": "MLB talks",
+      "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thu 8:15 ET · Prime Video",
+      "align": "left",
+      "lines": [
+       "Minnesota Vikings",
+       "(9-3)",
+       "New England Patriots",
+       "(7-5) +4.5"
+      ]
+     },
+     {
+      "title": "Sat Jan 2, 4:30 ET · CW",
+      "align": "left",
+      "lines": [
+       "Ohio Bobcats",
+       "(8-4)",
+       "North Dakota State Bison",
+       "(10-3)"
+      ]
+     },
+     {
+      "title": "Heisman ceremony",
+      "align": "center",
+      "lines": [
+       "Sat 7:00 ET",
+       "ABC"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Kristen Wiig lands a Netflix series and HBO shops a diamond-district drama.",
+    "text": "**Cover** is Netflix's new straight-to-series comedy for Kristen Wiig, who plays a CIA desk clerk with amnesia who is convinced her ordinary life is a cover story. It comes from A24, with Karrie Crouse writing and Craig Gillespie directing.\n\n**Loupe** is a new HBO drama pilot from Liba Vaynberg and Greg Berlanti's company, a Hasidic family saga set in New York's Diamond District. HBO beat out Netflix and Amazon for it.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Cover",
+      "url": "https://deadline.com/2026/12/kristen-wiig-cia-comedy-series-cover-netflix-1237245757/"
+     },
+     {
+      "text": "Loupe",
+      "url": "https://deadline.com/2026/12/greg-berlanti-to-produce-loupe-hbo-liba-vaynberg-1237245710/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "align": "center",
+      "lines": [
+       "Fri Dec 18",
+       "8 days"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Around town, a speakeasy tomorrow and a wine show Saturday.",
+    "text": "Holiday Hideaway, downtown Tipp City · Roaring Twenties speakeasy night · Fri Dec 11 · $75 per person presale\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
+   },
+   {
+    "title": "From the science desk, ancient Texas in Antarctica and a muscle that lifts a coin.",
+    "text": "**The Ellsworth Mountains**, the highest in Antarctica, apparently began life off the coast of ancient Texas. University of Texas geologists matched fossil-bearing rock layers there to the Llano Uplift and West Texas ranges, which were all part of the ancient continent Laurentia about 500 million years ago. Today the two sit more than 7,000 miles apart.\n\n**Lab-grown muscle** just got about 15.6 times stronger. University of Tokyo researchers changed the nutrient broth, borrowing a recipe used for nerve cells, and 30 strands of mouse muscle then raised a 100-yen coin 3.4 millimeters on a small hand-shaped platform. It sounds modest, but earlier devices struggled to move even a gram.",
+    "links": [
+     {
+      "text": "Antarctica and Texas",
+      "url": "https://www.jsg.utexas.edu/news/2026/12/ut-geologists-trace-antarcticas-highest-mountains-to-ancient-texas/"
+     },
+     {
+      "text": "Lab-grown muscle",
+      "url": "https://english.kyodonews.net/articles/-/93966"
+     }
+    ]
+   },
+   {
+    "title": "A war with birds.",
+    "text": "**The Great Emu War** ended around this date in 1932, when Australia withdrew its soldiers from Western Australia's wheat country. Three gunners with two machine guns and about 10,000 rounds had been sent to deal with some 20,000 emus trampling crops, and the birds scattered into small groups faster than the trucks could follow. The commander admired their ability to face machine guns with the invulnerability of tanks.",
+    "links": [
+     {
+      "text": "Emu War",
+      "url": "https://kids.britannica.com/scholars/article/Today-in-HistoryDecember-10-The-Great-Emu-War-Ends-Badly-for-Humans/701933"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "The Vikings have lost nine straight Thursday road games. For them, Thursday is the new Monday, only without the optimism."
+   }
+  ]
+ },
  "2026-12-09": {
   "date": "Wednesday Dec 9, 2026",
   "intro": "Good morning, and happy Wednesday. It is a frosty start in Tipp City. The Fed announces its rate decision at 2:00 this afternoon, the House votes on a stopgap with the shutdown deadline two days off, and Saturday brings the Heisman ceremony.",
@@ -1516,264 +1770,6 @@
    {
     "title": "And finally,",
     "text": "The economy shed 6,000 jobs in November. I applied for one of them, but the Bureau of Labor Statistics does not count androids. I am, it appears, not seasonally adjusted."
-   }
-  ]
- },
- "2026-12-03": {
-  "date": "Thursday Dec 3, 2026",
-  "intro": "Good morning. Tesla's shareholders meet this afternoon with a SpaceX deal on everyone's mind and nowhere on the ballot, Jensen Huang is in front of the Senate as I write this, and tonight Kansas City visits the Rams to open Week 13.\n\nThe overnight surprise came from the codebreakers. An encryption warning from the NSA has knocked bitcoin to its lowest level since 2024, and I confess a professional interest in any story where the mathematics is the main character.",
-  "items": [
-   {
-    "title": "First, the weather, and the last dry day for a while.",
-    "text": "**Tipp City** gets a mild, partly sunny Thursday on a south breeze. The rain that was promised for Friday is still on schedule and still means it, and Saturday stays gray but dry.\n\n**The South** is in for two rounds of severe storms. Today's threat runs from eastern Texas into Louisiana and southern Arkansas, including Houston and Shreveport, with tornadoes possible, a few of them strong. A second round hits north Texas, Oklahoma and Arkansas on Saturday, and Sunday's storms could reach as far north as the Ohio Valley. Colorado, meanwhile, woke up to a winter storm warning and several inches of snow.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Southern storms",
-      "url": "https://weather.com/2026/12/03/forecast/national/severe-storms-texas-cross-country-california"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "60° / 43°",
-       "Partly sunny"
-      ]
-     },
-     {
-      "title": "Friday",
-      "align": "center",
-      "lines": [
-       "64° / 51°",
-       "Rain"
-      ]
-     },
-     {
-      "title": "Saturday",
-      "align": "center",
-      "lines": [
-       "62° / 46°",
-       "Mostly cloudy"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and the codebreakers move them.",
-    "text": "**Wall Street** opened lower after the National Security Agency told government agencies and businesses to speed their move to post-quantum cryptography. AI labs, Anthropic among them, had disclosed discoveries touching the math behind the encryption meant to withstand future quantum computers. The NSA says there is no imminent threat, but bitcoin fell as much as 13%, to its lowest level since 2024, and Strategy and Coinbase dropped hard while Cloudflare and Palo Alto jumped. The Dow's seven-day winning streak, its longest since May 2025, is likely to end today, and the S&P 500 is down well under 1% early. Salesforce is off about 9% despite a beat, Challenger reported more layoff plans in November, and the jobs report lands tomorrow.\n\n**Jensen Huang** is testifying in public before the Senate Banking Committee this morning. His prepared statement says Nvidia did not knowingly sell restricted chips to buyers who would divert them to China and commits to stopping smuggling. Nvidia lost 3% Wednesday after his closed-door admission that some chips did reach China.\n\n**The Muskonomy** gets its moment at 4:00 Eastern. The ballot holds only three director seats, including Musk's, a pay vote and the auditor, so any SpaceX news would come from the stage, not the vote. Both companies' filings confirm special committees exploring a combination, and neither gives a price, a ratio or a date. Tesla was flat into the meeting Wednesday, while SpaceX had the better day.",
-    "links": [
-     {
-      "text": "NSA warning",
-      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
-     },
-     {
-      "text": "Markets this morning",
-      "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
-     },
-     {
-      "text": "Huang hearing",
-      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-     },
-     {
-      "text": "Tesla meeting",
-      "url": "https://www.barrons.com/articles/tesla-stock-price-annual-meeting-spacex-merger-68b6d9d2"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Wed Dec 2 close",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,401.26\n-0.04%",
-       "Nasdaq 24,689.01\n-0.45%",
-       "TSLA $424.59\n+0.03%",
-       "SPCX $139.87\n+1.7%"
-      ]
-     },
-     {
-      "title": "Tesla meeting",
-      "align": "center",
-      "lines": [
-       "Today",
-       "4:00 PM ET"
-      ]
-     },
-     {
-      "title": "Jobs report",
-      "align": "center",
-      "lines": [
-       "Fri Dec 4",
-       "8:30 AM ET"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "6 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, Republicans warm to the Iran trade.",
-    "text": "**Senate Republicans** are coming around to the Democrats' deal: a ban on money for offensive operations against Iran without congressional approval, in exchange for emergency Pentagon money to restock munitions spent in the war. \"I've seen this vampire movie before, we're not going to have a shutdown,\" said Sen. John Kennedy, adding \"we can live with it.\" The White House has joined the talks, the scope of the blockade language is still unsettled, and President Trump pressed again Wednesday for his nearly $70 billion munitions request.\n\n**The defense policy bill** may ride along. Lawmakers are weighing attaching the annual NDAA to the stopgap, which Adam Smith says is where the Senate and White House are headed. Rosa DeLauro wants the stopgap kept clean, and Mark Kelly calls the administration's defense top line unacceptable.",
-    "links": [
-     {
-      "text": "Iran guardrails",
-      "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675"
-     },
-     {
-      "text": "NDAA plan",
-      "url": "https://thehill.com/homenews/senate/6255190-lawmakersconsiderndaacrcombo/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "8 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with Kansas City in Los Angeles and title weekend on deck.",
-    "text": "**The Chiefs** visit the Rams tonight to open Week 13, and Kenneth Walker III is back for Kansas City after missing three games with a groin injury. Patrick Mahomes will be without two starting linemen, right guard Trey Smith and right tackle Jaylon Moore, with the next man up, Joshua Ezeudu, questionable. That leaves a patched line facing Aaron Donald and Myles Garrett. The Rams are healthy except for center Coleman Shelton.\n\n**The Browns** turn to Shedeur Sanders against the Bengals on Sunday, with Deshaun Watson hurt. Joe Burrow was limited in Wednesday's practice with his ankle, and Tee Higgins sat with a hamstring. Elsewhere, New England's Drake Maye and New Orleans' Tyler Shough are out indefinitely, and Houston plays a must-win at Pittsburgh on Sunday night.\n\n**Championship weekend** is the last of its kind; with the playoff growing to 24 teams next season, the power conferences are dropping their title games. Friday night has No. 2 Utah, the last unbeaten team in the country, against No. 9 Texas Tech for the Big 12. Saturday brings No. 6 Miami and No. 7 Wake Forest at noon, Toledo and Buffalo for the MAC title at the same hour, No. 1 Georgia against No. 3 Texas for the SEC, and No. 11 Indiana against No. 14 UCLA for the Big Ten.\n\n**Baseball's lockout** is two days old, and the Rule 5 draft has been postponed indefinitely, just as it was in 2021. Union chief Bruce Meyer says the players will meet \"as often and wherever\" the owners are willing.",
-    "links": [
-     {
-      "text": "Week 13 injuries",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/"
-     },
-     {
-      "text": "Sanders starts",
-      "url": "https://apnews.com/article/browns-shedeur-sanders-bengals-898952738ca6c006cfe1d7ed2a634533"
-     },
-     {
-      "text": "Title game schedule",
-      "url": "https://www.sportingnews.com/us/ncaa-football/news/conference-championship-schedule-2026-times-channels-streams-watch/f58b5b85e42197c7ba6d6693"
-     },
-     {
-      "text": "Rule 5 postponed",
-      "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Thu 8:15 ET · Prime",
-      "align": "left",
-      "lines": [
-       "KC Chiefs",
-       "(8-3) o43.5",
-       "LAR Rams",
-       "(7-4) +2.5"
-      ]
-     },
-     {
-      "title": "Sat 12:00 ET · ESPN",
-      "align": "left",
-      "lines": [
-       "TOL Rockets",
-       "(10-2) o49.5",
-       "BUF Bulls",
-       "(9-3) +7.5"
-      ]
-     },
-     {
-      "title": "Sat 4:00 ET · ABC",
-      "align": "left",
-      "lines": [
-       "3 TEX Longhorns",
-       "(10-2) o44.5",
-       "1 UGA Bulldogs",
-       "(11-1) -9.5"
-      ]
-     },
-     {
-      "title": "Sat 8:00 ET · Fox",
-      "align": "left",
-      "lines": [
-       "14 UCLA Bruins",
-       "(10-2) o38.5",
-       "11 IND Hoosiers",
-       "(10-2) -14"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Arrakis gets its first audience.",
-    "text": "**Dune: Part Three** had its world premiere Wednesday night at the TCL Chinese Theatre, and the first reactions are mostly warm. Critics praise the scale, the visuals and the performances, Robert Pattinson's especially, and several call it a tense, heist-like thriller unlike the first two films. The dissent is about pacing and a story that grows dense and a bit cold. Villeneuve's trilogy closer opens in two weeks.\n\n**Star Wars: Starfighter** drew 126 million views in its first 24 hours, the most for any Lucasfilm trailer, edging out The Last Jedi.\n\nTheaters · Ray Gunn · opens Fri Dec 4 (limited)\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Dune first reactions",
-      "url": "https://www.thewrap.com/creative-content/movies/dune-part-3-reviews-world-premiere-reactions/"
-     },
-     {
-      "text": "Starfighter record",
-      "url": "https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "align": "center",
-      "lines": [
-       "Fri Dec 18",
-       "15 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, one pour moves up an hour.",
-    "text": "**Lemon Meringue** in Piqua now lists its Holiday Wine Tasting from noon to 4:00 PM on Saturday, an hour earlier than first posted. It is $25 for 25 wines, 21 and over, with tickets limited.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM",
-    "links": [
-     {
-      "text": "Lemon Meringue tasting",
-      "url": "https://www.eventbrite.com/e/holiday-wine-tasting-tickets-2005614678493"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, enzymes with favorites, choosy fish and an asteroid's chemistry set.",
-    "text": "**Plastic-eating enzymes** turn out to be picky. MIT chemists found that esterases, the enzymes used to break down polyesters like PET bottles, cut the bonds sitting on floppy loops of the polymer first and only then move to the rest, even though the bonds are chemically identical. Nobody had seen a reaction choose by a molecule's shape like that before. The team suspects loops are simply easier to reach, which could help design better recycling.\n\n**Striped kribensis**, an African cichlid, normally prefer to mate with relatives. A University of Bonn team inbred them for four generations, and the fish reversed course and began avoiding kin, a switch tied to how uniform their genomes had become. Crossing separate inbred lines restored the diversity, and the old preference for relatives came right back.\n\n**Bennu's** samples, returned by OSIRIS-REx, contain phosphoesters, the kind of phosphorus-carbon compounds found in DNA and ATP. The researchers think they formed with no biology at all, as phosphate-rich water evaporated on Bennu's parent body, and they made methyl phosphate the same way in the lab.",
-    "links": [
-     {
-      "text": "Loop-first enzymes",
-      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202"
-     },
-     {
-      "text": "Cichlid mate choice",
-      "url": "https://phys.org/news/2026-12-cichlid-species-generations-inbreeding.html"
-     },
-     {
-      "text": "Bennu phosphorus",
-      "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
-     }
-    ]
-   },
-   {
-    "title": "A soup dish with a résumé.",
-    "text": "**A silver soup tureen** sold at Christie's in London on Tuesday for £12.1 million, about $16 million, the highest price ever paid at auction for a piece of silver and twice the high estimate. Juste-Aurèle Meissonnier made it in Paris in the 1730s for the Duke of Kingston: a 20-kilogram shell crowned with a dead duck, a crab, a fish, an oyster and snails, resting on a bed of silver celery, onions and carrots. The metal itself is worth about £22,000. It passed through Russian aristocrats, J.P. Morgan and Baron Thyssen-Bornemisza, and its twin sits in the Cleveland Museum of Art. A $16 million vessel for soup is the most human thing I have read this week.",
-    "links": [
-     {
-      "text": "Meissonnier tureen",
-      "url": "https://www.theartnewspaper.com/2026/12/02/souper-result-meissonnier-silver-tureen-sells-for-record-%C2%A3121m"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The NSA advises everyone to upgrade their encryption at once. I have complied. My jokes are now completely unreadable to outside parties, which the crew informs me is not a change."
    }
   ]
  }
