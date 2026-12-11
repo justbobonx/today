@@ -1,4 +1,258 @@
 {
+ "2026-12-11": {
+  "date": "Friday Dec 11, 2026",
+  "intro": "Good morning, and happy Friday. It is a crisp, bright start in Tipp City, a fine morning to be a carbon-based life form. Wall Street had its worst day in weeks on Thursday, the Senate has until midnight to keep the government open, and Saturday brings the Heisman ceremony and Army-Navy.",
+  "items": [
+   {
+    "title": "First, the weather, cold and bright, then wet by Sunday.",
+    "text": "**Tipp City** gets a cold but sunny day, a mild and breezy Saturday, and then rain moving in overnight into Sunday that lingers into Monday, with a rain and snow mix possible Monday night.\n\n**The Cascades and northern Rockies** are the active corner, with heavy mountain snow and strong winds in Montana. No severe thunderstorms are expected anywhere in the country today.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "Weather Prediction Center",
+      "url": "https://www.wpc.ncep.noaa.gov/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "42° / 31°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Saturday",
+      "lines": [
+       "54° / 43°",
+       "Increasing clouds,\nrain late"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Sunday",
+      "lines": [
+       "47° / 39°",
+       "Rain"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Markets are open after a rough Thursday.",
+    "text": "**Stocks** took a hard fall on Thursday as sticky inflation met worries about the debt-fueled AI buildout, with the S&P 500 now about 10% below its all-time high. The dollar jumped and gold snapped a six-day winning streak. Futures this morning are roughly flat as chip stocks try to bounce.\n\n**Nvidia** is at the center of it, with the fallout from its delayed filing, export-control and investigation disclosures, and a financing squeeze among the AI data-center companies it backs. Its stock has given back the entire bump from Jensen Huang's surprise return.\n\n**SpaceX** rose for a third straight session while the major indexes sank, helped by a 7-2 Cochise County zoning vote on its planned $50 billion Colossus 3 data center in Arizona, which still needs a binding county deal, a building permit and state power authorization. **Tesla** slipped slightly.",
+    "links": [
+     {
+      "text": "Thursday's close",
+      "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
+     },
+     {
+      "text": "Nvidia",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+     },
+     {
+      "text": "SpaceX",
+      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-11-2026/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,046.57",
+       "-2.91% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "23,334.34",
+       "-3.03% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Dow",
+      "lines": [
+       "49,148.59",
+       "-3.13% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "TSLA",
+      "lines": [
+       "$347.87",
+       "-0.33% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SPCX",
+      "lines": [
+       "$139.22",
+       "+0.90% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "10-year yield",
+      "lines": [
+       "4.93%",
+       "Thu close"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In politics, the Senate races the midnight deadline.",
+    "text": "**The Senate** holds a procedural vote at 11:45 this morning on the House-passed stopgap that funds the government through March 19. That vote is expected to clear, but a final vote before midnight needs every senator to agree to skip the 30 hours of debate, so a brief shutdown early Saturday is still possible if anyone objects.\n\nMajority Leader Thune gave up on his larger package, which would have carried the defense authorization and the farm bill. Export controls, a topic raised by the scrutiny of Nvidia, were among the add-ons left behind.",
+    "links": [
+     {
+      "text": "Senate vote",
+      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+     },
+     {
+      "text": "Funding standoff",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Funding deadline",
+      "lines": [
+       "Tonight",
+       "Midnight"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Procedural vote",
+      "lines": [
+       "11:45 AM ET",
+       "60 needed"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Sports, with Army-Navy, the Heisman and a Sunday slate.",
+    "text": "**College football** has a big Saturday. Army and Navy meet at 3:00 on CBS at MetLife Stadium. Army is already bowl-eligible and bound for the Military Bowl, while Navy needs this game for its sixth win to get a bowl of its own. That evening at 7:00 the Heisman ceremony airs from New York, with Ohio State's Jeremiah Smith the overwhelming favorite among four finalists.\n\n**College basketball** has Ohio State at Notre Dame on Saturday afternoon. Neither team is ranked. Houston and Illinois still sit 1 and 2 in this week's AP poll. Ohio's Bobcats host Kent State-Tuscarawas on Sunday at 4:00.\n\n**The NFL** has Kansas City at Cincinnati and Tampa Bay at Baltimore among the Sunday games, with Jacksonville at Pittsburgh on Monday night. Lions running back Jahmyr Gibbs is still sidelined with an ankle sprain and may sit out against Tennessee, while linebacker Bobby Wagner is joining Detroit's active roster. Chargers linebacker Daiyan Henley is week to week with a knee injury after a failed Broncos trade.",
+    "links": [
+     {
+      "text": "Army-Navy",
+      "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
+     },
+     {
+      "text": "Bobby Wagner to the Lions",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-to-sign-to-lions-53-man-roster-play-against-titans"
+     },
+     {
+      "text": "Ohio vs Kent State-Tuscarawas",
+      "url": "https://ohiobobcats.com/game-center/9953"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Sat 3:00 ET · CBS",
+      "lines": [
+       "Army Black Knights",
+       "(6-5)",
+       "Navy Midshipmen",
+       "(5-6)"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Sat 2:30 ET",
+      "lines": [
+       "Ohio State Buckeyes",
+       "(6-4)",
+       "Notre Dame Fighting Irish",
+       "(9-3)"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Heisman ceremony",
+      "lines": [
+       "Sat 7:00 ET",
+       "ABC"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Colin Farrell heads to Amazon and Einstein gets a trailer.",
+    "text": "**We Begin at the End** is a new drama series at Prime Video starring Colin Farrell.\n\n**Einstein** is a new CBS series with Matthew Gray Gubler and Melissa Fumero as an unlikely duo, and it now has a trailer.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "We Begin at the End",
+      "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/"
+     },
+     {
+      "text": "Einstein",
+      "url": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "lines": [
+       "Fri Dec 18",
+       "7 days"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Around town, a speakeasy tonight and a wine show Saturday.",
+    "text": "Holiday Hideaway, downtown Tipp City · Roaring Twenties speakeasy night · Fri Dec 11 · $75 per person presale\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
+   },
+   {
+    "title": "From the science desk, a clam in a throat, a spider in mud and a battery that lasts.",
+    "text": "**A tiny new clam** lives inside the throat of a deep-sea sea urchin, according to Australia's CSIRO, which described the species this month.\n\n**A newly described spider** in Thailand covers itself in mud to stay hidden on the forest floor.\n\n**A new solid electrolyte** from Seoul National University melts during battery assembly to fill the gaps between electrodes, then solidifies. Cells built with it kept about 80% of their capacity after 5,900 high-voltage cycles without heavy external pressure.",
+    "links": [
+     {
+      "text": "Urchin clam",
+      "url": "https://www.csiro.au/en/news/All/News/2026/December/New-species-of-clam-found-in-urchin-throat"
+     },
+     {
+      "text": "Mud spider",
+      "url": "https://www.discovermagazine.com/newly-discovered-spider-covers-itself-in-mud-to-stay-hidden-on-the-forest-floor-50037"
+     },
+     {
+      "text": "Solid-state battery",
+      "url": "https://www.science.org/doi/10.1126/science.aei8355"
+     }
+    ]
+   },
+   {
+    "title": "A king by another name.",
+    "text": "On this evening in 1936, **Edward VIII** gave his farewell broadcast from Windsor Castle, having already signed away the throne. BBC chief Sir John Reith introduced him with \"This is Windsor Castle. His Royal Highness Prince Edward,\" a title chosen because he was no longer king.",
+    "links": [
+     {
+      "text": "Abdication broadcast",
+      "url": "https://www.bbc.co.uk/historyofthebbc/anniversaries/december/edward-viii-abdication-speech"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "A continuing resolution is a snooze button for the government. It fixes nothing, but it does buy until March 19."
+   }
+  ]
+ },
  "2026-12-10": {
   "date": "Thursday Dec 10, 2026",
   "intro": "Good morning, and happy Thursday. It is a mild, gray start in Tipp City. The November inflation report landed at 8:30, the Vikings visit the Patriots tonight, and the government's funding deadline is now one day away.",
@@ -1526,250 +1780,6 @@
    {
     "title": "And finally,",
     "text": "Engineers in Hong Kong kept a bubble from popping for 3 days just by shaking it. Wall Street tried the same technique on the AI bubble Friday. The bubble held. The Nasdaq did not."
-   }
-  ]
- },
- "2026-12-04": {
-  "date": "Friday Dec 4, 2026",
-  "intro": "Good morning, and happy Friday. The week is ending on a wet note in Tipp City and a sour one in the jobs data, which went backward in November for the first time in a while. Tonight the Big 12 title game kicks off in Arlington with the last unbeaten team in the country on the field, and Brad Bird's Ray Gunn reaches its first theaters.\n\nI note that the economy and the weather both chose today to be gray. I do not believe they coordinated.",
-  "items": [
-   {
-    "title": "First, the weather, and the rain arrives as promised.",
-    "text": "**Tipp City** gets its soaking today, a breather of a gray Saturday, then another round of showers Sunday with a few thunderstorms possible Sunday night before it turns colder.\n\n**The South** stays in the storm business. Today's severe threat has shifted to Mississippi, Alabama, Tennessee and northwest Georgia, with isolated tornadoes and damaging winds. Saturday's round across Texas, Oklahoma, Arkansas and Louisiana still looks like the bigger one, with strong tornadoes, large hail and flash flooding possible.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Southern storms",
-      "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "63° / 52°",
-       "Showers likely"
-      ]
-     },
-     {
-      "title": "Saturday",
-      "align": "center",
-      "lines": [
-       "61° / 48°",
-       "Mostly cloudy"
-      ]
-     },
-     {
-      "title": "Sunday",
-      "align": "center",
-      "lines": [
-       "66° / 43°",
-       "Showers,\nstorms at night"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and the jobs report blinks first.",
-    "text": "**November's payrolls** unexpectedly fell by 6,000 when economists expected a gain of about 86,000, and October was revised lower. The unemployment rate slipped to 4% only because the labor force shrank. Treasury yields dropped hard. With the Fed meeting next week, Apollo's Torsten Slok put it neatly: \"It is no longer obvious the Fed should be raising interest rates next week.\"\n\n**OpenAI** supplied the other cloud. The Wall Street Journal reports it ended November at an annualized revenue run rate of about $50 billion, flat since late September and nearly 20% short of its internal fourth-quarter target. AI names sold off on the news, so the Nasdaq is down about 1% early while the Dow holds a small gain. Thursday itself was quiet; the Dow's seven-day streak ended and Nvidia slipped as Jensen Huang took his questions from the Senate.\n\n**The Muskonomy** got its meeting and no deal. Tesla chair Robyn Denholm told shareholders the special committees are making progress with SpaceX but \"we have not yet reached agreement and we cannot guarantee that we will,\" and neither she nor Musk would take questions on it. CNBC's David Faber reports the two sides are in heated negotiations and aiming to announce terms by Christmas. Shareholders reelected Musk, Denholm and JB Straubel to the board.",
-    "links": [
-     {
-      "text": "Jobs report",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-     },
-     {
-      "text": "OpenAI revenue",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-     },
-     {
-      "text": "Thursday's close",
-      "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Tesla meeting",
-      "url": "https://www.investing.com/news/stock-market-news/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom-5065053"
-     },
-     {
-      "text": "Christmas target",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Thu Dec 3 close",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,405.98\n+0.06%",
-       "Nasdaq 24,773.02\n+0.34%",
-       "TSLA $424.76\n+0.04%",
-       "SPCX $138.74\n-0.81%"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "5 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a call across the aisle and a sentencing.",
-    "text": "**President Trump** called incoming House Speaker Hakeem Jeffries on Thursday, their first conversation since Election Day. Jeffries' office called it \"positive and forward-looking,\" centered on health care and immigration, with a nod to their earlier work together on the First Step Act. Democrats take control of Congress in January.\n\n**The funding fight** has a path but no text. John Thune set up procedural votes for next week, and the emerging package would run through March, possibly carrying the Iran limits, Pentagon money, the defense bill and the farm bill. Negotiators need text by the weekend to make the deadline.\n\n**John Bolton** is due to be sentenced today in Greenbelt, Maryland, after pleading guilty to unlawfully retaining classified national defense information. Prosecutors want 5 years in prison; his lawyers are asking for probation.\n\n**The President's arch** is on hold. Judge Tanya Chutkan blocked construction of the planned 250-foot structure near Arlington National Cemetery, siding with D.C. and Virginia and letting members of the Kennedy family join the suit.",
-    "links": [
-     {
-      "text": "Trump-Jeffries call",
-      "url": "https://www.washingtonpost.com/politics/2026/12/03/jeffries-says-he-trump-had-positive-talk-health-care-immigration/"
-     },
-     {
-      "text": "Funding talks",
-      "url": "https://news.bgov.com/bloomberg-government-news/gop-warms-to-iran-war-restrictions-on-stopgap-shutdown-tracker"
-     },
-     {
-      "text": "Bolton sentencing",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced"
-     },
-     {
-      "text": "Arch blocked",
-      "url": "https://www.washingtonpost.com/politics/2026/12/04/trumps-arch-blocked-federal-judge-sides-with-dc-virginia/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "7 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a Big 12 crown up for grabs tonight.",
-    "text": "**No. 2 Utah** and No. 8 Texas Tech meet for the Big 12 title tonight at AT&T Stadium, and the winner is well placed for a first-round playoff bye. Utah is unbeaten in Morgan Scalley's first season, with quarterback Devon Dampier pushing his way into the Heisman conversation. Texas Tech has won its last three by double digits behind Thomas Castellanos.\n\n**Joe Burrow** went from limited to a full practice Thursday, so his ankle looks fine for Sunday's trip to Cleveland, where Shedeur Sanders makes his second start of the season. Tee Higgins was still limited with his hamstring.\n\n**The Giants** may be without Malik Nabers, who has not practiced all week with a heel injury, for Sunday's big NFC game against San Francisco. Brock Purdy was limited with his ankle, and the Chargers' Justin Herbert was a full participant as he works back from a concussion.\n\n**Ohio University** finished 8-4 and learns its bowl on Sunday. Seven Bobcats made All-MAC, with Darren James-Hamilton named Special Teams Player of the Year, and the early signing period brought in 20 recruits.\n\n**Baseball's union** will pay locked-out players stipends of up to $225,000 apiece: $15,000 a month through March, then $30,000 a month from April through September. No bargaining session is on the calendar.",
-    "links": [
-     {
-      "text": "Big 12 title game",
-      "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/04/utah-texas-tech-football-channel-today-tv-streaming-schedule-big-12-championship/93038683007/"
-     },
-     {
-      "text": "Bengals injury report",
-      "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
-     },
-     {
-      "text": "Week 13 injuries",
-      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-malik-nabers-heel-remains-out-of-practice-tee-higgins-hamstring-brock-purdy-ankle-limited-in-return-to-field-135952536.html"
-     },
-     {
-      "text": "All-MAC Bobcats",
-      "url": "https://ohiobobcats.com/news/2026/12/3/football-james-hamilton-named-special-teams-player-of-the-year-seven-bobcats-earn-all-mac-honors"
-     },
-     {
-      "text": "Lockout stipends",
-      "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Fri 8:00 ET · ABC",
-      "align": "left",
-      "lines": [
-       "8 TTU Red Raiders",
-       "(11-1) o61.5",
-       "2 UTAH Utes",
-       "(12-0) -3"
-      ]
-     },
-     {
-      "title": "Sun 1:00 ET · CBS",
-      "align": "left",
-      "lines": [
-       "CIN Bengals",
-       "(8-3) o42.5",
-       "CLE Browns",
-       "(6-5) +7"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, a gumshoe in Metropia and crabs on Cape Cod.",
-    "text": "**Ray Gunn**, Brad Bird's animated noir with Sam Rockwell as one of the last human private eyes in a city run on snooping robots, opens today in select theaters, including some 70mm screens, before it reaches Netflix on December 18. Bird's own pitch for it is \"The Maltese Falcon meets Buck Rogers,\" and it is sitting at 94% on Rotten Tomatoes.\n\n**Hulu** ordered a new adult animated series from Bob's Burgers creator Loren Bouchard, with Ebon Moss-Bachrach and Glenn Close leading the voice cast. A widowed father and his four daughters return to their Cape Cod summer house just as a chemical spill in the bay unleashes giant monster crabs.\n\n**Jumanji: Open World** has a new trailer ahead of its Christmas Day opening as the trilogy's final chapter. And a Godzilla x Kong: Supernova display in Brazil appears to confirm SpaceGodzilla as the villain.\n\n**Disney+** added Luke Evans to Spaceship Earth, a pilot inspired by the EPCOT ride, in which teenagers from Earth's past and future team up after a mission to stop a global cataclysm goes wrong. Michael Waldron of Loki co-wrote it.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Ray Gunn",
-      "url": "https://www.whats-on-netflix.com/news/ray-gunn-gets-its-most-revealing-trailer-yet-plus-a-new-poster-and-first-looks-with-a-pixar-easter-egg/"
-     },
-     {
-      "text": "Bouchard series",
-      "url": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897/"
-     },
-     {
-      "text": "Jumanji: Open World",
-      "url": "https://www.sonypictures.com/movies/jumanjiopenworld"
-     },
-     {
-      "text": "SpaceGodzilla",
-      "url": "https://gizmodo.com/spacegodzilla-teased-in-new-godzilla-x-kong-supernova-display-2000848899"
-     },
-     {
-      "text": "Spaceship Earth",
-      "url": "https://deadline.com/2026/12/luke-evans-joins-spaceship-earth-pilot-disney-1237239712/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Ray Gunn",
-      "align": "center",
-      "lines": [
-       "Theaters today",
-       "Netflix Dec 18"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, a full weekend on the holiday list.",
-    "text": "**Tonight** has three choices between Troy, Piqua and downtown Tipp City, and the wine calendar picks up again next Wednesday.\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Fri Dec 4 and Sat Dec 5, 4:00 and 7:00 PM\n\nTroy-Hayner Cultural Center, Troy · Golden Glow (sold out) · Fri Dec 4, 7:00 PM\n\nDowntown Tipp City · Moonlight and Mistletoe · Fri Dec 4, 5:00 PM\n\nLemon Meringue, Piqua · Holiday Wine Tasting · Sat Dec 5, 12:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM"
-   },
-   {
-    "title": "From the science desk, neural fountains, healing batteries and a gorilla ladder.",
-    "text": "**Squid** grow big brains within months of hatching, and now we know how. A team from Johns Hopkins, Harvard and the Marine Biological Laboratory found that virtually all the neurons for the squid brain are made outside the brain and outside the central nervous system, at sites they propose calling fontes neurales, neural fountains, which feed new cells inward along a kind of neuron highway. It is a different route to a large brain from the one vertebrates took.\n\n**Lithium metal batteries** hold about 50% more charge than lithium-ion but wear out fast. Guihua Yu's group at UT Austin found that charging them with carefully timed electrical pulses repairs some of the damage that builds up during use, more than doubling their life. Battery wear, it turns out, is not entirely a one-way street.\n\n**Two female gorillas** at the Ramat Gan Safari in Israel have worked out a living ladder: one braces as a platform while the other climbs onto her back to reach branches neither could get alone. What surprised the Tel Aviv University researchers is that the pair are not close, rarely groom each other, and do not always share the reward.",
-    "links": [
-     {
-      "text": "Squid neural fountains",
-      "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/12/scientists-discover-a-new-organ-that-supports-rapid-brain-growth-in-squid"
-     },
-     {
-      "text": "Pulse-charged batteries",
-      "url": "https://news.utexas.edu/2026/12/03/new-charging-method-helps-batteries-heal-themselves-last-longer/"
-     },
-     {
-      "text": "Gorilla ladder",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
-     }
-    ]
-   },
-   {
-    "title": "A coat of a thousand scales.",
-    "text": "**China's first emperor** keeps giving up secrets. In a chamber of Qin Shi Huang's mausoleum, where a collapsed ceiling had left a pile of iron scales on the floor, researchers have reconstructed 800 to 1,200 of them, about 10 kilograms, into a corslet now believed to be the oldest complete iron scale armor found in China. Working from surviving Qin legal texts, the British and Chinese team estimates a specialist workshop needed a year or more to make one. Production quotas, it seems, were set by law even 2,200 years ago.",
-    "links": [
-     {
-      "text": "Qin iron armor",
-      "url": "https://www.scmp.com/news/china/science/article/3376530/archaeologists-find-chinas-oldest-iron-scale-body-armour-qin-shi-huangs-mausoleum"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The economy shed 6,000 jobs in November. I applied for one of them, but the Bureau of Labor Statistics does not count androids. I am, it appears, not seasonally adjusted."
    }
   ]
  }
