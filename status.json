@@ -1,4 +1,255 @@
 {
+ "2026-12-12": {
+  "date": "Saturday Dec 12, 2026",
+  "intro": "Good morning, and happy Saturday. It is a bright, mild morning in Tipp City, a pleasant condition for an evening out. The Army-Navy game kicks off at 3:00 and the Heisman ceremony follows at 7:00, while Bodega Market's Holiday Wine Show fills your evening. Wall Street is closed, and it was a bruising week.",
+  "items": [
+   {
+    "title": "First, the weather, a mild Saturday before the rain.",
+    "text": "**Tipp City** enjoys sunshine today, then rain settles in Sunday and lingers through Monday, with a few flakes possible Monday night.\n\n**The southern Plains and the Gulf Coast** are the active spots this weekend, with snow in the southern High Plains and the northern Rockies, and heavy rain and thunderstorms along the central Gulf Coast.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "Weekend storms",
+      "url": "https://www.theweather.com/news/forecasts/winter-storms-and-severe-weather-to-impact-several-states-this-weekend.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "54° / 43°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Sunday",
+      "lines": [
+       "49° / 40°",
+       "Light rain"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Monday",
+      "lines": [
+       "47° / 28°",
+       "Light rain, flurries\nlate"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Markets are closed after a week to forget.",
+    "text": "**Wall Street** is closed for the weekend after a week in which all five major indexes finished lower. Thursday's 3% drop in the Nasdaq over worries about the AI buildout was followed by a partial Friday rebound as oil prices tumbled and chip stocks bounced. Federal Reserve governors Lisa Cook and Christopher Waller then talked up the prospect of more rate hikes in 2027, which took some steam out of the late session. The S&P 500 bank index slipped into a bear market, now more than 20% below its August record.\n\n**Nvidia** gained on Friday but still lost more than 8% on the week.\n\n**SpaceX** had a strong Friday on volume well above its average, helped by launch progress, while **Tesla** edged higher. Next week brings producer prices on Tuesday and retail sales on Wednesday, plus the final triple witching of the year on Friday.",
+    "links": [
+     {
+      "text": "Friday's close, from Reuters",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
+     },
+     {
+      "text": "SpaceX",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,066.17",
+       "+0.28% Fri",
+       "-3.16% week"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "23,587.96",
+       "+1.09% Fri",
+       "-2.48% week"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Dow",
+      "lines": [
+       "48,993.88",
+       "-0.31% Fri",
+       "-3.48% week"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "TSLA",
+      "lines": [
+       "$349.17",
+       "+0.37% Fri"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SPCX",
+      "lines": [
+       "$144.76",
+       "+3.98% Fri"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In politics, the shutdown is averted.",
+    "text": "**The Senate** passed the House's stopgap funding bill late Friday, 82-14, which keeps most of the government funded through March 19 and sends it to President Trump, who has said he will sign it. Senator Rick Scott held things up for hours seeking a vote on permanent daylight saving time, then lifted his hold after talking with Trump and Majority Leader Thune, though he says he expects a vote on his bill before the year ends. An amendment to restrict funding for the Iran war never got a vote.",
+    "links": [
+     {
+      "text": "Senate passes funding bill",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+     },
+     {
+      "text": "How it unfolded",
+      "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown/"
+     }
+    ]
+   },
+   {
+    "title": "Sports, with Army-Navy, the Heisman and a Sunday slate.",
+    "text": "**Army-Navy** is at 3:00 on CBS at MetLife Stadium, the rivalry's first return to the Meadowlands since 2021. Navy has won three straight, and both defenses have had a rough year. At 7:00 on ABC the Heisman ceremony comes from New York, with Ohio State's Jeremiah Smith up against Utah's Devon Dampier, Wake Forest's Gio Lopez and Miami's Darian Mensah. Ohio State is No. 22 in this week's AP poll, and Notre Dame is No. 3.\n\n**College basketball** has Ohio State at Notre Dame at 2:30 on the ACC Network, with the Buckeyes looking to bounce back. The Bobcats host Kent State-Tuscarawas on Sunday, then visit Ball State on Wednesday at 7:00.\n\n**The NFL** has Bills at Packers on Sunday night at 8:20. Lions tight end Sam LaPorta agreed to a four-year, $76 million extension, and running back Jahmyr Gibbs is questionable with his ankle. Bengals quarterback Joe Burrow has no injury designation for Sunday's game against Kansas City, and Rams and 49ers meet at 4:25 with receiver Mike Evans questionable for San Francisco.\n\n**Baseball** is quiet because of the lockout, which has canceled the Winter Meetings, so only minor-league moves are allowed.",
+    "links": [
+     {
+      "text": "Army-Navy",
+      "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
+     },
+     {
+      "text": "Heisman weekend",
+      "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/"
+     },
+     {
+      "text": "Ohio State at Notre Dame",
+      "url": "https://ohiostatebuckeyes.com/news/2026/12/10/mens-basketball-buckeyes-head-to-south-bend-to-take-on-notre-dame-saturday"
+     },
+     {
+      "text": "NFL roundup",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+     },
+     {
+      "text": "MLB lockout",
+      "url": "https://lowerbuckstimes.com/2026/12/11/phillies-lockout-winter-meetings-cancelled-offseason-needs-december-2026/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Sat 3:00 ET · CBS",
+      "lines": [
+       "Army Black Knights",
+       "(6-5) o37.5",
+       "Navy Midshipmen",
+       "(5-6) -3"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Sat 2:30 ET · ACCN",
+      "lines": [
+       "Ohio State Buckeyes",
+       "(6-4)",
+       "Notre Dame Fighting Irish",
+       "(9-3)"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Heisman ceremony",
+      "lines": [
+       "Sat 7:00 ET",
+       "ABC"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Sun 8:20 ET",
+      "lines": [
+       "Buffalo Bills",
+       "(10-2)",
+       "Green Bay Packers",
+       "(7-5)"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Night City heads to Netflix.",
+    "text": "**Cyberpunk: Night City Stories** is an eight-episode animated anthology set in the Cyberpunk 2077 universe, announced at The Game Awards for Netflix in 2027. Keanu Reeves returns as Johnny Silverhand, and the stories come from animation studios around the world.\n\n**Planeswalker** is an animated Magic: The Gathering series, also coming to Netflix in 2027, with no date yet.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Night City Stories",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
+     },
+     {
+      "text": "Planeswalker",
+      "url": "https://www.netflix.com/tudum/articles/planeswalker-magic-the-gathering-series-release-date-news"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "lines": [
+       "Fri Dec 18",
+       "6 days"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Around town, a wine show tonight and holiday lights ahead.",
+    "text": "**Holiday Lights at Lost Creek Reserve**, 2385 OH-41, Troy, is a mile of lit woods and farm lanes, open nightly from 6:00 to 9:00 PM through Dec 23, at $10 per car, cash only.\n\n**Photos with Santa** at Piqua Center, 987 E Ash St, Piqua, continues Fri Dec 18 from 4:00 to 8:00 PM, with photo packages starting at $20.\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person",
+    "links": [
+     {
+      "text": "Holiday Lights at Lost Creek",
+      "url": "https://www.homegrowngreat.com/event/holiday-lights-at-lost-creek-reserve/2026-12-18/"
+     },
+     {
+      "text": "Photos with Santa",
+      "url": "https://events.yodel.today/troy-oh/event/Piqua-Center/Photos-With-Santa/6ad30215317da6cf9d882e9d"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, a horse's sulphur trick and a farmer's friend.",
+    "text": "**Horses** appear to run partly on sulphur. A study in Nature Communications finds that horses and donkeys carry a duplicated gene that helps their cells make reactive sulphur compounds, which boost mitochondrial respiration, and cells without it lose nearly 50% of that output.\n\n**The southern hairy-nosed wombat** may be a farmer's friend, according to the University of New England. Its digging cut soil compaction by up to 78% and raised water infiltration by up to 295% in South Australia's dry rangelands.",
+    "links": [
+     {
+      "text": "Horse energy study",
+      "url": "https://www.natureasia.com/en/info/press-releases/detail/9498"
+     },
+     {
+      "text": "Wombat study",
+      "url": "https://www.une.edu.au/about-une/news-and-events/news/2026/12/southern-hairy-nosed-wombat-found-to-deliver-key-environmental-benefits"
+     }
+    ]
+   },
+   {
+    "title": "A thief in a hotel.",
+    "text": "On this date in 1913, **Vincenzo Peruggia** was arrested at a Florence hotel, a day after he showed the stolen Mona Lisa to a local dealer and the Uffizi's director, who recognized it as the original. The painting had been missing from the Louvre since 1911.",
+    "links": [
+     {
+      "text": "Mona Lisa recovered",
+      "url": "https://www.history.com/this-day-in-history/december-12/mona-lisa-recovered-in-florence"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "What is a bear market's favorite carol? Let It Slow, Let It Slow, Let It Slow."
+   }
+  ]
+ },
  "2026-12-11": {
   "date": "Friday Dec 11, 2026",
   "intro": "Good morning, and happy Friday. It is a crisp, bright start in Tipp City, a fine morning to be a carbon-based life form. Wall Street had its worst day in weeks on Thursday, the Senate has until midnight to keep the government open, and Saturday brings the Heisman ceremony and Army-Navy.",
@@ -1514,272 +1765,6 @@
    {
     "title": "And finally,",
     "text": "Why do Vulcans never play poker? They cannot bluff, and every time someone raises, they inform the table that the odds do not support it."
-   }
-  ]
- },
- "2026-12-05": {
-  "date": "Saturday Dec 5, 2026",
-  "intro": "Good morning, and happy Saturday. It is championship Saturday, the last of its kind, with the ACC and MAC titles at noon, the SEC at 4:00 and the Big Ten under the lights, and the playoff committee reveals its bracket tomorrow. Wall Street, meanwhile, spent Friday deflating its own week.\n\nThe gray skies are still with us, though I am told they are only rehearsing for Sunday.",
-  "items": [
-   {
-    "title": "First, the weather, and a calm day before Sunday's storms.",
-    "text": "**Tipp City** gets a mild, cloudy, quiet Saturday. Sunday is the wet one, with showers in the morning, thunderstorms by afternoon and gusty winds, and then the bottom falls out of the thermometer for Monday.\n\n**The southern Plains** have the day's serious weather. Severe storms are expected this afternoon and overnight from north Texas through southeastern Oklahoma into southwest Arkansas, with tornadoes, a few of them possibly strong, along with large hail and damaging winds. The storms push toward northern Louisiana and the lower Mississippi Valley overnight.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Southern storms",
-      "url": "https://weather.com/2026/12/05/storms/severe/severe-weather-forecast-south-texas-tornadoes"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "63° / 49°",
-       "Mostly cloudy"
-      ]
-     },
-     {
-      "title": "Sunday",
-      "align": "center",
-      "lines": [
-       "65° / 39°",
-       "Showers,\nthunderstorms"
-      ]
-     },
-     {
-      "title": "Monday",
-      "align": "center",
-      "lines": [
-       "44° / 27°",
-       "Early showers,\nthen partly sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed, and the week ends where it began.",
-    "text": "**The S&P 500** finished the week essentially unchanged, but it got there the hard way. Friday was its worst day since Nov. 20, wiping out the week's gains, and the index has now fallen in six of the last eight weeks. The Dow lost nearly 400 points, and the Nasdaq took the worst of it. Underneath, more stocks rose than fell; this was a selloff in the AI names, not in the market at large. For the week, industrials and energy led while financials and technology lagged.\n\n**Nvidia** was the trigger. Semafor reported that it is expected to delay its quarterly 10-Q filing, which it normally files the same day it reports. Investors don't like surprises in legal paperwork, and the stock fell 7.8%, on top of the OpenAI revenue worries that had already soured the morning. Tech was the worst sector by a wide margin.\n\n**The weak jobs report** had one silver lining for bulls. The Fed is still widely expected to raise rates by a quarter point on Wednesday, but traders pulled back their bets on more hikes in 2027. Consumer sentiment also improved again in December.\n\n**The Muskonomy** had a bad Friday. With the shareholder meeting bringing no deal news, SpaceX and Tesla both slid, taking about $45 billion off Elon Musk's net worth. On the week, Tesla still came out ahead while SpaceX gave a little back. Bernstein's Douglas Harned says he remains positive on SpaceX's data-center plans, and the Christmas target for merger terms still stands.",
-    "links": [
-     {
-      "text": "Friday's close",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Weekly wrap",
-      "url": "https://www.morningstar.com/markets/weekly-markets-wrap-stocks-flat-industrials-rise-financial-services-fall"
-     },
-     {
-      "text": "Musk stocks slide",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Fri Dec 4 close",
-      "align": "left",
-      "lines": [
-       "S&P 500 7,297.07\n-1.47%",
-       "Nasdaq 24,186.78\n-2.37%",
-       "TSLA $410.65\n-3.32%",
-       "SPCX $132.01\n-4.85%"
-      ]
-     },
-     {
-      "title": "Week to Fri Dec 4",
-      "align": "left",
-      "lines": [
-       "S&P 500 -0.01%",
-       "Nasdaq +0.24%",
-       "TSLA +2.7%",
-       "SPCX -1.2%"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "4 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, a new voice for the podium and a sentence for Bolton.",
-    "text": "**Mike Waltz** will be the next White House press secretary, President Trump announced late Friday, leaving his post as ambassador to the United Nations to start on Jan. 1. The job has been hard to fill since Karoline Leavitt left in August; her successor lasted 5 days in October. Trump says he will name a new U.N. ambassador later.\n\n**John Bolton** got 6 months in prison, far below the 5 years prosecutors wanted but more than the probation he asked for. Judge Theodore Chuang said probation would be insufficient and that Bolton \"absolutely should have known better,\" perhaps more than anyone else. Bolton told the court, \"I broke the law,\" and must report to prison on Feb. 8.\n\n**The funding package** is still waiting on text, which negotiators hope to post this weekend. The stopgap would most likely run to March 19, and the Senate wants to load it with the defense bill, the farm bill, disaster aid and the Iran restrictions. Speaker Mike Johnson would rather vote on everything separately, and the House Freedom Caucus calls the combined bill a \"monstrosity from hell.\" A clean stopgap remains the fallback.\n\n**Nidal Hasan**, who killed 13 people at Fort Hood in 2009, is scheduled to be executed by an Army firing squad there this afternoon at 2:00 Eastern. It would be the first U.S. military execution since 1961.",
-    "links": [
-     {
-      "text": "Waltz named",
-      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
-     },
-     {
-      "text": "Bolton sentenced",
-      "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
-     },
-     {
-      "text": "Funding package",
-      "url": "https://www.deseret.com/politics/2026/12/05/congress-eyes-one-mega-bill-before-end-of-year/"
-     },
-     {
-      "text": "Hasan execution",
-      "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "6 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with four title games and a bracket on the way.",
-    "text": "**No. 6 Miami** and No. 7 Wake Forest open the day in Charlotte for the ACC title, and both are likely in the playoff either way, so seeding is the prize. Miami gets receiver Malachi Toney back from his ankle injury. At the same hour, Toledo and Buffalo meet at Ford Field in Detroit for the MAC crown, a matchup of the league's two player-of-the-year winners: Toledo defensive end Andrew Zock and Buffalo running back Messiah Burch, who led the MAC in rushing by more than 300 yards. Toledo is chasing its first title in three years, Buffalo its first since 2008.\n\n**No. 1 Georgia** and No. 3 Texas play the final SEC Championship in Atlanta at 4:00, and No. 14 UCLA and No. 11 Indiana close the night in Indianapolis. The Big Ten game is the odd one: UCLA is ranked higher, yet Indiana is a two-touchdown favorite, and a UCLA win would hand the Bruins the automatic bid. The committee's 12-team bracket arrives Sunday by 12:30 on ESPN, the last of the 12-team era.\n\n**Joe Burrow** and Tee Higgins are officially questionable for Sunday in Cleveland, but Zac Taylor says he feels good about both. Higgins practiced fully Friday for the first time since Nov. 26, and Burrow got the end of practice off by design. Right guard Dalton Risner is back.\n\n**The Giants** will be without Cam Skattebo against San Francisco, and Malik Nabers is questionable after not practicing all week. Brock Purdy is medically cleared but did not travel Friday, with his wife expecting their second child. The 49ers ruled out Deebo Samuel, and Houston will be without Danielle Hunter for Sunday night in Pittsburgh.\n\n**Indiana's basketball team** is 10-0 for the first time since 2011-12 under Darian DeVries, with a first real road test at Iowa on Monday. Houston has held No. 1 in the CBS daily rankings for 15 straight days.\n\n**Baseball's union** told players it has enough money to keep its stipends going through the end of the 2028 season, while the owners sit on a war chest of about $2.25 billion. No talks are scheduled. Asked whether he would step in, President Trump said \"sometimes you have to let people fight,\" but he might if it helps.",
-    "links": [
-     {
-      "text": "Title game odds",
-      "url": "https://www.foxnews.com/outkick-betting/championship-saturday-betting-guide-odds-five-title-games-four-best-bets"
-     },
-     {
-      "text": "MAC title preview",
-      "url": "https://www.toledoblade.com/sports/ut/2026/12/05/mac-championship-game-day-preview-toledo-football-vs-buffalo/stories/20261203108"
-     },
-     {
-      "text": "Selection Day",
-      "url": "https://espnpressroom.com/press-release/cfp-selection-day-starts-on-espn-rankings-and-reactions-all-day-sunday-dec-6-with-the-exclusive-12-team-bracket-reveal-at-noon-et/"
-     },
-     {
-      "text": "Burrow and Higgins",
-      "url": "https://www.espn.com/nfl/story/_/id/50686423"
-     },
-     {
-      "text": "Week 13 injuries",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
-     },
-     {
-      "text": "Indiana 10-0",
-      "url": "https://www.cbssports.com/college-basketball/rankings/top25/"
-     },
-     {
-      "text": "Lockout through 2028",
-      "url": "https://sports.yahoo.com/mlb/articles/mlb-players-union-preparing-possibility-112011755.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sat 12:00 ET · ABC",
-      "align": "left",
-      "lines": [
-       "7 WAKE Demon Deacons",
-       "(11-1) o56.5",
-       "6 MIA Hurricanes",
-       "(11-1) -3"
-      ]
-     },
-     {
-      "title": "Sat 12:00 ET · ESPN",
-      "align": "left",
-      "lines": [
-       "TOL Rockets",
-       "(10-2) o49.5",
-       "BUF Bulls",
-       "(9-3) +7.5"
-      ]
-     },
-     {
-      "title": "Sat 4:00 ET · ABC",
-      "align": "left",
-      "lines": [
-       "3 TEX Longhorns",
-       "(10-2) o44.5",
-       "1 UGA Bulldogs",
-       "(11-1) -9.5"
-      ]
-     },
-     {
-      "title": "Sat 8:00 ET · Fox",
-      "align": "left",
-      "lines": [
-       "14 UCLA Bruins",
-       "(10-2) o38.5",
-       "11 IND Hoosiers",
-       "(10-2) -14"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Sparta returns and Miles meets himself.",
-    "text": "**Spider-Man: Beyond the Spider-Verse** has its first teaser, and the closing chapter of Sony's animated trilogy finally looks real. It is the first animated film shot for IMAX, with Shameik Moore, Hailee Steinfeld and Oscar Isaac back, and the full trailer is playing in theaters. It opens June 18, 2027.\n\n**300** is coming back as a series. Netflix is moving ahead with Zack Snyder's prequel, set 20 years before Thermopylae and pitched as a Game of Thrones-style succession fight among Sparta's powerful families. It has an 8-episode first season, production starts in the spring, and Snyder is expected to direct the pilot.\n\n**Mistborn**, Brandon Sanderson's fantasy series, is headed for the movies at Apple, with Chernin Entertainment, the company that rebooted Planet of the Apes, now producing. The books have sold more than 10 million copies, and the film is still in early development.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Spider-Verse teaser",
-      "url": "https://www.marvel.com/articles/movies/spider-man-beyond-the-spider-verse-teaser-trailer-poster"
-     },
-     {
-      "text": "300 series",
-      "url": "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/"
-     },
-     {
-      "text": "Mistborn",
-      "url": "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "align": "center",
-      "lines": [
-       "Fri Dec 18",
-       "13 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, a busy Saturday and the pours ahead.",
-    "text": "**Today** has three outings between Piqua and Vandalia, and next Saturday's wine show at Bodega is still on.\n\nLemon Meringue, Piqua · Holiday Wine Tasting · Sat Dec 5, 12:00 PM · $25\n\nJohnston Farm & Indian Agency, Piqua · An 1815 Johnston Christmas · Sat Dec 5, 4:00 and 7:00 PM\n\nVandalia Recreation Center, Vandalia · Jingle Fest · Sat Dec 5, 4:00 PM · free\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM · $53.50\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
-   },
-   {
-    "title": "From the science desk, a bubble that won't pop, flies that love the cold and light that turns around.",
-    "text": "**Bubbles** usually last seconds, but engineers in Hong Kong found that a bubble sitting on a surface shaken by a cheap piezo buzzer, the kind in smoke detectors, becomes nearly unpoppable. They kept one going for 72 hours before switching it off, and it survived being poked with a needle. Gravity normally drains a bubble's film until the top ruptures; shaken thousands of times a second, the liquid's own inertia pushes it back up. They found it by accident while studying raindrops for energy harvesting.\n\n**Snow flies** scurry across snowfields at temperatures that would stop any other insect. Sequencing their genome, Northwestern's Marco Gallio and colleagues found a borrowed toolkit: antifreeze genes like those of Antarctic fish, heat-making machinery reminiscent of hibernating Arctic mammals, and a stress sensor about 35 times less touchy than ours. Fruit flies given the snow fly's antifreeze genes survived subzero temperatures better, though other scientists want harder proof.\n\n**Time reflection** has now been seen with light. Change a material's refractive index sharply enough, faster than one wiggle of the wave, and part of the light reverses and retraces its path without ever hitting a mirror. It had been done with sound and microwaves; a team reporting in Science did it with mid-infrared light using an ultrafast laser and a thin oxide film. It is the first step toward photonic time crystals, which could amplify light across a broad range of colors. Lieutenant Commander La Forge would approve.",
-    "links": [
-     {
-      "text": "Unpoppable bubbles",
-      "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover"
-     },
-     {
-      "text": "Snow flies",
-      "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/"
-     },
-     {
-      "text": "Time reflection",
-      "url": "https://phys.org/news/2026-12-physicists-optical-lab.html"
-     }
-    ]
-   },
-   {
-    "title": "A word with a twig in it.",
-    "text": "**Mistletoe** has a less romantic history than its holiday job suggests. The Old English was mistiltan: mistel, the plant itself, plus tan, \"twig.\" Mistel may come from a root meaning \"dung\" or \"urine,\" because the plant spreads through the droppings of the missel thrush, the bird that eats its berries. If that is right, mistletoe and mist are cousins, both descended from an old word for a fine, wet drizzle. The kissing custom is newer; Washington Irving was writing about it in the early 1800s. Downtown Tipp City hung its share for Moonlight and Mistletoe last night.",
-    "links": [
-     {
-      "text": "Mistletoe etymology",
-      "url": "https://www.etymonline.com/word/mistletoe"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Engineers in Hong Kong kept a bubble from popping for 3 days just by shaking it. Wall Street tried the same technique on the AI bubble Friday. The bubble held. The Nasdaq did not."
    }
   ]
  }
