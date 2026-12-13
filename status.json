@@ -1,4 +1,214 @@
 {
+ "2026-12-13": {
+  "date": "Sunday Dec 13, 2026",
+  "intro": "Good morning, and happy Sunday. It is a gray, wet morning in Tipp City, a fine excuse to settle in with the football slate. The Bills visit the Packers tonight at 8:20, and Wall Street reopens tomorrow with Oracle's earnings on deck after a rough week.",
+  "items": [
+   {
+    "title": "First, the weather, a soggy Sunday and a cold turn.",
+    "text": "**Tipp City** has rain all day and tonight, a good afternoon for staying in, and the cold arrives behind it, with a chance of flakes by Tuesday.\n\n**The Gulf Coast and the Southeast** are soaked by a big storm, with flash flooding the main worry in Florida. Snow of 1 to 5 inches is forecast from the Ozarks through Illinois and Indiana into Lower Michigan Sunday night, the first of the season for some.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "The big storm",
+      "url": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow"
+     },
+     {
+      "text": "Midwest snow",
+      "url": "https://weather.com/2026/12/13/forecast/national/midwest-first-snow-of-season-indiana-michigan"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "49° / 41°",
+       "Rain"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Monday",
+      "lines": [
+       "48° / 30°",
+       "Rain, then\nrain and snow"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Tuesday",
+      "lines": [
+       "36° / 19°",
+       "Slight chance\nof snow"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Markets are closed, and a heavy week ahead.",
+    "text": "**Wall Street** is closed today, and futures reopen at 6:00 tonight. After last week's slide, traders have lost hope for a year-end rally, and the week leans on inflation data and AI earnings.\n\n**Oracle** reports Monday after the close, with its cloud growth and data-center spending the main questions. Producer prices come Tuesday and retail sales Wednesday. **Micron** reports Thursday, a read on memory pricing, alongside the ECB and Bank of England rate decisions, and Friday brings the last triple witching of the year.\n\n**SpaceX** stock has Starship Flight 16 to watch. Both stages have completed full-duration static fires, and FAA airspace notices point to no earlier than Dec 20, though SpaceX has not announced a date.",
+    "links": [
+     {
+      "text": "Week ahead, from CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+     },
+     {
+      "text": "Starship Flight 16",
+      "url": "https://wetalktesla.com/2026/12/13/spacex-booster-23-static-fire-starship-flight-16/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Mon Dec 14",
+      "lines": [
+       "Oracle earnings",
+       "after the close"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Tue Dec 15",
+      "lines": [
+       "Producer prices"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Wed Dec 16",
+      "lines": [
+       "Retail sales"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Thu Dec 17",
+      "lines": [
+       "Micron earnings",
+       "ECB and BoE"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "In politics, the stopgap is signed.",
+    "text": "**President Trump** signed the stopgap funding bill on Saturday, which keeps most federal agencies funded through March 19 and sets up the next spending fight then.",
+    "links": [
+     {
+      "text": "Trump signs the bill",
+      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+     }
+    ]
+   },
+   {
+    "title": "Sports, a full NFL Sunday and bowl season under way.",
+    "text": "**The NFL** has a 1:00 slate with Chiefs at Bengals, Buccaneers at Ravens, Titans at Lions and Colts at Eagles on FOX, and Bears at Dolphins, Falcons at Browns and Broncos at Jets on CBS. Chargers at Raiders follows at 4:05, Giants at Seahawks and Rams at 49ers at 4:25, and Bills at Packers closes the day on NBC at 8:20.\n\nOn the injury front, Bears running back D'Andre Swift is out with a knee injury, and Lions running back Jahmyr Gibbs is unlikely to play with his ankle. For the 49ers, receivers Mike Evans and Deebo Samuel are expected to play, as is Falcons tight end Kyle Pitts.\n\n**College football** is in bowl season, and the playoff's top seeds are Georgia, Utah, Notre Dame and Wake Forest. Ohio State is not in the bracket, and its season is over. The next ranked bowl is No. 13 Alabama against Cincinnati on Friday, Dec 18.\n\n**The Bobcats** host Kent State-Tuscarawas at 4:00 on ESPN+, then visit Ball State on Wednesday at 7:00.",
+    "links": [
+     {
+      "text": "NFL Week 14 guide",
+      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more"
+     },
+     {
+      "text": "Sunday injuries",
+      "url": "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season"
+     },
+     {
+      "text": "Playoff bracket",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+     },
+     {
+      "text": "Ohio basketball",
+      "url": "https://ohiobobcats.com/news/2026/12/12/ohio-mens-basketball-set-to-host-kent-state-tuscarawas-sunday-afternoon"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Sun 8:20 ET · NBC",
+      "lines": [
+       "Buffalo Bills",
+       "(10-2)",
+       "Green Bay Packers",
+       "(7-5)"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Sun 4:00 ET · ESPN+",
+      "lines": [
+       "Kent State-Tuscarawas",
+       "(7-7)",
+       "Ohio Bobcats",
+       "(5-3)"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Neuromancer gets a date.",
+    "text": "**Neuromancer** is Apple TV's 10-episode adaptation of William Gibson's novel, starring Callum Turner, and a new trailer shows it premiering Jan 22, 2027.\n\n**Ray Gunn** is Brad Bird's animated sci-fi film for Netflix, with Sam Rockwell and Scarlett Johansson, and it arrives Friday Dec 18.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Neuromancer trailer",
+      "url": "https://www.themoviebox.net/p/tv-trailers-of-the-week-a-knight-of-the-seven-kingdoms-the-spot-harry-potter-bloodaxe-criminal-neuromancer"
+     },
+     {
+      "text": "Ray Gunn",
+      "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune: Part Three",
+      "lines": [
+       "Fri Dec 18",
+       "5 days"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Around town, a tasting next Saturday.",
+    "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
+   },
+   {
+    "title": "From the science desk, a stretched cantilever and fiber-borne entanglement.",
+    "text": "**Physicists at MIT** squeezed the largest object yet, a micrometer-scale cantilever, close to a quantum state, pushing quantum behavior up toward things you could almost see.\n\n**Fermilab-led researchers** sent entangled photons more than 30 miles over standard fiber carrying ordinary internet traffic, which suggests quantum networks may not need their own cables.\n\n**Samples from asteroid Bennu** hold polyphosphates, chains of phosphate up to 7 units long, in what looks like the residue of phosphorus-rich brines on the asteroid's parent body.",
+    "links": [
+     {
+      "text": "Squeezing the largest object",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+     },
+     {
+      "text": "Quantum networking",
+      "url": "https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/"
+     },
+     {
+      "text": "Bennu polyphosphates",
+      "url": "https://www.nature.com/articles/s41550-026-03037-8"
+     }
+    ]
+   },
+   {
+    "title": "A pope who quit.",
+    "text": "On this day in 1294, **Pope Celestine V** resigned after only five months in office, hoping to return to life as a hermit. It was one of the earliest papal resignations on record, and a precedent that was cited again more than seven centuries later.",
+    "links": [
+     {
+      "text": "This day in history",
+      "url": "https://www.history.com/this-day-in-history/december-13"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "The rain told the snow on Monday night, \"Please, don't flake on me now.\""
+   }
+  ]
+ },
  "2026-12-12": {
   "date": "Saturday Dec 12, 2026",
   "intro": "Good morning, and happy Saturday. It is a bright, mild morning in Tipp City, a pleasant condition for an evening out. The Army-Navy game kicks off at 3:00 and the Heisman ceremony follows at 7:00, while Bodega Market's Holiday Wine Show fills your evening. Wall Street is closed, and it was a bruising week.",
@@ -1497,274 +1707,6 @@
    {
     "title": "And finally,",
     "text": "Why was the chef arrested? He was caught beating the eggs and whipping the cream. The judge let him off with a warning, as he had no prior convictions, only a few previous batches."
-   }
-  ]
- },
- "2026-12-06": {
-  "date": "Sunday Dec 6, 2026",
-  "intro": "Good morning, and happy Sunday. It is Selection Sunday, the last of the 12-team kind, with the playoff bracket arriving around midday, and a full NFL card fills the rest of the day under a rather damp sky. In Washington, the Senate's top Democrat has decided how his long career will end.\n\nIt is also St. Nicholas Day, which I will return to before the joke.",
-  "items": [
-   {
-    "title": "First, the weather, and the storms arrive on schedule.",
-    "text": "**Tipp City** gets the wet, gusty Sunday that was promised, with a chance of thunder before it clears out tonight. Then the cold settles in, and the sun returns by Tuesday.\n\n**The Southeast and Tennessee Valley** have the day's serious weather. The Storm Prediction Center has an enhanced risk of severe storms across northern Mississippi, northern Alabama, middle Tennessee and south-central Kentucky, where damaging winds are the main threat, with a few tornadoes and some hail possible into the evening.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9595&lon=-84.1722"
-     },
-     {
-      "text": "Severe storms shift east",
-      "url": "https://weather.com/2026/12/06/storms/severe/severe-weather-forecast-south-texas-tornadoes"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "65° / 36°",
-       "Rain,\nthunderstorms"
-      ]
-     },
-     {
-      "title": "Monday",
-      "align": "center",
-      "lines": [
-       "42° / 24°",
-       "Partly sunny"
-      ]
-     },
-     {
-      "title": "Tuesday",
-      "align": "center",
-      "lines": [
-       "46° / 25°",
-       "Sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed, and the Fed owns the week ahead.",
-    "text": "**The Federal Reserve** decides on Wednesday afternoon, and futures are fully priced for a quarter-point hike, to a range of 4.00% to 4.25%. The decision itself is not the suspense; the 2027 rate outlook and Chair Kevin Warsh's tone at the press conference are. It is also the last scheduled meeting of the year, and next year's calendar has one fewer.\n\n**The November consumer price index** lands Thursday morning, a report card on whether the hikes are working, one day after the Fed has already acted on its best guess.\n\n**Broadcom** is the week's big earnings test, reporting Wednesday after the close alongside Adobe. After Friday's Nvidia stumble, investors want to hear whether the AI infrastructure build-out is still on schedule. Synopsys, GameStop and Lululemon report Tuesday, and Costco follows Thursday.\n\n**SpaceX** has a date of its own. Its 180-day IPO lockup expires Tuesday, making up to about 797.6 million more Class A shares eligible to trade. Eligible is not the same as sold, and most of the locked-up pool was already released in earlier tranches, but it is one more weight on a stock that slid Friday. The Tesla merger talks still aim at Christmas.",
-    "links": [
-     {
-      "text": "Week ahead",
-      "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
-     },
-     {
-      "text": "What to watch",
-      "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
-     },
-     {
-      "text": "SpaceX lockup",
-      "url": "https://www.fool.com/investing/2026/12/04/how-to-size-up-spacex-s-lockup-expiry-before-dec-8/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "SpaceX lockup",
-      "align": "center",
-      "lines": [
-       "Tue Dec 8",
-       "2 days"
-      ]
-     },
-     {
-      "title": "Fed decision",
-      "align": "center",
-      "lines": [
-       "Wed Dec 9",
-       "2:00 ET"
-      ]
-     },
-     {
-      "title": "November CPI",
-      "align": "center",
-      "lines": [
-       "Thu Dec 10",
-       "4 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, Schumer sets an end date and hemp joins the fight.",
-    "text": "**Chuck Schumer** will not seek reelection in 2028, his office confirmed this morning. \"It's time to pass the torch,\" he told The New York Times, adding that he wanted to go on his own terms. He is 76, has never lost an election in 50 years of office, and just last week beat back Chris Van Hollen's challenge for leader 38-12, after sidestepping questions about his plans. He keeps the leader's job through the next Congress.\n\n**The funding deadline** is now 5 days out, and there is still no bill text, only a procedural vehicle in the Senate and a vote expected early this week. The Iran restrictions remain the headline fight, but a quieter one has surfaced: the stopgap that expires Friday also delayed a nationwide ban on intoxicating hemp products, and the White House now wants some of them kept on shelves if marketed for pain or anxiety. Republican senators including Ted Budd and Tom Cotton say they were promised no more delays, and Cotton warns the request \"will threaten the entire bill.\"\n\n**Nidal Hasan** was executed by an Army firing squad at Fort Hood on Saturday afternoon, the first U.S. military execution since 1961.",
-    "links": [
-     {
-      "text": "Schumer retiring",
-      "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/"
-     },
-     {
-      "text": "Hemp fight",
-      "url": "https://www.politico.com/news/2026/12/06/hemp-products-ban-shutdown-01194783"
-     },
-     {
-      "text": "Funding paths",
-      "url": "https://www.nbcnews.com/politics/congress/government-shutdown-deadline-nears-congress-two-paths-iran-war-rcna611985"
-     },
-     {
-      "text": "Hasan executed",
-      "url": "https://www.bbc.com/news/articles/cv8e0507432jo"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "5 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with a bracket at noon and the Battle of Ohio at 1:00.",
-    "text": "**The playoff committee** reveals the final 12-team bracket on ESPN's selection show, which starts at noon, with the field expected inside the first half hour. If you recorded last night, the show will tell you everything, so plan accordingly.\n\n**The Bengals** visit Cleveland for the first Battle of Ohio this season, and Joe Burrow is expected to start on his sore ankle despite the questionable tag. The Browns turn to Shedeur Sanders now that Deshaun Watson's season is over, and the forecast for Cleveland calls for a rough, rainy, windy afternoon.\n\n**The Bears and Jaguars** meet in Chicago in what NFL.com calls a possible Super Bowl preview: two division leaders, two second-year coaches in Ben Johnson and Liam Coen, and the first head-to-head between them. In the same window, Brock Purdy is expected back under center for San Francisco at the Giants.\n\n**The Patriots** host Buffalo without Drake Maye, out with a fractured fibula, so Tommy DeVito starts against a Bills team on a 7-game winning streak. Houston and Pittsburgh close the night in a game with real wild-card weight, and Dallas visits Seattle on Monday. Baltimore, Indianapolis, the Jets and the Raiders are on bye.\n\n**College basketball** has a ranked Sunday: No. 3 Florida hosts Vermont at noon, No. 10 Kansas meets Missouri in Kansas City at 5:00, No. 11 Tennessee takes on NC State in Nashville at 7:00, and unbeaten No. 12 Vanderbilt visits California at 8:00.",
-    "links": [
-     {
-      "text": "Selection Day",
-      "url": "https://espnpressroom.com/press-release/cfp-selection-day-starts-on-espn-rankings-and-reactions-all-day-sunday-dec-6-with-the-exclusive-12-team-bracket-reveal-at-noon-et/"
-     },
-     {
-      "text": "Sunday Playbook",
-      "url": "https://www.nfl.com/news/nfl-sunday-playbook-super-bowl-caliber-clash-battle-of-ohio-and-mission-virtually-impossible"
-     },
-     {
-      "text": "Bengals at Browns",
-      "url": "https://www.bengals.com/news/game-preview-2026-week-13-bengals-browns"
-     },
-     {
-      "text": "Patriots injuries",
-      "url": "https://www.patriots.com/news/week-13-injury-report-patriots-vs-bills"
-     },
-     {
-      "text": "Week 13 odds",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-spreads-totals/"
-     },
-     {
-      "text": "Top 25 schedule",
-      "url": "https://wtop.com/sports/2026/12/ncaa-mens-basketball-top-25-schedule-37/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sun 1:00 ET · CBS",
-      "align": "left",
-      "lines": [
-       "CIN Bengals",
-       "(8-3) o42.5",
-       "CLE Browns",
-       "(6-5) +7"
-      ]
-     },
-     {
-      "title": "Sun 1:00 ET · FOX",
-      "align": "left",
-      "lines": [
-       "JAX Jaguars",
-       "(8-3) o47.5",
-       "CHI Bears",
-       "(9-2) -3"
-      ]
-     },
-     {
-      "title": "Sun 1:00 ET · FOX",
-      "align": "left",
-      "lines": [
-       "SF 49ers",
-       "(10-1) o47.5",
-       "NYG Giants",
-       "(7-3-1) +7.5"
-      ]
-     },
-     {
-      "title": "Sun 4:25 ET · CBS",
-      "align": "left",
-      "lines": [
-       "BUF Bills",
-       "(10-1) o42.5",
-       "NE Patriots",
-       "(6-5) +9.5"
-      ]
-     },
-     {
-      "title": "Sun 8:20 ET · NBC",
-      "align": "left",
-      "lines": [
-       "HOU Texans",
-       "(5-6) o40.5",
-       "PIT Steelers",
-       "(7-4) +3"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, a new pilot in a galaxy far away.",
-    "text": "**Star Wars: Starfighter** has its first teaser trailer and poster. Ryan Gosling stars as Kade Auberon, Shawn Levy directs, and it is the first new Star Wars film on the calendar in some time, opening May 28, 2027.\n\n**Avengers: Doomsday** rolled out six short team promos on Saturday, one each for Doctor Doom, the Avengers, Wakanda, the Fantastic Four, the X-Men and the TVA, the last one conspicuously short on faces. Letitia Wright says the film will also pay tribute to Chadwick Boseman.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Starfighter teaser",
-      "url": "https://www.starwars.com/news/star-wars-starfighter-trailer"
-     },
-     {
-      "text": "Doomsday promos",
-      "url": "https://thedisneyscoop.com/avengers-doomsday-gets-six-new-team-promos-x-men-tva-fantastic-four-videos/"
-     },
-     {
-      "text": "Boseman tribute",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "align": "center",
-      "lines": [
-       "Fri Dec 18",
-       "12 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, three pours still ahead.",
-    "text": "**Wednesday** brings the first of them in Troy, and next Saturday's show at Bodega is still on.\n\nThe Cellar by Bottle No. 121, Troy · Holiday Wine Tasting · Wed Dec 9, 6:00 PM · $53.50\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
-   },
-   {
-    "title": "From the science desk, a robot you can eat, cement in a microwave and frogs in trousers.",
-    "text": "**An edible robot** from researchers in China and Japan rolls across the ground on cookie struts held together by gelatin sheets. Its engine is citric acid and baking soda: press it, water mixes in, and puffs of carbon dioxide push it along while a valve vents the pressure and lets it build again. The idea is a machine that can carry vaccines to wildlife or food to people cut off by disaster, then leave no electronic waste behind, because the recipients eat it.\n\n**Cement** is normally baked for hours in a giant fossil-fueled kiln. A Berkeley team led by Paulo Monteiro took inspiration from the fork someone forgot in the microwave: carbon fibers mixed into the powder throw sparks that become a plasma, and the raw material melts in about 20 seconds. The result matches ordinary Portland cement in strength and chemistry, and the trapped crystal defects actually help it set faster. Better still, it works on the leftover paste from crushed old concrete, which has usually been treated as waste.\n\n**Poison frogs** in French Guiana raise their tadpoles in tiny pools held by plants as high as 30 meters up the trees. To learn how they find them, researchers fitted the frogs with \"frog pants,\" a tiny harness carrying a radio tag that slips off afterward. Catching the frog is the hard part, they report, preferably while standing under an umbrella in a downpour among mosquitoes.",
-    "links": [
-     {
-      "text": "Edible robot",
-      "url": "https://www.sciencealert.com/scientists-built-an-edible-robot-and-its-just-as-weird-as-it-sounds"
-     },
-     {
-      "text": "Microwave cement",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/"
-     },
-     {
-      "text": "Frog pants",
-      "url": "https://www.iflscience.com/frogs-in-pants-help-scientists-figure-out-how-tadpoles-in-the-amazon-wind-up-30-meters-off-the-forest-floor-85368"
-     }
-    ]
-   },
-   {
-    "title": "A saint over the shop door.",
-    "text": "**St. Nicholas**, whose feast day is today, is best known in America as Santa Claus, but he is also the patron saint of pawnbrokers. The legend says he saved a poor man's three daughters by tossing three bags of gold through the window at night as dowries. In paintings those bags became three golden balls, and the three golden balls became the pawnbroker's sign. The link runs through the montes pietatis, charitable lenders started by Franciscan friars that made low-interest loans to poor families, and which a pope endorsed in 1514. Pawnbrokers still mark the day as National Pawnbrokers Day.",
-    "links": [
-     {
-      "text": "St. Nicholas and pawnbrokers",
-      "url": "https://www.stnicholascenter.org/who-is-st-nicholas/patron-saint/people/pawnbrokers"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Why do Vulcans never play poker? They cannot bluff, and every time someone raises, they inform the table that the odds do not support it."
    }
   ]
  }
