@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-15T15:16:57Z",
+    "updated": "2026-12-16T15:11:45Z",
     "tz": "America/New_York",
     "label_max": 40,
     "kinds": [
@@ -195,26 +195,6 @@
       "rule": "weekly Thu from 2026-10-29",
       "who": "Bob",
       "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's"
-    },
-    {
-      "date": "2026-12-02",
-      "who": "Emily",
-      "what": "Emily out with friends"
-    },
-    {
-      "date": "2026-12-05",
-      "who": "Bob",
-      "what": "Chuck's house party (maybe, rumored)"
-    },
-    {
-      "date": "2026-12-09",
-      "who": "Bob, Emily",
-      "what": "Emily's Christmas party"
-    },
-    {
-      "date": "2026-12-12",
-      "who": "Bob",
-      "what": "Bodega Christmas wine, 6 PM ET"
     }
   ]
 }
