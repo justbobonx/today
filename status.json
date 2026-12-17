@@ -1,4 +1,234 @@
 {
+ "2026-12-17": {
+  "date": "Thursday Dec 17, 2026",
+  "intro": "Good morning. It is a gray Thursday in Tipp City, with a little wintry mischief penciled in for the afternoon. Chip stocks are leading a second day of repair on Wall Street, Dune: Part Three and Avengers: Doomsday start their U.S. previews today, and the 49ers visit the Chargers tonight.",
+  "items": [
+   {
+    "title": "First, the weather, a damp, gray stretch.",
+    "text": "**Tipp City** stays cloudy, with a chance of light snow around midday turning to a rain and snow mix this afternoon, though amounts look minor. The weekend dries out with a bit more sun by Saturday.\n\n**New England** finally got its first real snow of the season on Wednesday. Rangeley, Maine, picked up 14 inches and North Bennington, Vermont, about 11, while much of southern New England saw mostly rain.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+     },
+     {
+      "text": "New England snow totals",
+      "url": "https://www.nbcboston.com/news/local/new-england-snowfall-totals-maine-vermont-new-hampshire-massachusetts-snow/4065429/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "39° / 28°",
+       "Rain and snow\nchance"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Friday",
+      "lines": [
+       "35° / 22°",
+       "Mostly cloudy"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Saturday",
+      "lines": [
+       "36° / 28°",
+       "Partly sunny"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and the chips are carrying the room.",
+    "text": "**Wall Street** is extending Wednesday's rebound, with the S&P 500 up about 2% in early trading and the Nasdaq up closer to 3%. Wednesday's lift came from chipmakers after Micron signed an $8.5 billion deal to make memory chips in the U.S. for Apple, and today Nvidia is up sharply again as Commerce Secretary Howard Lutnick testifies about its chip exports. Bloomberg also reports that Anthropic is talking with lenders about raising roughly $17 billion to buy Nvidia chips.\n\n**Central banks** split overseas this morning. The European Central Bank followed the Fed with a quarter-point hike to 2.75%, while the Bank of England surprised investors by holding at 4%. Here at home, futures still price about an 83% chance of another Fed hike in January. Micron and Nike report after the close, and Lennar is lower after missing on both profit and revenue.\n\n**Tesla** has applied for a California permit to test cars with no one behind the wheel, an early step toward robotaxi rides in its former home state. **SpaceX** ended its six-day winning streak Wednesday. Elon Musk replied \"Not true\" to a Reuters report that SpaceX is building an AI chip with Broadcom, and a limited lock-up waiver takes effect Friday so he can give shares to children's Trump Accounts. Both are higher early today.",
+    "links": [
+     {
+      "text": "Today's rally",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793"
+     },
+     {
+      "text": "Wednesday's close",
+      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+     },
+     {
+      "text": "ECB and BoE",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+     },
+     {
+      "text": "Tesla's California permit",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+     },
+     {
+      "text": "SpaceX and Broadcom",
+      "url": "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "6,974.08",
+       "+1.17% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "23,448.50",
+       "+1.48% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Dow",
+      "lines": [
+       "47,916.42",
+       "+0.43% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla",
+      "lines": [
+       "$363.56",
+       "-0.72% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX",
+      "lines": [
+       "$147.21",
+       "-1.37% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "After the close",
+      "lines": [
+       "Micron",
+       "Nike"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In politics, one bill through and one streak likely over.",
+    "text": "**The House** passed a short-term renewal of the FISA Section 702 spy powers late Wednesday, 333 to 88, after Speaker Johnson struck a last-minute deal with Hakeem Jeffries. Minutes later the defense bill failed for a third time, 205 to 216, with 15 Republicans and nearly every Democrat voting no. The 65-year NDAA streak now rests with the Senate, where Mike Lee has also vowed to use every procedural tool to slow the FISA bill.\n\n**Howard Lutnick** is before the Senate Banking Committee this morning, facing bipartisan questions about whether Commerce moved fast enough to stop advanced Nvidia chips from reaching China. He told senators he expects former Megaspeed executive Alice Huang to be indicted very soon.",
+    "links": [
+     {
+      "text": "FISA and the NDAA",
+      "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa"
+     },
+     {
+      "text": "NDAA vote",
+      "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+     },
+     {
+      "text": "Lutnick hearing",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+     }
+    ]
+   },
+   {
+    "title": "Sports, a lopsided line and a trade in Denver.",
+    "text": "**Thursday Night Football** sends the 49ers, the league's best team, to face the two-win Chargers, though the line has drifted 2 points toward Los Angeles since opening. San Francisco's Mike Evans and Deebo Samuel are questionable and Deommodore Lenoir is out, while the Chargers will be without Daiyan Henley and Kimani Vidal. Elsewhere, Trevor Lawrence missed Wednesday's practice in the concussion protocol, and the Bucs excused Bucky Irving from practice for personal reasons.\n\n**College football** opens its playoff Friday night, after a bowl doubleheader that includes No. 13 Alabama against Cincinnati in the Gasparilla Bowl. Saturday brings three more first-round games. In the MAC, Miami of Ohio plays Delaware in the Puerto Rico Bowl on Tuesday, and the Bobcats meet North Dakota State in the Arizona Bowl on Jan. 2.\n\n**College basketball** has a light night for the ranked teams, with No. 6 Duke hosting Grambling and No. 21 Nebraska and No. 23 Texas A&M both home against mid-majors.\n\n**The Nuggets** traded Aaron Gordon, a starter on their 2023 title team, to the Clippers with Zeke Nnaji and Cleveland's unprotected 2031 first-round pick, for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. The deal gets Denver under the second tax apron.",
+    "links": [
+     {
+      "text": "NFL injuries",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"
+     },
+     {
+      "text": "49ers-Chargers line",
+      "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"
+     },
+     {
+      "text": "Bowl schedule",
+      "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+     },
+     {
+      "text": "Top 25 tonight",
+      "url": "https://sports.iheart.com/content/2026-12-17-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-17-2026/"
+     },
+     {
+      "text": "Gordon trade",
+      "url": "https://www.hoopsrumors.com/transactions"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thu 8:15 ET · Prime Video",
+      "lines": [
+       "SF 49ers",
+       "(12-1) o50.5",
+       "LAC Chargers",
+       "(2-11) +10.5"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, the sandworms got a head start.",
+    "text": "**Dune: Part Three** has been running early shows all week, and Deadline says its previews will top Dune: Part Two's by about 42%, enough to push its weekend outlook past the $90 million forecast. Avengers: Doomsday starts its U.S. shows at 1:00 this afternoon, though its reviews have slid to 44% on Rotten Tomatoes, and Deadline thinks the top of its $350 million to $400 million opening range may now be out of reach.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+    "links": [
+     {
+      "text": "Dune previews",
+      "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Dune 3 previews",
+      "lines": [
+       "$17M+",
+       "through Thursday"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Around town, the tasting is Saturday.",
+    "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+   },
+   {
+    "title": "From the science desk, an island crocodile and a very patient worm.",
+    "text": "**A saltwater crocodile** may have lived in Taiwan as long as 800,000 years ago, where no wild crocodiles live today. A jaw fragment donated by a private collector matches the species, the world's largest living reptile, closely enough that researchers call it a tentative match. If confirmed, it would be the oldest fossil of the species by a wide margin; the current record holder from Australia is under 50,000 years old. The same deposits hold a large python and a 23-foot crocodilian, and no one yet knows why Taiwan lost them.\n\n**Priapulids**, small marine worms that have barely changed shape in 540 million years, turn out to have kept their genomes nearly as old-fashioned. A study in Nature finds they preserve much of the gene layout of the common ancestor of insects, spiders, shrimp and roundworms, even after their own ancestor duplicated its entire genome. That makes them a rare window onto what the ancestor of most of the animal kingdom's species carried around.",
+    "links": [
+     {
+      "text": "Taiwan crocodile",
+      "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html"
+     },
+     {
+      "text": "Priapulid genomes",
+      "url": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html"
+     }
+    ]
+   },
+   {
+    "title": "A holiday older than the tinsel.",
+    "text": "**Saturnalia**, Rome's liveliest festival, began on this date, Dec. 17, and was eventually stretched from one day to seven. Work and business stopped, enslaved people were given temporary license to say and do as they liked, a mock king was chosen, and the streets rang with \"io Saturnalia.\" The closing days were called Sigillaria, after the gifts of candles and little wax figures people exchanged. Even the statue of Saturn, whose feet were normally bound in wool, was untied so he could join the fun.",
+    "links": [
+     {
+      "text": "Saturnalia",
+      "url": "https://www.britannica.com/topic/Saturnalia-Roman-festival"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Markets were certain the Bank of England would raise rates this morning. Instead it did nothing at all, which may be the most British decision in its history: keep calm, and carry on at 4%."
+   }
+  ]
+ },
  "2026-12-16": {
   "date": "Wednesday Dec 16, 2026",
   "intro": "Good morning. It is a bright, cold Wednesday in Tipp City, with clear skies doing their best to make up for the temperature. Shoppers held steady in November once you look past the gas pump, the House tries yet another route for the defense bill, and No. 2 Texas hosts Memphis tonight while the Bobcats visit Ball State.",
@@ -1419,260 +1649,6 @@
    {
     "title": "And finally,",
     "text": "A continuing resolution is a snooze button for the government. It fixes nothing, but it does buy until March 19."
-   }
-  ]
- },
- "2026-12-10": {
-  "date": "Thursday Dec 10, 2026",
-  "intro": "Good morning, and happy Thursday. It is a mild, gray start in Tipp City. The November inflation report landed at 8:30, the Vikings visit the Patriots tonight, and the government's funding deadline is now one day away.",
-  "items": [
-   {
-    "title": "First, the weather, mild today and a bright weekend opener.",
-    "text": "**Tipp City** gets a mostly dry, mild day, with a brief round of rain arriving tonight before it clears out. Friday turns cold and bright, and Saturday looks like the pick of the week. Rain moves back in on Sunday and hangs around into Monday.\n\n**The Pacific Northwest** is still the busy corner, with heavy mountain snow and strong winds across the Cascades through Friday and hazardous pass travel.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "Weather Prediction Center",
-      "url": "https://www.wpc.ncep.noaa.gov/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "align": "center",
-      "lines": [
-       "49° / 35°",
-       "Partly sunny,\nrain tonight"
-      ]
-     },
-     {
-      "title": "Friday",
-      "align": "center",
-      "lines": [
-       "43° / 28°",
-       "Mostly sunny"
-      ]
-     },
-     {
-      "title": "Saturday",
-      "align": "center",
-      "lines": [
-       "54° / 42°",
-       "Sunny"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and inflation has just reported.",
-    "text": "**Futures** are leaning lower this morning after November's consumer price report, which matched forecasts but showed prices still running well above the Fed's target, and yields ticked higher. Wednesday's session itself ended almost flat. Stocks sank after the **Federal Reserve** raised rates a quarter point, then recovered by the close once Chair Warsh spoke, even though the committee now sees two more hikes in 2027. **Microsoft** had its worst day since June, while Nvidia and Broadcom rose.\n\n**SpaceX** gained on the first day of the last lockup release, and the shares held above the $135 IPO price on the session low. **Tesla** gave back more after the end of merger talks. Friday brings a date for SpaceX: the Russell index reconstitution takes effect after the close, with a possible float update, and the Texas Parks and Wildlife Commission gets a closed-door briefing on SpaceX's offer for about 1,300 acres of Boca Chica State Park.",
-    "links": [
-     {
-      "text": "Wednesday's close",
-      "url": "https://www.marketwatch.com/story/u-s-stocks-flat-after-fed-hikes-rates-hints-at-more-27-increases-update-e068d969"
-     },
-     {
-      "text": "November CPI",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-     },
-     {
-      "text": "Reuters wrap",
-      "url": "https://www.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-5077642"
-     },
-     {
-      "text": "SpaceX and Tesla",
-      "url": "https://tape.panke.app/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "align": "left",
-      "lines": [
-       "7,258.07",
-       "+0.01% Wed"
-      ]
-     },
-     {
-      "title": "Nasdaq",
-      "align": "left",
-      "lines": [
-       "24,063.38",
-       "+0.16% Wed"
-      ]
-     },
-     {
-      "title": "TSLA",
-      "align": "left",
-      "lines": [
-       "$349.02",
-       "-4.30% Wed"
-      ]
-     },
-     {
-      "title": "SPCX",
-      "align": "left",
-      "lines": [
-       "$138.02",
-       "+2.15% Wed"
-      ]
-     },
-     {
-      "title": "November CPI",
-      "align": "center",
-      "lines": [
-       "-0.1% month",
-       "3.7% year"
-      ]
-     },
-     {
-      "title": "10-year yield",
-      "align": "left",
-      "lines": [
-       "4.94%",
-       "Wed close"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In politics, the House has passed its stopgap and the Senate is pivoting.",
-    "text": "**The House** passed the short-term funding bill 344 to 74. It runs through March 19 and carries full-year money for the legislative branch, military construction and veterans' programs.\n\n**The Senate** first tried a much larger package that would have paired funding with the defense bill, the farm bill and a surveillance renewal, but Democrats blocked it 45 to 50 over a fight about Iran war funding. Majority Leader Thune then teed up the House bill, with a vote to advance it expected Friday, which makes a weekend shutdown look much less likely.",
-    "links": [
-     {
-      "text": "House passes stopgap",
-      "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
-     },
-     {
-      "text": "Senate pivots",
-      "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "align": "center",
-      "lines": [
-       "Fri Dec 11",
-       "1 day"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Sports, with Thursday night football and a bowl for the Bobcats.",
-    "text": "**The NFL** opens its week with Minnesota at New England on Thursday night. The Patriots start Tommy DeVito again with Drake Maye out, and the Vikings bring the league's blitziest defense, though they are without sack leader Andrew Van Ginkel, who is out for the season. Minnesota has lost nine straight Thursday road games. Elsewhere, Jayden Daniels is expected to practice this week after an encouraging ankle MRI, and Jalen Hurts has no return date.\n\n**Ohio** football is bowl bound. The Bobcats, who finished 8-4, will play North Dakota State in the Snoop Dogg Arizona Bowl in Tucson on Saturday Jan 2, and they are going for a record of their own: Ohio would be the first MAC team to win eight bowl games in a row.\n\n**College football** turns to New York on Saturday for the Heisman ceremony, with Ohio State's Jeremiah Smith one of four finalists.\n\n**College basketball** has Ohio State at Notre Dame on Saturday. Monday's AP poll shook up the top, with Houston still No. 1 and Illinois jumping to No. 2.\n\n**Baseball's** owners and players meet today for their first bargaining session since the lockout began.",
-    "links": [
-     {
-      "text": "Vikings at Patriots",
-      "url": "https://easternherald.com/2026/12/10/vikings-patriots-thursday-night-football-devito-jefferson-gillette/"
-     },
-     {
-      "text": "Ohio in the Arizona Bowl",
-      "url": "https://ohiobobcats.com/news/2026/12/6/ohio-football-accepts-invitation-to-snoop-dogg-arizona-bowl"
-     },
-     {
-      "text": "Heisman finalists",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-07/2026-heisman-trophy-finalists-dampier-lopez-mensah-smith-named-top-four"
-     },
-     {
-      "text": "AP Top 25",
-      "url": "https://apnews.com/article/college-basketball-rankings-0acd594b4b0e461428fded98bc1ae1cc"
-     },
-     {
-      "text": "MLB talks",
-      "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Thu 8:15 ET · Prime Video",
-      "align": "left",
-      "lines": [
-       "Minnesota Vikings",
-       "(9-3)",
-       "New England Patriots",
-       "(7-5) +4.5"
-      ]
-     },
-     {
-      "title": "Sat Jan 2, 4:30 ET · CW",
-      "align": "left",
-      "lines": [
-       "Ohio Bobcats",
-       "(8-4)",
-       "North Dakota State Bison",
-       "(10-3)"
-      ]
-     },
-     {
-      "title": "Heisman ceremony",
-      "align": "center",
-      "lines": [
-       "Sat 7:00 ET",
-       "ABC"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Kristen Wiig lands a Netflix series and HBO shops a diamond-district drama.",
-    "text": "**Cover** is Netflix's new straight-to-series comedy for Kristen Wiig, who plays a CIA desk clerk with amnesia who is convinced her ordinary life is a cover story. It comes from A24, with Karrie Crouse writing and Craig Gillespie directing.\n\n**Loupe** is a new HBO drama pilot from Liba Vaynberg and Greg Berlanti's company, a Hasidic family saga set in New York's Diamond District. HBO beat out Netflix and Amazon for it.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Cover",
-      "url": "https://deadline.com/2026/12/kristen-wiig-cia-comedy-series-cover-netflix-1237245757/"
-     },
-     {
-      "text": "Loupe",
-      "url": "https://deadline.com/2026/12/greg-berlanti-to-produce-loupe-hbo-liba-vaynberg-1237245710/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "align": "center",
-      "lines": [
-       "Fri Dec 18",
-       "8 days"
-      ]
-     }
-    ]
-   },
-   {
-    "title": "Around town, a speakeasy tomorrow and a wine show Saturday.",
-    "text": "Holiday Hideaway, downtown Tipp City · Roaring Twenties speakeasy night · Fri Dec 11 · $75 per person presale\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
-   },
-   {
-    "title": "From the science desk, ancient Texas in Antarctica and a muscle that lifts a coin.",
-    "text": "**The Ellsworth Mountains**, the highest in Antarctica, apparently began life off the coast of ancient Texas. University of Texas geologists matched fossil-bearing rock layers there to the Llano Uplift and West Texas ranges, which were all part of the ancient continent Laurentia about 500 million years ago. Today the two sit more than 7,000 miles apart.\n\n**Lab-grown muscle** just got about 15.6 times stronger. University of Tokyo researchers changed the nutrient broth, borrowing a recipe used for nerve cells, and 30 strands of mouse muscle then raised a 100-yen coin 3.4 millimeters on a small hand-shaped platform. It sounds modest, but earlier devices struggled to move even a gram.",
-    "links": [
-     {
-      "text": "Antarctica and Texas",
-      "url": "https://www.jsg.utexas.edu/news/2026/12/ut-geologists-trace-antarcticas-highest-mountains-to-ancient-texas/"
-     },
-     {
-      "text": "Lab-grown muscle",
-      "url": "https://english.kyodonews.net/articles/-/93966"
-     }
-    ]
-   },
-   {
-    "title": "A war with birds.",
-    "text": "**The Great Emu War** ended around this date in 1932, when Australia withdrew its soldiers from Western Australia's wheat country. Three gunners with two machine guns and about 10,000 rounds had been sent to deal with some 20,000 emus trampling crops, and the birds scattered into small groups faster than the trucks could follow. The commander admired their ability to face machine guns with the invulnerability of tanks.",
-    "links": [
-     {
-      "text": "Emu War",
-      "url": "https://kids.britannica.com/scholars/article/Today-in-HistoryDecember-10-The-Great-Emu-War-Ends-Badly-for-Humans/701933"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The Vikings have lost nine straight Thursday road games. For them, Thursday is the new Monday, only without the optimism."
    }
   ]
  }
