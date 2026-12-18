@@ -1,1655 +1,1671 @@
 {
- "2026-12-17": {
-  "date": "Thursday Dec 17, 2026",
-  "intro": "Good morning. It is a gray Thursday in Tipp City, with a little wintry mischief penciled in for the afternoon. Chip stocks are leading a second day of repair on Wall Street, Dune: Part Three and Avengers: Doomsday start their U.S. previews today, and the 49ers visit the Chargers tonight.",
-  "items": [
-   {
-    "title": "First, the weather, a damp, gray stretch.",
-    "text": "**Tipp City** stays cloudy, with a chance of light snow around midday turning to a rain and snow mix this afternoon, though amounts look minor. The weekend dries out with a bit more sun by Saturday.\n\n**New England** finally got its first real snow of the season on Wednesday. Rangeley, Maine, picked up 14 inches and North Bennington, Vermont, about 11, while much of southern New England saw mostly rain.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "New England snow totals",
-      "url": "https://www.nbcboston.com/news/local/new-england-snowfall-totals-maine-vermont-new-hampshire-massachusetts-snow/4065429/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "39° / 28°",
-       "Rain and snow\nchance"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Friday",
-      "lines": [
-       "35° / 22°",
-       "Mostly cloudy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Saturday",
-      "lines": [
-       "36° / 28°",
-       "Partly sunny"
-      ],
-      "align": "center"
-     }
+  "2026-12-18": {
+    "date": "Friday Dec 18, 2026",
+    "intro": "Good morning. It is Friday in Tipp City, with a brisk start to the final weekend before Christmas. The College Football Playoff opens tonight in Provo, Avengers: Doomsday and Dune: Part Three both hit theaters after a record-breaking preview night, and Congress delivered a rare bipartisan veto override on Capitol Hill.",
+    "items": [
+      {
+        "title": "First, the weather, gray today before a brighter weekend.",
+        "text": "**Tipp City** stays overcast and chilly today, then clears out nicely for the weekend with plenty of sun and a welcome warm-up by Sunday.\n\n**The Pacific Northwest** is in for an atmospheric river starting today and lasting through the weekend, bringing heavy rain and a risk of flooding and landslides to Washington and Oregon along with several feet of snow in the higher Cascades and northern Rockies.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "Pacific Northwest storm",
+            "url": "https://forecast.weather.gov/product.php?site=SGF&issuedby=SPD&product=PMD&format=txt&version=2&glossary=1"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "36° / 23°",
+              "Cloudy"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Saturday",
+            "lines": [
+              "36° / 31°",
+              "Mostly sunny"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Sunday",
+            "lines": [
+              "47° / 31°",
+              "Mostly sunny"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, catching their breath after Thursday's surge.",
+        "text": "**Wall Street** is giving back a sliver of Thursday's huge rally, when Nvidia jumped nearly 12% and pushed both the S&P 500 and Nasdaq back up about 5% for the year. Futures tilted lower this morning as chip stocks cooled off on triple-witching Friday, with the final University of Michigan consumer sentiment reading also on the calendar.\n\n**Micron** slid more than 6% before the bell even though it beat quarterly estimates and issued an upbeat outlook after Thursday's close, pulling memory peers SK Hynix and SanDisk down with it. **Nike** also fell after disappointing quarterly results late Thursday, while the 10-year Treasury yield ticked just below 5% at 4.98%.\n\n**SpaceX** and **Tesla** both rode Thursday's tech surge higher, with SpaceX up 9.5% over the past five sessions heading into Sunday's Starship Flight 16 launch from Starbase. SpaceX tweaked the flight profile to shut the main engines 1 second earlier for a booster catch attempt, TD Cowen reaffirmed its $224 target on SpaceX ahead of the launch, and Seaport lifted its Tesla target to $483.",
+        "links": [
+          {
+            "text": "Friday's open",
+            "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245"
+          },
+          {
+            "text": "Thursday's rally",
+            "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793"
+          },
+          {
+            "text": "Starship Flight 16",
+            "url": "https://www.spacex.com/launches/starship-flight-16"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "7,196.60",
+              "+3.19% Thu"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "24,420.18",
+              "+4.14% Thu"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "48,973.79",
+              "+2.21% Thu"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Tesla",
+            "lines": [
+              "$376.03",
+              "+3.43% Thu"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SpaceX",
+            "lines": [
+              "$152.41",
+              "+3.53% Thu"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Starship Flight 16",
+            "lines": [
+              "Sun 4:00 ET",
+              "75-min window"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In politics, a historic veto override and a Friday sprint.",
+        "text": "**Congress** handed President Trump a rare bipartisan rebuke on Thursday, overriding his late-night veto of the Epstein files transparency bill by 415 to 5 in the House and 98 to 1 in the Senate. It is the first veto override of his second term and one vote shy of the most lopsided override in 150 years.\n\n**The Senate** is grinding through a Friday push as Majority Leader John Thune works to clear the farm bill, the House-passed six-month FISA Section 702 extension, and a slate of Trump nominees before adjourning. Meanwhile, the annual defense policy bill remains stalled after its third House failure, putting its 65-year streak in jeopardy.",
+        "links": [
+          {
+            "text": "Epstein veto override",
+            "url": "https://www.cnn.com/2026/12/17/politics/veto-override-trump-epstein-bill"
+          },
+          {
+            "text": "Senate's final sprint",
+            "url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump"
+          }
+        ]
+      },
+      {
+        "title": "Sports, playoff football begins tonight.",
+        "text": "**The College Football Playoff** kicks off tonight in Provo, where reigning champion No. 9 Indiana visits No. 8 BYU in a tight opener before Saturday's tripleheader takes over in Knoxville, Austin, and Miami Gardens. Ahead of Saturday night's matchup, a judge granted a temporary restraining order clearing Texas Tech quarterback Thomas Castellanos to play for the Red Raiders. Earlier this afternoon, No. 13 Alabama meets Cincinnati in Tampa's Gasparilla Bowl at 2:30 Eastern on ESPN, with the Bearcats playing under interim coach Nic Cardwell after firing Scott Satterfield.\n\n**The NFL** rolls into a Saturday doubleheader in Week 15, opening at 5:00 Eastern on Fox with Seattle visiting Philadelphia — a line that has widened to 11.5 points toward the Seahawks even with Seattle ruling out DeMarcus Lawrence, Ty Okada, and Nehemiah Pritchett. The nightcap pairs the 11-2 Bears and 11-2 Bills in Buffalo, and Sunday brings the Bengals at Carolina and the Browns at the Giants in the 1:00 Eastern window.\n\n**Men's college basketball** puts four Top 25 teams on the floor tonight, led by unbeaten No. 13 Indiana hosting Missouri at 5:30 Eastern on FS1 and unbeaten No. 5 LSU welcoming 13-0 High Point at 8:00. No. 7 Florida meets Grand Canyon in Jacksonville and No. 8 Vanderbilt hosts Southern Indiana, before Ohio State faces No. 12 Kansas in New York tomorrow at noon on CBS.",
+        "links": [
+          {
+            "text": "CFP first round",
+            "url": "https://www.espn.com/espn/betting/story/_/id/50731846/2026-cfp-first-round-betting-lines-odds"
+          },
+          {
+            "text": "Gasparilla Bowl",
+            "url": "https://www.sportingnews.com/us/ncaa-football/news/watch-alabama-cincinnati-channel-stream-time-schedule-gasparilla-bowl/f95f088d674f604059c55408"
+          },
+          {
+            "text": "NFL Week 15 odds",
+            "url": "https://gridironandwine.com/nfl/games/odds/"
+          },
+          {
+            "text": "Top 25 hoops schedule",
+            "url": "https://therundown.io/tv-schedule/college-basketball/top-25"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Fri 8:00 ET · ESPN",
+            "lines": [
+              "9 IND Hoosiers",
+              "(11-2) o44.5",
+              "8 BYU Cougars",
+              "(10-2) +1.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 12:00 ET · ABC/ESPN",
+            "lines": [
+              "11 IOWA Hawkeyes",
+              "(10-2) o36.5",
+              "6 TENN Volunteers",
+              "(10-2) -4"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 3:30 ET · TNT",
+            "lines": [
+              "12 BOIS Broncos",
+              "(11-2) o51.5",
+              "5 TEX Longhorns",
+              "(10-3) -17.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 7:30 ET · TNT",
+            "lines": [
+              "10 TTU Red Raiders",
+              "(11-2) o64.5",
+              "7 MIA Hurricanes",
+              "(11-2) -7"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 8:20 ET · CBS",
+            "lines": [
+              "CHI Bears",
+              "(11-2) o56.5",
+              "BUF Bills",
+              "(11-2) -3"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, Dunesday breaks its first record.",
+        "text": "**Avengers: Doomsday** broke the all-time domestic preview record Thursday, edging past Spider-Man: Brand New Day as both Doomsday and Dune: Part Three open wide today. Early moviegoers have been far warmer to Doomsday than critics were, giving it an 85% Rotten Tomatoes audience score as theaters add round-the-clock showtimes.\n\n**Attack on Titan** finally has a director after a decade in development at Warner Bros. Oscar-nominated filmmaker J.A. Bayona, who directed Society of the Snow and Jurassic World: Fallen Kingdom, will direct and produce the live-action adaptation of Hajime Isayama's dark fantasy manga, with Justin Kuritzkes rewriting the script.\n\n**Ray Gunn** arrives on Netflix today.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Dunesday preview records",
+            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+          },
+          {
+            "text": "Attack on Titan director",
+            "url": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Doomsday previews",
+            "lines": [
+              "$72M+",
+              "All-time U.S.\nrecord"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Dune 3 previews",
+            "lines": [
+              "$19M+",
+              "through Thursday"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, holiday outings for the weekend.",
+        "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+      },
+      {
+        "title": "From the science desk, a polar multitasker, trapped light, and glowing DNA spools.",
+        "text": "**Porticoccus arcticus**, a newly identified bacterium from the icy Beaufort Sea north of the Yukon, turns out to combine plant and animal survival strategies. Concordia University researchers report in Nature Communications that it can harvest sunlight while using acetone from seawater to fold carbon dioxide into its metabolism, a rare workaround for nutrient-starved polar waters.\n\n**Graphene** just got a new kind of microscope at Cornell. Researchers built microscopic light-trapping cavities and probed them at near-absolute-zero temperatures, letting them measure the material's electromagnetic response directly and opening a path toward hybrid light-matter systems.\n\n**Glowing DNA spools** may speed up the search for pancreatic cancer drugs. Scientists at the Institute for Bioengineering of Catalonia engineered fluorescent versions of nucleosomes — the protein spools that pack 2 meters of DNA into every cell — allowing real-time screening for compounds that inhibit two cancer-linked enzymes, SIRT6 and SIRT7.",
+        "links": [
+          {
+            "text": "Arctic microbe",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm"
+          },
+          {
+            "text": "Cornell light cavities",
+            "url": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response"
+          },
+          {
+            "text": "Glowing DNA spools",
+            "url": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html"
+          }
+        ]
+      },
+      {
+        "title": "Before it hit the ice, it was a magic act.",
+        "text": "The **hat trick** feels like pure hockey shorthand, but it began in stage magic. An 1840 Boston Morning Post item praised a magician's \"hat trick\" of pulling objects from a hat, and the phrase crossed the Atlantic before leaping into sports in September 1858, when English cricketer H. H. Stephenson knocked over three wickets on three consecutive balls in Sheffield and was awarded a new hat by his team to mark the feat.",
+        "links": [
+          {
+            "text": "Origin of hat trick",
+            "url": "https://www.wordorigins.org/big-list-entries/hat-trick"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Why did the scarecrow win an award at the box office? Because he was outstanding in his field — though on a weekend with both Dune and the Avengers, he will have to settle for third."
+      }
     ]
-   },
-   {
-    "title": "Markets are open, and the chips are carrying the room.",
-    "text": "**Wall Street** is extending Wednesday's rebound, with the S&P 500 up about 2% in early trading and the Nasdaq up closer to 3%. Wednesday's lift came from chipmakers after Micron signed an $8.5 billion deal to make memory chips in the U.S. for Apple, and today Nvidia is up sharply again as Commerce Secretary Howard Lutnick testifies about its chip exports. Bloomberg also reports that Anthropic is talking with lenders about raising roughly $17 billion to buy Nvidia chips.\n\n**Central banks** split overseas this morning. The European Central Bank followed the Fed with a quarter-point hike to 2.75%, while the Bank of England surprised investors by holding at 4%. Here at home, futures still price about an 83% chance of another Fed hike in January. Micron and Nike report after the close, and Lennar is lower after missing on both profit and revenue.\n\n**Tesla** has applied for a California permit to test cars with no one behind the wheel, an early step toward robotaxi rides in its former home state. **SpaceX** ended its six-day winning streak Wednesday. Elon Musk replied \"Not true\" to a Reuters report that SpaceX is building an AI chip with Broadcom, and a limited lock-up waiver takes effect Friday so he can give shares to children's Trump Accounts. Both are higher early today.",
-    "links": [
-     {
-      "text": "Today's rally",
-      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793"
-     },
-     {
-      "text": "Wednesday's close",
-      "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
-     },
-     {
-      "text": "ECB and BoE",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
-     },
-     {
-      "text": "Tesla's California permit",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
-     },
-     {
-      "text": "SpaceX and Broadcom",
-      "url": "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "6,974.08",
-       "+1.17% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,448.50",
-       "+1.48% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "47,916.42",
-       "+0.43% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tesla",
-      "lines": [
-       "$363.56",
-       "-0.72% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SpaceX",
-      "lines": [
-       "$147.21",
-       "-1.37% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "After the close",
-      "lines": [
-       "Micron",
-       "Nike"
-      ],
-      "align": "left"
-     }
+  },
+  "2026-12-17": {
+    "date": "Thursday Dec 17, 2026",
+    "intro": "Good morning. It is a gray Thursday in Tipp City, with a little wintry mischief penciled in for the afternoon. Chip stocks are leading a second day of repair on Wall Street, Dune: Part Three and Avengers: Doomsday start their U.S. previews today, and the 49ers visit the Chargers tonight.",
+    "items": [
+      {
+        "title": "First, the weather, a damp, gray stretch.",
+        "text": "**Tipp City** stays cloudy, with a chance of light snow around midday turning to a rain and snow mix this afternoon, though amounts look minor. The weekend dries out with a bit more sun by Saturday.\n\n**New England** finally got its first real snow of the season on Wednesday. Rangeley, Maine, picked up 14 inches and North Bennington, Vermont, about 11, while much of southern New England saw mostly rain.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "New England snow totals",
+            "url": "https://www.nbcboston.com/news/local/new-england-snowfall-totals-maine-vermont-new-hampshire-massachusetts-snow/4065429/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "39° / 28°",
+              "Rain and snow\nchance"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Friday",
+            "lines": [
+              "35° / 22°",
+              "Mostly cloudy"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Saturday",
+            "lines": [
+              "36° / 28°",
+              "Partly sunny"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, and the chips are carrying the room.",
+        "text": "**Wall Street** is extending Wednesday's rebound, with the S&P 500 up about 2% in early trading and the Nasdaq up closer to 3%. Wednesday's lift came from chipmakers after Micron signed an $8.5 billion deal to make memory chips in the U.S. for Apple, and today Nvidia is up sharply again as Commerce Secretary Howard Lutnick testifies about its chip exports. Bloomberg also reports that Anthropic is talking with lenders about raising roughly $17 billion to buy Nvidia chips.\n\n**Central banks** split overseas this morning. The European Central Bank followed the Fed with a quarter-point hike to 2.75%, while the Bank of England surprised investors by holding at 4%. Here at home, futures still price about an 83% chance of another Fed hike in January. Micron and Nike report after the close, and Lennar is lower after missing on both profit and revenue.\n\n**Tesla** has applied for a California permit to test cars with no one behind the wheel, an early step toward robotaxi rides in its former home state. **SpaceX** ended its six-day winning streak Wednesday. Elon Musk replied \"Not true\" to a Reuters report that SpaceX is building an AI chip with Broadcom, and a limited lock-up waiver takes effect Friday so he can give shares to children's Trump Accounts. Both are higher early today.",
+        "links": [
+          {
+            "text": "Today's rally",
+            "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793"
+          },
+          {
+            "text": "Wednesday's close",
+            "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/"
+          },
+          {
+            "text": "ECB and BoE",
+            "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+          },
+          {
+            "text": "Tesla's California permit",
+            "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/"
+          },
+          {
+            "text": "SpaceX and Broadcom",
+            "url": "https://financefeeds.com/spacex-spcx-stock-147-thursday-musk-denies-broadcom-chip-report-bull-159-bear-139/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "6,974.08",
+              "+1.17% Wed"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "23,448.50",
+              "+1.48% Wed"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "47,916.42",
+              "+0.43% Wed"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Tesla",
+            "lines": [
+              "$363.56",
+              "-0.72% Wed"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SpaceX",
+            "lines": [
+              "$147.21",
+              "-1.37% Wed"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "After the close",
+            "lines": [
+              "Micron",
+              "Nike"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In politics, one bill through and one streak likely over.",
+        "text": "**The House** passed a short-term renewal of the FISA Section 702 spy powers late Wednesday, 333 to 88, after Speaker Johnson struck a last-minute deal with Hakeem Jeffries. Minutes later the defense bill failed for a third time, 205 to 216, with 15 Republicans and nearly every Democrat voting no. The 65-year NDAA streak now rests with the Senate, where Mike Lee has also vowed to use every procedural tool to slow the FISA bill.\n\n**Howard Lutnick** is before the Senate Banking Committee this morning, facing bipartisan questions about whether Commerce moved fast enough to stop advanced Nvidia chips from reaching China. He told senators he expects former Megaspeed executive Alice Huang to be indicted very soon.",
+        "links": [
+          {
+            "text": "FISA and the NDAA",
+            "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa"
+          },
+          {
+            "text": "NDAA vote",
+            "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+          },
+          {
+            "text": "Lutnick hearing",
+            "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+          }
+        ]
+      },
+      {
+        "title": "Sports, a lopsided line and a trade in Denver.",
+        "text": "**Thursday Night Football** sends the 49ers, the league's best team, to face the two-win Chargers, though the line has drifted 2 points toward Los Angeles since opening. San Francisco's Mike Evans and Deebo Samuel are questionable and Deommodore Lenoir is out, while the Chargers will be without Daiyan Henley and Kimani Vidal. Elsewhere, Trevor Lawrence missed Wednesday's practice in the concussion protocol, and the Bucs excused Bucky Irving from practice for personal reasons.\n\n**College football** opens its playoff Friday night, after a bowl doubleheader that includes No. 13 Alabama against Cincinnati in the Gasparilla Bowl. Saturday brings three more first-round games. In the MAC, Miami of Ohio plays Delaware in the Puerto Rico Bowl on Tuesday, and the Bobcats meet North Dakota State in the Arizona Bowl on Jan. 2.\n\n**College basketball** has a light night for the ranked teams, with No. 6 Duke hosting Grambling and No. 21 Nebraska and No. 23 Texas A&M both home against mid-majors.\n\n**The Nuggets** traded Aaron Gordon, a starter on their 2023 title team, to the Clippers with Zeke Nnaji and Cleveland's unprotected 2031 first-round pick, for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. The deal gets Denver under the second tax apron.",
+        "links": [
+          {
+            "text": "NFL injuries",
+            "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"
+          },
+          {
+            "text": "49ers-Chargers line",
+            "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"
+          },
+          {
+            "text": "Bowl schedule",
+            "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+          },
+          {
+            "text": "Top 25 tonight",
+            "url": "https://sports.iheart.com/content/2026-12-17-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-17-2026/"
+          },
+          {
+            "text": "Gordon trade",
+            "url": "https://www.hoopsrumors.com/transactions"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Thu 8:15 ET · Prime Video",
+            "lines": [
+              "SF 49ers",
+              "(12-1) o50.5",
+              "LAC Chargers",
+              "(2-11) +10.5"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, the sandworms got a head start.",
+        "text": "**Dune: Part Three** has been running early shows all week, and Deadline says its previews will top Dune: Part Two's by about 42%, enough to push its weekend outlook past the $90 million forecast. Avengers: Doomsday starts its U.S. shows at 1:00 this afternoon, though its reviews have slid to 44% on Rotten Tomatoes, and Deadline thinks the top of its $350 million to $400 million opening range may now be out of reach.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Dune previews",
+            "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Dune 3 previews",
+            "lines": [
+              "$17M+",
+              "through Thursday"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, the tasting is Saturday.",
+        "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+      },
+      {
+        "title": "From the science desk, an island crocodile and a very patient worm.",
+        "text": "**A saltwater crocodile** may have lived in Taiwan as long as 800,000 years ago, where no wild crocodiles live today. A jaw fragment donated by a private collector matches the species, the world's largest living reptile, closely enough that researchers call it a tentative match. If confirmed, it would be the oldest fossil of the species by a wide margin; the current record holder from Australia is under 50,000 years old. The same deposits hold a large python and a 23-foot crocodilian, and no one yet knows why Taiwan lost them.\n\n**Priapulids**, small marine worms that have barely changed shape in 540 million years, turn out to have kept their genomes nearly as old-fashioned. A study in Nature finds they preserve much of the gene layout of the common ancestor of insects, spiders, shrimp and roundworms, even after their own ancestor duplicated its entire genome. That makes them a rare window onto what the ancestor of most of the animal kingdom's species carried around.",
+        "links": [
+          {
+            "text": "Taiwan crocodile",
+            "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html"
+          },
+          {
+            "text": "Priapulid genomes",
+            "url": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html"
+          }
+        ]
+      },
+      {
+        "title": "A holiday older than the tinsel.",
+        "text": "**Saturnalia**, Rome's liveliest festival, began on this date, Dec. 17, and was eventually stretched from one day to seven. Work and business stopped, enslaved people were given temporary license to say and do as they liked, a mock king was chosen, and the streets rang with \"io Saturnalia.\" The closing days were called Sigillaria, after the gifts of candles and little wax figures people exchanged. Even the statue of Saturn, whose feet were normally bound in wool, was untied so he could join the fun.",
+        "links": [
+          {
+            "text": "Saturnalia",
+            "url": "https://www.britannica.com/topic/Saturnalia-Roman-festival"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Markets were certain the Bank of England would raise rates this morning. Instead it did nothing at all, which may be the most British decision in its history: keep calm, and carry on at 4%."
+      }
     ]
-   },
-   {
-    "title": "In politics, one bill through and one streak likely over.",
-    "text": "**The House** passed a short-term renewal of the FISA Section 702 spy powers late Wednesday, 333 to 88, after Speaker Johnson struck a last-minute deal with Hakeem Jeffries. Minutes later the defense bill failed for a third time, 205 to 216, with 15 Republicans and nearly every Democrat voting no. The 65-year NDAA streak now rests with the Senate, where Mike Lee has also vowed to use every procedural tool to slow the FISA bill.\n\n**Howard Lutnick** is before the Senate Banking Committee this morning, facing bipartisan questions about whether Commerce moved fast enough to stop advanced Nvidia chips from reaching China. He told senators he expects former Megaspeed executive Alice Huang to be indicted very soon.",
-    "links": [
-     {
-      "text": "FISA and the NDAA",
-      "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa"
-     },
-     {
-      "text": "NDAA vote",
-      "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
-     },
-     {
-      "text": "Lutnick hearing",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
-     }
+  },
+  "2026-12-16": {
+    "date": "Wednesday Dec 16, 2026",
+    "intro": "Good morning. It is a bright, cold Wednesday in Tipp City, with clear skies doing their best to make up for the temperature. Shoppers held steady in November once you look past the gas pump, the House tries yet another route for the defense bill, and No. 2 Texas hosts Memphis tonight while the Bobcats visit Ball State.",
+    "items": [
+      {
+        "title": "First, the weather, one sunny day before the mix returns.",
+        "text": "**Tipp City** gets a sunny, chilly day and a clear, cold night. Rain and snow move in Thursday after about 10:00 in the morning, though amounts look light, and Friday stays gray.\n\n**A white Christmas** looks like a long shot for much of the northern U.S. this year, with El Niño keeping December warmer than usual. Forecasters do expect a more active pattern during Christmas week, which could drag in just enough cold air for a few places to sneak one in.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "White Christmas outlook",
+            "url": "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "35° / 21°",
+              "Mostly sunny"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Thursday",
+            "lines": [
+              "41° / 27°",
+              "Rain and snow"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Friday",
+            "lines": [
+              "36° / 21°",
+              "Mostly cloudy"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, and the shoppers have reported in.",
+        "text": "**Wall Street** is trying to bounce after a rough Tuesday in which all 11 sectors fell and every one of the 30 Dow stocks closed lower. That was the Dow's fifth straight loss and its lowest close since April, enough to erase its gain for the year, while the S&P 500 is still clinging to a small one. Oil settled at a four-month low.\n\n**November retail sales** came in flat, as expected, with a sharp drop at gas stations dragging down the headline. Underneath, the control group that feeds into GDP rose 0.7%, its best gain since August and well ahead of forecasts. Tech is leading early, with the Nasdaq higher and the Dow lagging.\n\n**Tesla** got its European green light: EU member states backed its assisted driving system on Tuesday, with no country voting against. Rollout begins once the European Commission publishes its approval, expected by the end of January. **SpaceX** notched a sixth straight gain and its highest close since Oct. 21, after the FAA licensed Starship Flight 16 for Sunday afternoon.",
+        "links": [
+          {
+            "text": "Tuesday's selloff",
+            "url": "https://etf.net/news/stock-futures-rise-before-retail-sales-2026-12-16"
+          },
+          {
+            "text": "Retail sales",
+            "url": "https://pro.thestreet.com/stock-market-today/2026-12-16"
+          },
+          {
+            "text": "Tesla in the EU",
+            "url": "https://www.morningstar.com/stocks/tesla-shares-rise-eu-approval-autonomous-driving-software"
+          },
+          {
+            "text": "SpaceX's streak",
+            "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/"
+          },
+          {
+            "text": "Starship Flight 16",
+            "url": "https://www.spacex.com/launches/starship-flight-16"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "6,893.46",
+              "-1.30% Tue"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "23,106.43",
+              "-0.87% Tue"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "47,713.51",
+              "-1.62% Tue"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Tesla",
+            "lines": [
+              "$366.18",
+              "+1.00% Tue"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SpaceX",
+            "lines": [
+              "$149.25",
+              "+1.57% Tue"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Starship Flight 16",
+            "lines": [
+              "Sun Dec 20",
+              "4:00 ET"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "In politics, a long-shot vote and a long dinner.",
+        "text": "**The House** defense bill stumbled again Tuesday night, when four Republicans, including Ohio's Warren Davidson, joined every Democrat to sink the rule 212 to 216. Leaders also pulled the separate FISA rule. Today they try both bills under suspension of the rules, which skips the procedural vote but needs two-thirds to pass, meaning roughly 70 Democrats would have to come along. The defense bill's 65-year streak of becoming law is now in real doubt, with less than a week before Congress leaves for the year.\n\n**President Trump** and Xi Jinping dined privately for about two and a half hours after the G20 closed at Doral. Chinese state media said the two agreed to cooperate on chips and discussed Taiwan, Japan and North Korea, but there was no word yet on extending the trade truce that expires Jan. 10.",
+        "links": [
+          {
+            "text": "NDAA rule fails",
+            "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+          },
+          {
+            "text": "Suspension votes",
+            "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
+          },
+          {
+            "text": "Trump and Xi dinner",
+            "url": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026"
+          }
+        ]
+      },
+      {
+        "title": "Sports, a busy injury list and two games worth taping.",
+        "text": "**The NFL** lost another star receiver for the season, as the Patriots' A.J. Brown is done with a hamstring injury. Trevor Lawrence entered the concussion protocol after Monday night, leaving his Week 15 status unclear. The Bears' Colston Loveland will not practice this week, and New England opened TreVeyon Henderson's 21-day return window.\n\n**Ohio State** has its new defensive coordinator, hiring Blake Baker away from LSU after Matt Patricia stepped down. In the MAC, Western Michigan has hired Brian Kelly, the former Notre Dame and LSU coach, before the Broncos meet Texas State in the Potato Bowl on Monday. Bowl season rolls on tonight with South Alabama and Fresno State in the San Juan Bowl at 7:30 on CBSSN, and the playoff opens Friday with Indiana at BYU.\n\n**College basketball** has the Ohio Bobcats at Ball State tonight, and No. 2 Texas, still unbeaten, hosts Memphis later in the evening.",
+        "links": [
+          {
+            "text": "NFL injuries",
+            "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
+          },
+          {
+            "text": "Coaching carousel",
+            "url": "https://www.foxnews.com/outkick-sports/coaching-carousel-tracker-fired-list"
+          },
+          {
+            "text": "Bowl schedule",
+            "url": "https://tylerpaper.com/2026/12/15/college-football-bowl-playoff-bowl-schedule/"
+          },
+          {
+            "text": "Ohio at Ball State",
+            "url": "https://www.vegasinsider.com/college-basketball/matchups/ball-state-vs-ohio/"
+          },
+          {
+            "text": "Top 25 tonight",
+            "url": "https://sports.iheart.com/content/2026-12-16-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-16-2026/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Wed 7:00 ET · ESPN+",
+            "lines": [
+              "OHIO Bobcats",
+              "(6-3) o152.5",
+              "BALL Cardinals",
+              "(4-6) +4.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Wed 9:00 ET · ESPN2",
+            "lines": [
+              "MEM Tigers",
+              "(7-4) o161.5",
+              "2 TEX Longhorns",
+              "(11-0) -15.5"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, the reviews are in and the Xenomorph has a new keeper.",
+        "text": "**Avengers: Doomsday** opens today in the UK, France, Germany and other overseas markets, and the reviews have landed with a thud at 52% on Rotten Tomatoes. Dune: Part Three fares better at 79% certified fresh. Neither seems to be scaring off ticket buyers, with $612 million in worldwide presales between them and a combined global opening forecast of $1.1 billion. U.S. previews start Thursday afternoon.\n\n**Alien** has its next director. Sébastien Vaniček, who made Evil Dead Burn, will helm a new film for 20th Century Studios from a script by Raised by Wolves creator Aaron Guzikowski, with Ridley Scott producing. It is in early development, with no word on whether it follows Alien: Romulus.\n\n**The Oscar shortlists** are out. The Odyssey leads with seven mentions, Dune: Part Three ties for second with five, and Project Hail Mary has four. Nominations arrive Jan. 21.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Dunesday preview",
+            "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
+          },
+          {
+            "text": "Next Alien",
+            "url": "https://variety.com/2026/film/global/sebastien-vanicek-alien-movie-1236965690/"
+          },
+          {
+            "text": "Oscar shortlists",
+            "url": "https://www.hollywoodreporter.com/dailyedition/16-12-2026/1236778070/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Dunesday",
+            "lines": [
+              "Fri Dec 18",
+              "2 days"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, Saturday's tasting is still on.",
+        "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+      },
+      {
+        "title": "From the science desk, a featherweight shrew, clever city foxes and a flicker in empty space.",
+        "text": "**The Miipʉvʉchi shrew** is the first new land mammal found in the U.S. from wild specimens since a Texas pocket mouse in 1938. It lives in Colorado's San Juan Mountains, is about 3 inches long and weighs less than a nickel. It is so light that it could not trip the door on a standard rodent trap, and as its discoverer put it, the bait weighs more than the shrew.\n\n**Urban foxes** may get smarter the longer their families live in town. Researchers set food puzzles at 284 sites across Britain and found that about a quarter of the foxes from long-established city populations, especially London's, solved them, while foxes from newer urban populations solved none. The old-timers weren't bolder, just more patient and inventive.\n\n**Instantons**, quantum jumps in the strong force predicted about 50 years ago, may finally have shown up. CERN's ATLAS team trained a neural network on a quiet 2015 dataset and found more collisions of the expected kind than ordinary physics predicts. At 3.5 sigma, it's a hint, not yet a discovery.",
+        "links": [
+          {
+            "text": "New shrew",
+            "url": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/"
+          },
+          {
+            "text": "City foxes",
+            "url": "https://www.bbc.com/news/articles/c9p83ge44vvzo"
+          },
+          {
+            "text": "Instantons",
+            "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
+          }
+        ]
+      },
+      {
+        "title": "A flag with a forked tail.",
+        "text": "**Ohio's flag** is the only U.S. state flag that is not a rectangle. It is a swallowtail burgee, designed by Cleveland architect John Eisenmann and first flown at the 1901 Pan-American Exposition in Buffalo before becoming official in 1902. The white O stands for both the Northwest Territory and the state's initial, the red circle inside suggests a buckeye, 13 stars honor the original states, and 4 more mark Ohio as the fourth state to join after them.",
+        "links": [
+          {
+            "text": "Eisenmann's flag",
+            "url": "https://www.ohiohistory.org/eisenmanns-flag/"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Retail sales came in flat this morning, rather like my first soufflé. The core, however, managed to rise, which is more than the soufflé ever did."
+      }
     ]
-   },
-   {
-    "title": "Sports, a lopsided line and a trade in Denver.",
-    "text": "**Thursday Night Football** sends the 49ers, the league's best team, to face the two-win Chargers, though the line has drifted 2 points toward Los Angeles since opening. San Francisco's Mike Evans and Deebo Samuel are questionable and Deommodore Lenoir is out, while the Chargers will be without Daiyan Henley and Kimani Vidal. Elsewhere, Trevor Lawrence missed Wednesday's practice in the concussion protocol, and the Bucs excused Bucky Irving from practice for personal reasons.\n\n**College football** opens its playoff Friday night, after a bowl doubleheader that includes No. 13 Alabama against Cincinnati in the Gasparilla Bowl. Saturday brings three more first-round games. In the MAC, Miami of Ohio plays Delaware in the Puerto Rico Bowl on Tuesday, and the Bobcats meet North Dakota State in the Arizona Bowl on Jan. 2.\n\n**College basketball** has a light night for the ranked teams, with No. 6 Duke hosting Grambling and No. 21 Nebraska and No. 23 Texas A&M both home against mid-majors.\n\n**The Nuggets** traded Aaron Gordon, a starter on their 2023 title team, to the Clippers with Zeke Nnaji and Cleveland's unprotected 2031 first-round pick, for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. The deal gets Denver under the second tax apron.",
-    "links": [
-     {
-      "text": "NFL injuries",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/"
-     },
-     {
-      "text": "49ers-Chargers line",
-      "url": "https://www.si.com/betting/49ers-vs-chargers-odds-san-francisco-set-as-double-digit-favorite-despite-movement-towards-la-2026"
-     },
-     {
-      "text": "Bowl schedule",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-15/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-     },
-     {
-      "text": "Top 25 tonight",
-      "url": "https://sports.iheart.com/content/2026-12-17-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-17-2026/"
-     },
-     {
-      "text": "Gordon trade",
-      "url": "https://www.hoopsrumors.com/transactions"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Thu 8:15 ET · Prime Video",
-      "lines": [
-       "SF 49ers",
-       "(12-1) o50.5",
-       "LAC Chargers",
-       "(2-11) +10.5"
-      ],
-      "align": "left"
-     }
+  },
+  "2026-12-15": {
+    "date": "Tuesday Dec 15, 2026",
+    "intro": "Good morning. It is a cold, cloudy Tuesday in Tipp City, the kind of gray that makes a second cup of anything seem reasonable. Oracle's numbers landed better than feared overnight, the House takes another run at the defense bill, and Buffalo carries the MAC flag into a bowl game in Texas tonight.",
+    "items": [
+      {
+        "title": "First, the weather, gray and cold with a wintry Thursday.",
+        "text": "**Tipp City** stays cloudy and chilly today, with a slight chance of a few flurries before 3:00 tonight. Wednesday turns bright, and Thursday brings a mix of rain and snow that should leave little or nothing on the ground.\n\n**The Upper Midwest and Northeast** keep the snow coming, with heavier snow for Upstate New York and interior New England on Wednesday and another round for Chicago, Minneapolis and Green Bay on Thursday.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "Midwest snow",
+            "url": "https://weather.com/2026/12/15/forecast/national/midwest-first-snow-of-season-indiana-michigan"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "35° / 21°",
+              "Cloudy"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Wednesday",
+            "lines": [
+              "35° / 23°",
+              "Sunny"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Thursday",
+            "lines": [
+              "39° / 27°",
+              "Rain and\nsnow likely"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, and Oracle has answered.",
+        "text": "**Wall Street** opens after a Monday that started green and finished red, with chip makers and big banks doing most of the damage as worries about paying for the AI build-out returned. The S&P 500 slipped back below 7,000, and Nvidia ended a few cents above its 52-week low.\n\n**Oracle** beat on both revenue and earnings, with cloud infrastructure sales more than doubling, and said it is fully funded through fiscal 2030. The cash burn and a shrinking backlog tempered the cheer, but the shares were up about 6% before the bell. Producer prices came in this morning softer at the headline, thanks to a plunge in gasoline, but the core reading ran hotter than expected. Retail sales arrive Wednesday and Micron reports Thursday.\n\n**Tesla** bounced back, lifted by the FSD v15.1.1 rollout and China appearing on its list of markets for monthly FSD subscriptions, though Tesla's Chinese site has not yet confirmed it. A European Union committee may vote today on approving Tesla's driver assistance across the bloc. **SpaceX** quietly logged a fifth straight gain against a falling market.",
+        "links": [
+          {
+            "text": "Monday's close, from CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          },
+          {
+            "text": "Oracle earnings",
+            "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+          },
+          {
+            "text": "Producer prices",
+            "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+          },
+          {
+            "text": "Tesla's rally",
+            "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598"
+          },
+          {
+            "text": "SpaceX's streak",
+            "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-15-2026/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "6,984.58",
+              "-1.15% Mon"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "23,308.75",
+              "-1.18% Mon"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "48,499.55",
+              "-1.01% Mon"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Tesla",
+            "lines": [
+              "$362.57",
+              "+3.84% Mon"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SpaceX",
+            "lines": [
+              "$146.95",
+              "+1.51% Mon"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In politics, a defense bill redo and dinner with Xi.",
+        "text": "**The House** tries again on the defense bill and the FISA spy-powers renewal, this time under two separate rules after last week's combined rule collapsed, with votes possible as soon as today. The FISA extension has been shortened to Sept. 30, 2027 to win over critics. The Senate is still the hard part, where Democrats want limits on Iran war funding, and Sen. Tim Kaine says the White House told Republican negotiators to keep working despite the president's veto threat.\n\n**President Trump** closes the G20 at Doral with a push for more energy production and a social dinner for Xi Jinping tonight. His trade chief says the US-China trade truce, due to expire Jan. 10, is likely to be extended, and when Putin said by video that he is open to a peaceful settlement in Ukraine, European leaders told him he alone could end the war.",
+        "links": [
+          {
+            "text": "NDAA and FISA redo",
+            "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
+          },
+          {
+            "text": "G20, day 2",
+            "url": "https://apnews.com/article/trump-g20-xi-ai-russia-ukraine-f8d79142d5e13539b1661991a771e148"
+          },
+          {
+            "text": "China trade truce",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension"
+          }
+        ]
+      },
+      {
+        "title": "Sports, a MAC bowl tonight and a new No. 1 on the hardwood.",
+        "text": "**Buffalo** opens the MAC's bowl run tonight in the Frisco Football Classic against North Texas at 9:00 on ESPN, indoors at the Cowboys' Ford Center. The Bulls tied a program record with seven straight wins this fall and are chasing their first 10-win season, led by MAC Offensive Player of the Year Messiah Burch.\n\n**The NFL** turns toward Week 15 with a busy injury list. Patrick Mahomes says his hamstring will be ready for the Patriots, while New England will be without Drake Maye, who is still nursing his fibula. Tucker Kraft's knee turned out to be a significant MCL tear, and the Packers expect surgery and the end of his season. The Rams have no plans yet to open Davante Adams' practice window.\n\n**College basketball** has a new No. 1. Illinois tops the AP poll for the first time since the 2004-05 season, with No. 2 Texas and No. 3 Houston behind it, and No. 5 LSU has its best ranking in 20 years. The Ohio Bobcats are at Ball State Wednesday at 7:00 on ESPN+.",
+        "links": [
+          {
+            "text": "Frisco Football Classic",
+            "url": "https://friscofootballclassic.com/buffalo-and-north-texas-selected-to-play-in-2026-frisco-football-classic/"
+          },
+          {
+            "text": "Week 15 injuries",
+            "url": "https://www.thebiglead.com/patrick-mahomes-drake-maye-injury-updates-tuesday-nfl-week-15/"
+          },
+          {
+            "text": "AP Top 25",
+            "url": "https://apnews.com/article/college-basketball-rankings-1916e6006e40d65ad7ed7b268f7c4c2f"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Tue 9:00 ET · ESPN",
+            "lines": [
+              "BUF Bulls",
+              "(9-4) o57.5",
+              "UNT Mean Green",
+              "(8-5) -12.5"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, Dunesday looms and Narnia shows its lion.",
+        "text": "**Dunesday** is three days out, and theaters are bracing for what could be the biggest weekend ever. Forecasts have Avengers: Doomsday near $400 million and Dune: Part Three around $100 million, roughly twice Barbenheimer, and some theaters plan to run films around the clock.\n\n**Narnia: The Magician's Nephew**, Greta Gerwig's film with Daniel Craig and Emma Mackey, has a new trailer with the first full look at Aslan. It opens in theaters worldwide on Feb. 12.\n\n**The Saint** is coming back, with Gore Verbinski attached to direct a new take on Simon Templar for Paramount from a script by Prey writer Patrick Aison.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Dunesday",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/"
+          },
+          {
+            "text": "Narnia trailer",
+            "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer"
+          },
+          {
+            "text": "The Saint",
+            "url": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Dunesday",
+            "lines": [
+              "Fri Dec 18",
+              "3 days"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, Saturday's tasting and lights through the 23rd.",
+        "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+      },
+      {
+        "title": "From the science desk, a giant scorpion, a tattletale field and lucky drummers.",
+        "text": "**Praearcturus gigas** has been confirmed as the largest scorpion ever, about a meter long with pincers over 6 inches, prowling Britain 415 million years ago, before trees existed. It was misfiled as a giant woodlouse in 1871, and flap-like structures hint that it moved between water and land.\n\n**A color-changing coating** from Germany's Fraunhofer IAP shifts hue under pressure, so a printed playing surface could show exactly where a ball landed. The same trick could flag a helmet that has taken one hit too many.\n\n**The Spinal Tap curse** has been tested in the BMJ's Christmas issue. Across more than 614,000 heavy metal musicians, drummers actually died at the lowest rate, and vocalists at the highest.",
+        "links": [
+          {
+            "text": "Giant scorpion",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+          },
+          {
+            "text": "Color-changing coating",
+            "url": "https://newatlas.com/materials/mechanochromic-coating-sports-disputes/"
+          },
+          {
+            "text": "Spinal Tap curse",
+            "url": "https://phys.org/news/2026-12-spinal-drummers-dont-die-higher.html"
+          }
+        ]
+      },
+      {
+        "title": "A word to hang over the doorway.",
+        "text": "**Mistletoe** is, by its roots, a twig with an unfortunate past. The Old English mistiltan joins mistel, the plant, to tan, meaning twig. Mistel itself may trace to an old root meaning to urinate, likely because birds spread the seeds in their droppings, which makes it a cousin of the word mist. The kissing custom was already familiar enough for Washington Irving to write about it.",
+        "links": [
+          {
+            "text": "Mistletoe",
+            "url": "https://www.etymonline.com/word/mistletoe"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Oracle burned through billions in cash last quarter and announced that it is fully funded. At Thursday's $10 poker table, I believe that is called a bluff."
+      }
     ]
-   },
-   {
-    "title": "In entertainment, the sandworms got a head start.",
-    "text": "**Dune: Part Three** has been running early shows all week, and Deadline says its previews will top Dune: Part Two's by about 42%, enough to push its weekend outlook past the $90 million forecast. Avengers: Doomsday starts its U.S. shows at 1:00 this afternoon, though its reviews have slid to 44% on Rotten Tomatoes, and Deadline thinks the top of its $350 million to $400 million opening range may now be out of reach.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Dune previews",
-      "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune 3 previews",
-      "lines": [
-       "$17M+",
-       "through Thursday"
-      ],
-      "align": "center"
-     }
+  },
+  "2026-12-14": {
+    "date": "Monday Dec 14, 2026",
+    "intro": "Good morning, and happy Monday. It is a cold, gray rain in Tipp City, a good day to keep the umbrella close. Wall Street reopens with Oracle's earnings after the close, world leaders are gathering in Miami for the G20, and Monday Night Football sends the Steelers to Jacksonville.",
+    "items": [
+      {
+        "title": "First, the weather, rain all day and a cold clear-out.",
+        "text": "**Tipp City** has steady rain today that may turn to a little snow after 1:00 tonight, with little or no accumulation, then a cold, bright Wednesday.\n\n**The nation's soggy middle and South** are still working through the big storm, and the first snow of the season is falling across parts of Indiana and Lower Michigan.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "50° / 29°",
+              "Rain, then\nrain and snow"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Tuesday",
+            "lines": [
+              "37° / 20°",
+              "Mostly cloudy"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Wednesday",
+            "lines": [
+              "35° / 23°",
+              "Sunny"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, and Oracle reports tonight.",
+        "text": "**Wall Street** opens after a second straight losing week, with futures pointing higher this morning. Friday's rebound in tech steadied things after Thursday's sell-off over how the AI build-out will be paid for.\n\n**Oracle** reports after the close, and analysts are watching its cloud growth, data-center financing and spending, with options pricing in a swing of nearly 15%. Producer prices arrive Tuesday, retail sales Wednesday, and Micron on Thursday.\n\n**SpaceX** stock jumped on Friday as the Tesla merger talks ended, and Tesla has been busy with Cybercab rides in Miami. Starship Flight 16 is listed for no earlier than Dec 20.",
+        "links": [
+          {
+            "text": "Friday's close, from CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+          },
+          {
+            "text": "Oracle earnings preview",
+            "url": "https://www.marketwatch.com/story/oracle-seen-posting-lower-2q-profit-as-investors-scrutinize-data-center-buildout-earnings-preview-b07a29a5"
+          },
+          {
+            "text": "SpaceX and Tesla",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "7,066.17",
+              "+0.28% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "23,587.96",
+              "+1.09% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "48,993.88",
+              "-0.31% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Tesla",
+            "lines": [
+              "$349.17",
+              "+0.37% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SpaceX",
+            "lines": [
+              "$144.76",
+              "+3.98% Fri"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In politics, a G20 in Miami and a crowded last week for Congress.",
+        "text": "**President Trump** hosts the two-day G20 summit at his Doral resort in Miami, with a dinner with Xi Jinping and a Vietnam trade deal expected, though little is expected on China. Zelenskyy and Saudi Crown Prince Mohammed bin Salman are among the absences, and Putin joins by video.\n\n**Congress** has its last week of the year to pass the defense bill, a FISA renewal and the farm bill. Trump has threatened a veto if the defense bill restricts funding for offensive operations against Iran, which Senate Democrats want, and a miss would break a 65-year streak of on-time passage.",
+        "links": [
+          {
+            "text": "G20 in Miami",
+            "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+          },
+          {
+            "text": "Year-end bills",
+            "url": "https://www.politico.com/newsletters/inside-congress/2026/12/14/year-end-bills-wait-on-defense-deal-01209111"
+          },
+          {
+            "text": "Veto threat",
+            "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
+          }
+        ]
+      },
+      {
+        "title": "Sports, Monday night in Jacksonville and a Heisman aftermath.",
+        "text": "**The NFL** closes Week 14 with the Steelers at the Jaguars at 8:15 tonight on ESPN. Elsewhere, Bears linebacker Devin Bush is feared to have an MCL sprain and is expected to miss several games, and Packers tight end Tucker Kraft hurt his knee in Sunday's game in a way that could end his season, though Green Bay does not believe it is serious.\n\nOn the trade front, the Jets may consider moving running back Breece Hall after Braelon Allen's breakout, and the Cowboys see receiver George Pickens' return as a 50-50 proposition.\n\n**College football** has Ohio State receiver Jeremiah Smith as this year's Heisman winner, and quarterback Julian Sayin is coming back for another season.\n\n**College basketball** has Houston at No. 1 in the latest poll, with Illinois and Texas behind it. The Ohio Bobcats visit Ball State on Wednesday at 7:00 on ESPN+, and the women's team is at Southern Illinois today at noon.",
+        "links": [
+          {
+            "text": "Monday Night Football",
+            "url": "https://www.espn.com/nfl/story/_/id/50753729/steelers-vs-jaguars-watch-monday-night-football-week-14"
+          },
+          {
+            "text": "Devin Bush",
+            "url": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain"
+          },
+          {
+            "text": "Tucker Kraft",
+            "url": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/"
+          },
+          {
+            "text": "Breece Hall",
+            "url": "https://www.profootballrumors.com/2026/12/jets-could-consider-breece-hall-trade-after-braelon-allen-breakout"
+          },
+          {
+            "text": "Heisman",
+            "url": "https://www.landgrantholyland.com/ohio-state-news/128097/ohio-state-football-jeremiah-smith-heisman-trophu-julian-sayin-return"
+          },
+          {
+            "text": "Ohio at Ball State",
+            "url": "https://ohiobobcats.com/game-center/9884"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, a quiet box office before Dunesday.",
+        "text": "**Zero A.D.: The Birth of Christ** opened at No. 1 for the weekend, ahead of The Hunger Games: Sunrise on the Reaping in its fourth week and Focker In-Law in third. Disney's Hexed was fourth. The whole top 25 was down about 19% from last weekend as theaters wait for Dune: Part Three.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Weekend box office",
+            "url": "https://apnews.com/article/zero-ad-hunger-games-box-office-8fba3f81d81f5d8bc26acfedf1820378"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Zero A.D.",
+            "lines": [
+              "$14.02M",
+              "opening"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Hunger Games",
+            "lines": [
+              "$13.18M",
+              "week 4"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Focker In-Law",
+            "lines": [
+              "$6.00M",
+              "week 3"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dune: Part Three",
+            "lines": [
+              "Fri Dec 18",
+              "4 days"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, a tasting Saturday and lights nightly.",
+        "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
+      },
+      {
+        "title": "From the science desk, an immortal jellyfish and a mole-rat queen.",
+        "text": "**Turritopsis dohrnii**, the so-called immortal jellyfish, can reverse its development and escape aging, and biologists now have a genomic explanation for how it does it.\n\n**Naked mole-rat queens** keep other females from breeding with a chemical signal, isopropyl myristate, which solves a long-standing mystery of how their colonies work.\n\n**A New Zealand fossil whale**, Olympicetus kahurangi, suggests that early toothed whales did not have modern dolphin-style echolocation.",
+        "links": [
+          {
+            "text": "Immortal jellyfish",
+            "url": "https://www.nature.com/articles/d41586-026-04041-8"
+          },
+          {
+            "text": "Naked mole-rat queens",
+            "url": "https://www.nature.com/articles/d41586-026-03737-1"
+          },
+          {
+            "text": "Fossil whale",
+            "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html"
+          }
+        ]
+      },
+      {
+        "title": "A war that ended with a booby prize.",
+        "text": "On this day in 1836, the **Toledo War** quietly ended when Michigan accepted a deal that gave Ohio the Toledo Strip, in return for statehood and the Upper Peninsula, which was then considered close to worthless.",
+        "links": [
+          {
+            "text": "Toledo War",
+            "url": "https://en.wikipedia.org/wiki/Toledo_War"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Tonight's rain may turn to snow after 1:00 AM. Captain Picard has already given the order: \"Make it slush.\""
+      }
     ]
-   },
-   {
-    "title": "Around town, the tasting is Saturday.",
-    "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, an island crocodile and a very patient worm.",
-    "text": "**A saltwater crocodile** may have lived in Taiwan as long as 800,000 years ago, where no wild crocodiles live today. A jaw fragment donated by a private collector matches the species, the world's largest living reptile, closely enough that researchers call it a tentative match. If confirmed, it would be the oldest fossil of the species by a wide margin; the current record holder from Australia is under 50,000 years old. The same deposits hold a large python and a 23-foot crocodilian, and no one yet knows why Taiwan lost them.\n\n**Priapulids**, small marine worms that have barely changed shape in 540 million years, turn out to have kept their genomes nearly as old-fashioned. A study in Nature finds they preserve much of the gene layout of the common ancestor of insects, spiders, shrimp and roundworms, even after their own ancestor duplicated its entire genome. That makes them a rare window onto what the ancestor of most of the animal kingdom's species carried around.",
-    "links": [
-     {
-      "text": "Taiwan crocodile",
-      "url": "https://phys.org/news/2026-12-taiwan-discovery-world-oldest-saltwater.html"
-     },
-     {
-      "text": "Priapulid genomes",
-      "url": "https://phys.org/news/2026-12-evolutionary-machines-fossil-worms-genome.html"
-     }
+  },
+  "2026-12-13": {
+    "date": "Sunday Dec 13, 2026",
+    "intro": "Good morning, and happy Sunday. It is a gray, wet morning in Tipp City, a fine excuse to settle in with the football slate. The Bills visit the Packers tonight at 8:20, and Wall Street reopens tomorrow with Oracle's earnings on deck after a rough week.",
+    "items": [
+      {
+        "title": "First, the weather, a soggy Sunday and a cold turn.",
+        "text": "**Tipp City** has rain all day and tonight, a good afternoon for staying in, and the cold arrives behind it, with a chance of flakes by Tuesday.\n\n**The Gulf Coast and the Southeast** are soaked by a big storm, with flash flooding the main worry in Florida. Snow of 1 to 5 inches is forecast from the Ozarks through Illinois and Indiana into Lower Michigan Sunday night, the first of the season for some.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "The big storm",
+            "url": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow"
+          },
+          {
+            "text": "Midwest snow",
+            "url": "https://weather.com/2026/12/13/forecast/national/midwest-first-snow-of-season-indiana-michigan"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "49° / 41°",
+              "Rain"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Monday",
+            "lines": [
+              "48° / 30°",
+              "Rain, then\nrain and snow"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Tuesday",
+            "lines": [
+              "36° / 19°",
+              "Slight chance\nof snow"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are closed, and a heavy week ahead.",
+        "text": "**Wall Street** is closed today, and futures reopen at 6:00 tonight. After last week's slide, traders have lost hope for a year-end rally, and the week leans on inflation data and AI earnings.\n\n**Oracle** reports Monday after the close, with its cloud growth and data-center spending the main questions. Producer prices come Tuesday and retail sales Wednesday. **Micron** reports Thursday, a read on memory pricing, alongside the ECB and Bank of England rate decisions, and Friday brings the last triple witching of the year.\n\n**SpaceX** stock has Starship Flight 16 to watch. Both stages have completed full-duration static fires, and FAA airspace notices point to no earlier than Dec 20, though SpaceX has not announced a date.",
+        "links": [
+          {
+            "text": "Week ahead, from CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+          },
+          {
+            "text": "Starship Flight 16",
+            "url": "https://wetalktesla.com/2026/12/13/spacex-booster-23-static-fire-starship-flight-16/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Mon Dec 14",
+            "lines": [
+              "Oracle earnings",
+              "after the close"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Tue Dec 15",
+            "lines": [
+              "Producer prices"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Wed Dec 16",
+            "lines": [
+              "Retail sales"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Thu Dec 17",
+            "lines": [
+              "Micron earnings",
+              "ECB and BoE"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "In politics, the stopgap is signed.",
+        "text": "**President Trump** signed the stopgap funding bill on Saturday, which keeps most federal agencies funded through March 19 and sets up the next spending fight then.",
+        "links": [
+          {
+            "text": "Trump signs the bill",
+            "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
+          }
+        ]
+      },
+      {
+        "title": "Sports, a full NFL Sunday and bowl season under way.",
+        "text": "**The NFL** has a 1:00 slate with Chiefs at Bengals, Buccaneers at Ravens, Titans at Lions and Colts at Eagles on FOX, and Bears at Dolphins, Falcons at Browns and Broncos at Jets on CBS. Chargers at Raiders follows at 4:05, Giants at Seahawks and Rams at 49ers at 4:25, and Bills at Packers closes the day on NBC at 8:20.\n\nOn the injury front, Bears running back D'Andre Swift is out with a knee injury, and Lions running back Jahmyr Gibbs is unlikely to play with his ankle. For the 49ers, receivers Mike Evans and Deebo Samuel are expected to play, as is Falcons tight end Kyle Pitts.\n\n**College football** is in bowl season, and the playoff's top seeds are Georgia, Utah, Notre Dame and Wake Forest. Ohio State is not in the bracket, and its season is over. The next ranked bowl is No. 13 Alabama against Cincinnati on Friday, Dec 18.\n\n**The Bobcats** host Kent State-Tuscarawas at 4:00 on ESPN+, then visit Ball State on Wednesday at 7:00.",
+        "links": [
+          {
+            "text": "NFL Week 14 guide",
+            "url": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more"
+          },
+          {
+            "text": "Sunday injuries",
+            "url": "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season"
+          },
+          {
+            "text": "Playoff bracket",
+            "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
+          },
+          {
+            "text": "Ohio basketball",
+            "url": "https://ohiobobcats.com/news/2026/12/12/ohio-mens-basketball-set-to-host-kent-state-tuscarawas-sunday-afternoon"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Sun 8:20 ET · NBC",
+            "lines": [
+              "Buffalo Bills",
+              "(10-2)",
+              "Green Bay Packers",
+              "(7-5)"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sun 4:00 ET · ESPN+",
+            "lines": [
+              "Kent State-Tuscarawas",
+              "(7-7)",
+              "Ohio Bobcats",
+              "(5-3)"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, Neuromancer gets a date.",
+        "text": "**Neuromancer** is Apple TV's 10-episode adaptation of William Gibson's novel, starring Callum Turner, and a new trailer shows it premiering Jan 22, 2027.\n\n**Ray Gunn** is Brad Bird's animated sci-fi film for Netflix, with Sam Rockwell and Scarlett Johansson, and it arrives Friday Dec 18.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Neuromancer trailer",
+            "url": "https://www.themoviebox.net/p/tv-trailers-of-the-week-a-knight-of-the-seven-kingdoms-the-spot-harry-potter-bloodaxe-criminal-neuromancer"
+          },
+          {
+            "text": "Ray Gunn",
+            "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Dune: Part Three",
+            "lines": [
+              "Fri Dec 18",
+              "5 days"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, a tasting next Saturday.",
+        "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
+      },
+      {
+        "title": "From the science desk, a stretched cantilever and fiber-borne entanglement.",
+        "text": "**Physicists at MIT** squeezed the largest object yet, a micrometer-scale cantilever, close to a quantum state, pushing quantum behavior up toward things you could almost see.\n\n**Fermilab-led researchers** sent entangled photons more than 30 miles over standard fiber carrying ordinary internet traffic, which suggests quantum networks may not need their own cables.\n\n**Samples from asteroid Bennu** hold polyphosphates, chains of phosphate up to 7 units long, in what looks like the residue of phosphorus-rich brines on the asteroid's parent body.",
+        "links": [
+          {
+            "text": "Squeezing the largest object",
+            "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+          },
+          {
+            "text": "Quantum networking",
+            "url": "https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/"
+          },
+          {
+            "text": "Bennu polyphosphates",
+            "url": "https://www.nature.com/articles/s41550-026-03037-8"
+          }
+        ]
+      },
+      {
+        "title": "A pope who quit.",
+        "text": "On this day in 1294, **Pope Celestine V** resigned after only five months in office, hoping to return to life as a hermit. It was one of the earliest papal resignations on record, and a precedent that was cited again more than seven centuries later.",
+        "links": [
+          {
+            "text": "This day in history",
+            "url": "https://www.history.com/this-day-in-history/december-13"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "The rain told the snow on Monday night, \"Please, don't flake on me now.\""
+      }
     ]
-   },
-   {
-    "title": "A holiday older than the tinsel.",
-    "text": "**Saturnalia**, Rome's liveliest festival, began on this date, Dec. 17, and was eventually stretched from one day to seven. Work and business stopped, enslaved people were given temporary license to say and do as they liked, a mock king was chosen, and the streets rang with \"io Saturnalia.\" The closing days were called Sigillaria, after the gifts of candles and little wax figures people exchanged. Even the statue of Saturn, whose feet were normally bound in wool, was untied so he could join the fun.",
-    "links": [
-     {
-      "text": "Saturnalia",
-      "url": "https://www.britannica.com/topic/Saturnalia-Roman-festival"
-     }
+  },
+  "2026-12-12": {
+    "date": "Saturday Dec 12, 2026",
+    "intro": "Good morning, and happy Saturday. It is a bright, mild morning in Tipp City, a pleasant condition for an evening out. The Army-Navy game kicks off at 3:00 and the Heisman ceremony follows at 7:00, while Bodega Market's Holiday Wine Show fills your evening. Wall Street is closed, and it was a bruising week.",
+    "items": [
+      {
+        "title": "First, the weather, a mild Saturday before the rain.",
+        "text": "**Tipp City** enjoys sunshine today, then rain settles in Sunday and lingers through Monday, with a few flakes possible Monday night.\n\n**The southern Plains and the Gulf Coast** are the active spots this weekend, with snow in the southern High Plains and the northern Rockies, and heavy rain and thunderstorms along the central Gulf Coast.",
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
+          },
+          {
+            "text": "Weekend storms",
+            "url": "https://www.theweather.com/news/forecasts/winter-storms-and-severe-weather-to-impact-several-states-this-weekend.html"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "54° / 43°",
+              "Mostly sunny"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Sunday",
+            "lines": [
+              "49° / 40°",
+              "Light rain"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Monday",
+            "lines": [
+              "47° / 28°",
+              "Light rain, flurries\nlate"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Markets are closed after a week to forget.",
+        "text": "**Wall Street** is closed for the weekend after a week in which all five major indexes finished lower. Thursday's 3% drop in the Nasdaq over worries about the AI buildout was followed by a partial Friday rebound as oil prices tumbled and chip stocks bounced. Federal Reserve governors Lisa Cook and Christopher Waller then talked up the prospect of more rate hikes in 2027, which took some steam out of the late session. The S&P 500 bank index slipped into a bear market, now more than 20% below its August record.\n\n**Nvidia** gained on Friday but still lost more than 8% on the week.\n\n**SpaceX** had a strong Friday on volume well above its average, helped by launch progress, while **Tesla** edged higher. Next week brings producer prices on Tuesday and retail sales on Wednesday, plus the final triple witching of the year on Friday.",
+        "links": [
+          {
+            "text": "Friday's close, from Reuters",
+            "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
+          },
+          {
+            "text": "SpaceX",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "7,066.17",
+              "+0.28% Fri",
+              "-3.16% week"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "23,587.96",
+              "+1.09% Fri",
+              "-2.48% week"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Dow",
+            "lines": [
+              "48,993.88",
+              "-0.31% Fri",
+              "-3.48% week"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "TSLA",
+            "lines": [
+              "$349.17",
+              "+0.37% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SPCX",
+            "lines": [
+              "$144.76",
+              "+3.98% Fri"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In politics, the shutdown is averted.",
+        "text": "**The Senate** passed the House's stopgap funding bill late Friday, 82-14, which keeps most of the government funded through March 19 and sends it to President Trump, who has said he will sign it. Senator Rick Scott held things up for hours seeking a vote on permanent daylight saving time, then lifted his hold after talking with Trump and Majority Leader Thune, though he says he expects a vote on his bill before the year ends. An amendment to restrict funding for the Iran war never got a vote.",
+        "links": [
+          {
+            "text": "Senate passes funding bill",
+            "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+          },
+          {
+            "text": "How it unfolded",
+            "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown/"
+          }
+        ]
+      },
+      {
+        "title": "Sports, with Army-Navy, the Heisman and a Sunday slate.",
+        "text": "**Army-Navy** is at 3:00 on CBS at MetLife Stadium, the rivalry's first return to the Meadowlands since 2021. Navy has won three straight, and both defenses have had a rough year. At 7:00 on ABC the Heisman ceremony comes from New York, with Ohio State's Jeremiah Smith up against Utah's Devon Dampier, Wake Forest's Gio Lopez and Miami's Darian Mensah. Ohio State is No. 22 in this week's AP poll, and Notre Dame is No. 3.\n\n**College basketball** has Ohio State at Notre Dame at 2:30 on the ACC Network, with the Buckeyes looking to bounce back. The Bobcats host Kent State-Tuscarawas on Sunday, then visit Ball State on Wednesday at 7:00.\n\n**The NFL** has Bills at Packers on Sunday night at 8:20. Lions tight end Sam LaPorta agreed to a four-year, $76 million extension, and running back Jahmyr Gibbs is questionable with his ankle. Bengals quarterback Joe Burrow has no injury designation for Sunday's game against Kansas City, and Rams and 49ers meet at 4:25 with receiver Mike Evans questionable for San Francisco.\n\n**Baseball** is quiet because of the lockout, which has canceled the Winter Meetings, so only minor-league moves are allowed.",
+        "links": [
+          {
+            "text": "Army-Navy",
+            "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
+          },
+          {
+            "text": "Heisman weekend",
+            "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/"
+          },
+          {
+            "text": "Ohio State at Notre Dame",
+            "url": "https://ohiostatebuckeyes.com/news/2026/12/10/mens-basketball-buckeyes-head-to-south-bend-to-take-on-notre-dame-saturday"
+          },
+          {
+            "text": "NFL roundup",
+            "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+          },
+          {
+            "text": "MLB lockout",
+            "url": "https://lowerbuckstimes.com/2026/12/11/phillies-lockout-winter-meetings-cancelled-offseason-needs-december-2026/"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Sat 3:00 ET · CBS",
+            "lines": [
+              "Army Black Knights",
+              "(6-5) o37.5",
+              "Navy Midshipmen",
+              "(5-6) -3"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 2:30 ET · ACCN",
+            "lines": [
+              "Ohio State Buckeyes",
+              "(6-4)",
+              "Notre Dame Fighting Irish",
+              "(9-3)"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Heisman ceremony",
+            "lines": [
+              "Sat 7:00 ET",
+              "ABC"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Sun 8:20 ET",
+            "lines": [
+              "Buffalo Bills",
+              "(10-2)",
+              "Green Bay Packers",
+              "(7-5)"
+            ],
+            "align": "left"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, Night City heads to Netflix.",
+        "text": "**Cyberpunk: Night City Stories** is an eight-episode animated anthology set in the Cyberpunk 2077 universe, announced at The Game Awards for Netflix in 2027. Keanu Reeves returns as Johnny Silverhand, and the stories come from animation studios around the world.\n\n**Planeswalker** is an animated Magic: The Gathering series, also coming to Netflix in 2027, with no date yet.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "links": [
+          {
+            "text": "Night City Stories",
+            "url": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
+          },
+          {
+            "text": "Planeswalker",
+            "url": "https://www.netflix.com/tudum/articles/planeswalker-magic-the-gathering-series-release-date-news"
+          }
+        ],
+        "boxes": [
+          {
+            "title": "Dune: Part Three",
+            "lines": [
+              "Fri Dec 18",
+              "6 days"
+            ],
+            "align": "center"
+          }
+        ]
+      },
+      {
+        "title": "Around town, a wine show tonight and holiday lights ahead.",
+        "text": "**Holiday Lights at Lost Creek Reserve**, 2385 OH-41, Troy, is a mile of lit woods and farm lanes, open nightly from 6:00 to 9:00 PM through Dec 23, at $10 per car, cash only.\n\n**Photos with Santa** at Piqua Center, 987 E Ash St, Piqua, continues Fri Dec 18 from 4:00 to 8:00 PM, with photo packages starting at $20.\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person",
+        "links": [
+          {
+            "text": "Holiday Lights at Lost Creek",
+            "url": "https://www.homegrowngreat.com/event/holiday-lights-at-lost-creek-reserve/2026-12-18/"
+          },
+          {
+            "text": "Photos with Santa",
+            "url": "https://events.yodel.today/troy-oh/event/Piqua-Center/Photos-With-Santa/6ad30215317da6cf9d882e9d"
+          }
+        ]
+      },
+      {
+        "title": "From the science desk, a horse's sulphur trick and a farmer's friend.",
+        "text": "**Horses** appear to run partly on sulphur. A study in Nature Communications finds that horses and donkeys carry a duplicated gene that helps their cells make reactive sulphur compounds, which boost mitochondrial respiration, and cells without it lose nearly 50% of that output.\n\n**The southern hairy-nosed wombat** may be a farmer's friend, according to the University of New England. Its digging cut soil compaction by up to 78% and raised water infiltration by up to 295% in South Australia's dry rangelands.",
+        "links": [
+          {
+            "text": "Horse energy study",
+            "url": "https://www.natureasia.com/en/info/press-releases/detail/9498"
+          },
+          {
+            "text": "Wombat study",
+            "url": "https://www.une.edu.au/about-une/news-and-events/news/2026/12/southern-hairy-nosed-wombat-found-to-deliver-key-environmental-benefits"
+          }
+        ]
+      },
+      {
+        "title": "A thief in a hotel.",
+        "text": "On this date in 1913, **Vincenzo Peruggia** was arrested at a Florence hotel, a day after he showed the stolen Mona Lisa to a local dealer and the Uffizi's director, who recognized it as the original. The painting had been missing from the Louvre since 1911.",
+        "links": [
+          {
+            "text": "Mona Lisa recovered",
+            "url": "https://www.history.com/this-day-in-history/december-12/mona-lisa-recovered-in-florence"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "What is a bear market's favorite carol? Let It Slow, Let It Slow, Let It Slow."
+      }
     ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Markets were certain the Bank of England would raise rates this morning. Instead it did nothing at all, which may be the most British decision in its history: keep calm, and carry on at 4%."
-   }
-  ]
- },
- "2026-12-16": {
-  "date": "Wednesday Dec 16, 2026",
-  "intro": "Good morning. It is a bright, cold Wednesday in Tipp City, with clear skies doing their best to make up for the temperature. Shoppers held steady in November once you look past the gas pump, the House tries yet another route for the defense bill, and No. 2 Texas hosts Memphis tonight while the Bobcats visit Ball State.",
-  "items": [
-   {
-    "title": "First, the weather, one sunny day before the mix returns.",
-    "text": "**Tipp City** gets a sunny, chilly day and a clear, cold night. Rain and snow move in Thursday after about 10:00 in the morning, though amounts look light, and Friday stays gray.\n\n**A white Christmas** looks like a long shot for much of the northern U.S. this year, with El Niño keeping December warmer than usual. Forecasters do expect a more active pattern during Christmas week, which could drag in just enough cold air for a few places to sneak one in.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "White Christmas outlook",
-      "url": "https://weather.com/2026/12/16/holiday/christmas/white-christmas-forecast-el-nino-2026"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "35° / 21°",
-       "Mostly sunny"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Thursday",
-      "lines": [
-       "41° / 27°",
-       "Rain and snow"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Friday",
-      "lines": [
-       "36° / 21°",
-       "Mostly cloudy"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and the shoppers have reported in.",
-    "text": "**Wall Street** is trying to bounce after a rough Tuesday in which all 11 sectors fell and every one of the 30 Dow stocks closed lower. That was the Dow's fifth straight loss and its lowest close since April, enough to erase its gain for the year, while the S&P 500 is still clinging to a small one. Oil settled at a four-month low.\n\n**November retail sales** came in flat, as expected, with a sharp drop at gas stations dragging down the headline. Underneath, the control group that feeds into GDP rose 0.7%, its best gain since August and well ahead of forecasts. Tech is leading early, with the Nasdaq higher and the Dow lagging.\n\n**Tesla** got its European green light: EU member states backed its assisted driving system on Tuesday, with no country voting against. Rollout begins once the European Commission publishes its approval, expected by the end of January. **SpaceX** notched a sixth straight gain and its highest close since Oct. 21, after the FAA licensed Starship Flight 16 for Sunday afternoon.",
-    "links": [
-     {
-      "text": "Tuesday's selloff",
-      "url": "https://etf.net/news/stock-futures-rise-before-retail-sales-2026-12-16"
-     },
-     {
-      "text": "Retail sales",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-16"
-     },
-     {
-      "text": "Tesla in the EU",
-      "url": "https://www.morningstar.com/stocks/tesla-shares-rise-eu-approval-autonomous-driving-software"
-     },
-     {
-      "text": "SpaceX's streak",
-      "url": "https://financefeeds.com/spacex-spcx-stock-149-wednesday-six-straight-gains-flight-16-licensed-bull-159-bear-139/"
-     },
-     {
-      "text": "Starship Flight 16",
-      "url": "https://www.spacex.com/launches/starship-flight-16"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "6,893.46",
-       "-1.30% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,106.43",
-       "-0.87% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "47,713.51",
-       "-1.62% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tesla",
-      "lines": [
-       "$366.18",
-       "+1.00% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SpaceX",
-      "lines": [
-       "$149.25",
-       "+1.57% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Starship Flight 16",
-      "lines": [
-       "Sun Dec 20",
-       "4:00 ET"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "In politics, a long-shot vote and a long dinner.",
-    "text": "**The House** defense bill stumbled again Tuesday night, when four Republicans, including Ohio's Warren Davidson, joined every Democrat to sink the rule 212 to 216. Leaders also pulled the separate FISA rule. Today they try both bills under suspension of the rules, which skips the procedural vote but needs two-thirds to pass, meaning roughly 70 Democrats would have to come along. The defense bill's 65-year streak of becoming law is now in real doubt, with less than a week before Congress leaves for the year.\n\n**President Trump** and Xi Jinping dined privately for about two and a half hours after the G20 closed at Doral. Chinese state media said the two agreed to cooperate on chips and discussed Taiwan, Japan and North Korea, but there was no word yet on extending the trade truce that expires Jan. 10.",
-    "links": [
-     {
-      "text": "NDAA rule fails",
-      "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
-     },
-     {
-      "text": "Suspension votes",
-      "url": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/"
-     },
-     {
-      "text": "Trump and Xi dinner",
-      "url": "https://apnews.com/live/trump-politics-congress-updates-12-16-2026"
-     }
-    ]
-   },
-   {
-    "title": "Sports, a busy injury list and two games worth taping.",
-    "text": "**The NFL** lost another star receiver for the season, as the Patriots' A.J. Brown is done with a hamstring injury. Trevor Lawrence entered the concussion protocol after Monday night, leaving his Week 15 status unclear. The Bears' Colston Loveland will not practice this week, and New England opened TreVeyon Henderson's 21-day return window.\n\n**Ohio State** has its new defensive coordinator, hiring Blake Baker away from LSU after Matt Patricia stepped down. In the MAC, Western Michigan has hired Brian Kelly, the former Notre Dame and LSU coach, before the Broncos meet Texas State in the Potato Bowl on Monday. Bowl season rolls on tonight with South Alabama and Fresno State in the San Juan Bowl at 7:30 on CBSSN, and the playoff opens Friday with Indiana at BYU.\n\n**College basketball** has the Ohio Bobcats at Ball State tonight, and No. 2 Texas, still unbeaten, hosts Memphis later in the evening.",
-    "links": [
-     {
-      "text": "NFL injuries",
-      "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
-     },
-     {
-      "text": "Coaching carousel",
-      "url": "https://www.foxnews.com/outkick-sports/coaching-carousel-tracker-fired-list"
-     },
-     {
-      "text": "Bowl schedule",
-      "url": "https://tylerpaper.com/2026/12/15/college-football-bowl-playoff-bowl-schedule/"
-     },
-     {
-      "text": "Ohio at Ball State",
-      "url": "https://www.vegasinsider.com/college-basketball/matchups/ball-state-vs-ohio/"
-     },
-     {
-      "text": "Top 25 tonight",
-      "url": "https://sports.iheart.com/content/2026-12-16-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-16-2026/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Wed 7:00 ET · ESPN+",
-      "lines": [
-       "OHIO Bobcats",
-       "(6-3) o152.5",
-       "BALL Cardinals",
-       "(4-6) +4.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Wed 9:00 ET · ESPN2",
-      "lines": [
-       "MEM Tigers",
-       "(7-4) o161.5",
-       "2 TEX Longhorns",
-       "(11-0) -15.5"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the reviews are in and the Xenomorph has a new keeper.",
-    "text": "**Avengers: Doomsday** opens today in the UK, France, Germany and other overseas markets, and the reviews have landed with a thud at 52% on Rotten Tomatoes. Dune: Part Three fares better at 79% certified fresh. Neither seems to be scaring off ticket buyers, with $612 million in worldwide presales between them and a combined global opening forecast of $1.1 billion. U.S. previews start Thursday afternoon.\n\n**Alien** has its next director. Sébastien Vaniček, who made Evil Dead Burn, will helm a new film for 20th Century Studios from a script by Raised by Wolves creator Aaron Guzikowski, with Ridley Scott producing. It is in early development, with no word on whether it follows Alien: Romulus.\n\n**The Oscar shortlists** are out. The Odyssey leads with seven mentions, Dune: Part Three ties for second with five, and Project Hail Mary has four. Nominations arrive Jan. 21.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Dunesday preview",
-      "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
-     },
-     {
-      "text": "Next Alien",
-      "url": "https://variety.com/2026/film/global/sebastien-vanicek-alien-movie-1236965690/"
-     },
-     {
-      "text": "Oscar shortlists",
-      "url": "https://www.hollywoodreporter.com/dailyedition/16-12-2026/1236778070/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dunesday",
-      "lines": [
-       "Fri Dec 18",
-       "2 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, Saturday's tasting is still on.",
-    "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, a featherweight shrew, clever city foxes and a flicker in empty space.",
-    "text": "**The Miipʉvʉchi shrew** is the first new land mammal found in the U.S. from wild specimens since a Texas pocket mouse in 1938. It lives in Colorado's San Juan Mountains, is about 3 inches long and weighs less than a nickel. It is so light that it could not trip the door on a standard rodent trap, and as its discoverer put it, the bait weighs more than the shrew.\n\n**Urban foxes** may get smarter the longer their families live in town. Researchers set food puzzles at 284 sites across Britain and found that about a quarter of the foxes from long-established city populations, especially London's, solved them, while foxes from newer urban populations solved none. The old-timers weren't bolder, just more patient and inventive.\n\n**Instantons**, quantum jumps in the strong force predicted about 50 years ago, may finally have shown up. CERN's ATLAS team trained a neural network on a quiet 2015 dataset and found more collisions of the expected kind than ordinary physics predicts. At 3.5 sigma, it's a hint, not yet a discovery.",
-    "links": [
-     {
-      "text": "New shrew",
-      "url": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/"
-     },
-     {
-      "text": "City foxes",
-      "url": "https://www.bbc.com/news/articles/c9p83ge44vvzo"
-     },
-     {
-      "text": "Instantons",
-      "url": "https://home.cern/atlas-sees-possible-hint-of-instantons/"
-     }
-    ]
-   },
-   {
-    "title": "A flag with a forked tail.",
-    "text": "**Ohio's flag** is the only U.S. state flag that is not a rectangle. It is a swallowtail burgee, designed by Cleveland architect John Eisenmann and first flown at the 1901 Pan-American Exposition in Buffalo before becoming official in 1902. The white O stands for both the Northwest Territory and the state's initial, the red circle inside suggests a buckeye, 13 stars honor the original states, and 4 more mark Ohio as the fourth state to join after them.",
-    "links": [
-     {
-      "text": "Eisenmann's flag",
-      "url": "https://www.ohiohistory.org/eisenmanns-flag/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Retail sales came in flat this morning, rather like my first soufflé. The core, however, managed to rise, which is more than the soufflé ever did."
-   }
-  ]
- },
- "2026-12-15": {
-  "date": "Tuesday Dec 15, 2026",
-  "intro": "Good morning. It is a cold, cloudy Tuesday in Tipp City, the kind of gray that makes a second cup of anything seem reasonable. Oracle's numbers landed better than feared overnight, the House takes another run at the defense bill, and Buffalo carries the MAC flag into a bowl game in Texas tonight.",
-  "items": [
-   {
-    "title": "First, the weather, gray and cold with a wintry Thursday.",
-    "text": "**Tipp City** stays cloudy and chilly today, with a slight chance of a few flurries before 3:00 tonight. Wednesday turns bright, and Thursday brings a mix of rain and snow that should leave little or nothing on the ground.\n\n**The Upper Midwest and Northeast** keep the snow coming, with heavier snow for Upstate New York and interior New England on Wednesday and another round for Chicago, Minneapolis and Green Bay on Thursday.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "Midwest snow",
-      "url": "https://weather.com/2026/12/15/forecast/national/midwest-first-snow-of-season-indiana-michigan"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "35° / 21°",
-       "Cloudy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Wednesday",
-      "lines": [
-       "35° / 23°",
-       "Sunny"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Thursday",
-      "lines": [
-       "39° / 27°",
-       "Rain and\nsnow likely"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and Oracle has answered.",
-    "text": "**Wall Street** opens after a Monday that started green and finished red, with chip makers and big banks doing most of the damage as worries about paying for the AI build-out returned. The S&P 500 slipped back below 7,000, and Nvidia ended a few cents above its 52-week low.\n\n**Oracle** beat on both revenue and earnings, with cloud infrastructure sales more than doubling, and said it is fully funded through fiscal 2030. The cash burn and a shrinking backlog tempered the cheer, but the shares were up about 6% before the bell. Producer prices came in this morning softer at the headline, thanks to a plunge in gasoline, but the core reading ran hotter than expected. Retail sales arrive Wednesday and Micron reports Thursday.\n\n**Tesla** bounced back, lifted by the FSD v15.1.1 rollout and China appearing on its list of markets for monthly FSD subscriptions, though Tesla's Chinese site has not yet confirmed it. A European Union committee may vote today on approving Tesla's driver assistance across the bloc. **SpaceX** quietly logged a fifth straight gain against a falling market.",
-    "links": [
-     {
-      "text": "Monday's close, from CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Oracle earnings",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-     },
-     {
-      "text": "Producer prices",
-      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-     },
-     {
-      "text": "Tesla's rally",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598"
-     },
-     {
-      "text": "SpaceX's streak",
-      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-15-2026/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "6,984.58",
-       "-1.15% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,308.75",
-       "-1.18% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "48,499.55",
-       "-1.01% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tesla",
-      "lines": [
-       "$362.57",
-       "+3.84% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SpaceX",
-      "lines": [
-       "$146.95",
-       "+1.51% Mon"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In politics, a defense bill redo and dinner with Xi.",
-    "text": "**The House** tries again on the defense bill and the FISA spy-powers renewal, this time under two separate rules after last week's combined rule collapsed, with votes possible as soon as today. The FISA extension has been shortened to Sept. 30, 2027 to win over critics. The Senate is still the hard part, where Democrats want limits on Iran war funding, and Sen. Tim Kaine says the White House told Republican negotiators to keep working despite the president's veto threat.\n\n**President Trump** closes the G20 at Doral with a push for more energy production and a social dinner for Xi Jinping tonight. His trade chief says the US-China trade truce, due to expire Jan. 10, is likely to be extended, and when Putin said by video that he is open to a peaceful settlement in Ukraine, European leaders told him he alone could end the war.",
-    "links": [
-     {
-      "text": "NDAA and FISA redo",
-      "url": "https://rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa"
-     },
-     {
-      "text": "G20, day 2",
-      "url": "https://apnews.com/article/trump-g20-xi-ai-russia-ukraine-f8d79142d5e13539b1661991a771e148"
-     },
-     {
-      "text": "China trade truce",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension"
-     }
-    ]
-   },
-   {
-    "title": "Sports, a MAC bowl tonight and a new No. 1 on the hardwood.",
-    "text": "**Buffalo** opens the MAC's bowl run tonight in the Frisco Football Classic against North Texas at 9:00 on ESPN, indoors at the Cowboys' Ford Center. The Bulls tied a program record with seven straight wins this fall and are chasing their first 10-win season, led by MAC Offensive Player of the Year Messiah Burch.\n\n**The NFL** turns toward Week 15 with a busy injury list. Patrick Mahomes says his hamstring will be ready for the Patriots, while New England will be without Drake Maye, who is still nursing his fibula. Tucker Kraft's knee turned out to be a significant MCL tear, and the Packers expect surgery and the end of his season. The Rams have no plans yet to open Davante Adams' practice window.\n\n**College basketball** has a new No. 1. Illinois tops the AP poll for the first time since the 2004-05 season, with No. 2 Texas and No. 3 Houston behind it, and No. 5 LSU has its best ranking in 20 years. The Ohio Bobcats are at Ball State Wednesday at 7:00 on ESPN+.",
-    "links": [
-     {
-      "text": "Frisco Football Classic",
-      "url": "https://friscofootballclassic.com/buffalo-and-north-texas-selected-to-play-in-2026-frisco-football-classic/"
-     },
-     {
-      "text": "Week 15 injuries",
-      "url": "https://www.thebiglead.com/patrick-mahomes-drake-maye-injury-updates-tuesday-nfl-week-15/"
-     },
-     {
-      "text": "AP Top 25",
-      "url": "https://apnews.com/article/college-basketball-rankings-1916e6006e40d65ad7ed7b268f7c4c2f"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Tue 9:00 ET · ESPN",
-      "lines": [
-       "BUF Bulls",
-       "(9-4) o57.5",
-       "UNT Mean Green",
-       "(8-5) -12.5"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Dunesday looms and Narnia shows its lion.",
-    "text": "**Dunesday** is three days out, and theaters are bracing for what could be the biggest weekend ever. Forecasts have Avengers: Doomsday near $400 million and Dune: Part Three around $100 million, roughly twice Barbenheimer, and some theaters plan to run films around the clock.\n\n**Narnia: The Magician's Nephew**, Greta Gerwig's film with Daniel Craig and Emma Mackey, has a new trailer with the first full look at Aslan. It opens in theaters worldwide on Feb. 12.\n\n**The Saint** is coming back, with Gore Verbinski attached to direct a new take on Simon Templar for Paramount from a script by Prey writer Patrick Aison.\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Dunesday",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/"
-     },
-     {
-      "text": "Narnia trailer",
-      "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer"
-     },
-     {
-      "text": "The Saint",
-      "url": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dunesday",
-      "lines": [
-       "Fri Dec 18",
-       "3 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, Saturday's tasting and lights through the 23rd.",
-    "text": "Piqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, a giant scorpion, a tattletale field and lucky drummers.",
-    "text": "**Praearcturus gigas** has been confirmed as the largest scorpion ever, about a meter long with pincers over 6 inches, prowling Britain 415 million years ago, before trees existed. It was misfiled as a giant woodlouse in 1871, and flap-like structures hint that it moved between water and land.\n\n**A color-changing coating** from Germany's Fraunhofer IAP shifts hue under pressure, so a printed playing surface could show exactly where a ball landed. The same trick could flag a helmet that has taken one hit too many.\n\n**The Spinal Tap curse** has been tested in the BMJ's Christmas issue. Across more than 614,000 heavy metal musicians, drummers actually died at the lowest rate, and vocalists at the highest.",
-    "links": [
-     {
-      "text": "Giant scorpion",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-     },
-     {
-      "text": "Color-changing coating",
-      "url": "https://newatlas.com/materials/mechanochromic-coating-sports-disputes/"
-     },
-     {
-      "text": "Spinal Tap curse",
-      "url": "https://phys.org/news/2026-12-spinal-drummers-dont-die-higher.html"
-     }
-    ]
-   },
-   {
-    "title": "A word to hang over the doorway.",
-    "text": "**Mistletoe** is, by its roots, a twig with an unfortunate past. The Old English mistiltan joins mistel, the plant, to tan, meaning twig. Mistel itself may trace to an old root meaning to urinate, likely because birds spread the seeds in their droppings, which makes it a cousin of the word mist. The kissing custom was already familiar enough for Washington Irving to write about it.",
-    "links": [
-     {
-      "text": "Mistletoe",
-      "url": "https://www.etymonline.com/word/mistletoe"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Oracle burned through billions in cash last quarter and announced that it is fully funded. At Thursday's $10 poker table, I believe that is called a bluff."
-   }
-  ]
- },
- "2026-12-14": {
-  "date": "Monday Dec 14, 2026",
-  "intro": "Good morning, and happy Monday. It is a cold, gray rain in Tipp City, a good day to keep the umbrella close. Wall Street reopens with Oracle's earnings after the close, world leaders are gathering in Miami for the G20, and Monday Night Football sends the Steelers to Jacksonville.",
-  "items": [
-   {
-    "title": "First, the weather, rain all day and a cold clear-out.",
-    "text": "**Tipp City** has steady rain today that may turn to a little snow after 1:00 tonight, with little or no accumulation, then a cold, bright Wednesday.\n\n**The nation's soggy middle and South** are still working through the big storm, and the first snow of the season is falling across parts of Indiana and Lower Michigan.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "50° / 29°",
-       "Rain, then\nrain and snow"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Tuesday",
-      "lines": [
-       "37° / 20°",
-       "Mostly cloudy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Wednesday",
-      "lines": [
-       "35° / 23°",
-       "Sunny"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and Oracle reports tonight.",
-    "text": "**Wall Street** opens after a second straight losing week, with futures pointing higher this morning. Friday's rebound in tech steadied things after Thursday's sell-off over how the AI build-out will be paid for.\n\n**Oracle** reports after the close, and analysts are watching its cloud growth, data-center financing and spending, with options pricing in a swing of nearly 15%. Producer prices arrive Tuesday, retail sales Wednesday, and Micron on Thursday.\n\n**SpaceX** stock jumped on Friday as the Tesla merger talks ended, and Tesla has been busy with Cybercab rides in Miami. Starship Flight 16 is listed for no earlier than Dec 20.",
-    "links": [
-     {
-      "text": "Friday's close, from CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-     },
-     {
-      "text": "Oracle earnings preview",
-      "url": "https://www.marketwatch.com/story/oracle-seen-posting-lower-2q-profit-as-investors-scrutinize-data-center-buildout-earnings-preview-b07a29a5"
-     },
-     {
-      "text": "SpaceX and Tesla",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,066.17",
-       "+0.28% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,587.96",
-       "+1.09% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "48,993.88",
-       "-0.31% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tesla",
-      "lines": [
-       "$349.17",
-       "+0.37% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SpaceX",
-      "lines": [
-       "$144.76",
-       "+3.98% Fri"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In politics, a G20 in Miami and a crowded last week for Congress.",
-    "text": "**President Trump** hosts the two-day G20 summit at his Doral resort in Miami, with a dinner with Xi Jinping and a Vietnam trade deal expected, though little is expected on China. Zelenskyy and Saudi Crown Prince Mohammed bin Salman are among the absences, and Putin joins by video.\n\n**Congress** has its last week of the year to pass the defense bill, a FISA renewal and the farm bill. Trump has threatened a veto if the defense bill restricts funding for offensive operations against Iran, which Senate Democrats want, and a miss would break a 65-year streak of on-time passage.",
-    "links": [
-     {
-      "text": "G20 in Miami",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-     },
-     {
-      "text": "Year-end bills",
-      "url": "https://www.politico.com/newsletters/inside-congress/2026/12/14/year-end-bills-wait-on-defense-deal-01209111"
-     },
-     {
-      "text": "Veto threat",
-      "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, Monday night in Jacksonville and a Heisman aftermath.",
-    "text": "**The NFL** closes Week 14 with the Steelers at the Jaguars at 8:15 tonight on ESPN. Elsewhere, Bears linebacker Devin Bush is feared to have an MCL sprain and is expected to miss several games, and Packers tight end Tucker Kraft hurt his knee in Sunday's game in a way that could end his season, though Green Bay does not believe it is serious.\n\nOn the trade front, the Jets may consider moving running back Breece Hall after Braelon Allen's breakout, and the Cowboys see receiver George Pickens' return as a 50-50 proposition.\n\n**College football** has Ohio State receiver Jeremiah Smith as this year's Heisman winner, and quarterback Julian Sayin is coming back for another season.\n\n**College basketball** has Houston at No. 1 in the latest poll, with Illinois and Texas behind it. The Ohio Bobcats visit Ball State on Wednesday at 7:00 on ESPN+, and the women's team is at Southern Illinois today at noon.",
-    "links": [
-     {
-      "text": "Monday Night Football",
-      "url": "https://www.espn.com/nfl/story/_/id/50753729/steelers-vs-jaguars-watch-monday-night-football-week-14"
-     },
-     {
-      "text": "Devin Bush",
-      "url": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain"
-     },
-     {
-      "text": "Tucker Kraft",
-      "url": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/"
-     },
-     {
-      "text": "Breece Hall",
-      "url": "https://www.profootballrumors.com/2026/12/jets-could-consider-breece-hall-trade-after-braelon-allen-breakout"
-     },
-     {
-      "text": "Heisman",
-      "url": "https://www.landgrantholyland.com/ohio-state-news/128097/ohio-state-football-jeremiah-smith-heisman-trophu-julian-sayin-return"
-     },
-     {
-      "text": "Ohio at Ball State",
-      "url": "https://ohiobobcats.com/game-center/9884"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, a quiet box office before Dunesday.",
-    "text": "**Zero A.D.: The Birth of Christ** opened at No. 1 for the weekend, ahead of The Hunger Games: Sunrise on the Reaping in its fourth week and Focker In-Law in third. Disney's Hexed was fourth. The whole top 25 was down about 19% from last weekend as theaters wait for Dune: Part Three.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Weekend box office",
-      "url": "https://apnews.com/article/zero-ad-hunger-games-box-office-8fba3f81d81f5d8bc26acfedf1820378"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Zero A.D.",
-      "lines": [
-       "$14.02M",
-       "opening"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Hunger Games",
-      "lines": [
-       "$13.18M",
-       "week 4"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Focker In-Law",
-      "lines": [
-       "$6.00M",
-       "week 3"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dune: Part Three",
-      "lines": [
-       "Fri Dec 18",
-       "4 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, a tasting Saturday and lights nightly.",
-    "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
-   },
-   {
-    "title": "From the science desk, an immortal jellyfish and a mole-rat queen.",
-    "text": "**Turritopsis dohrnii**, the so-called immortal jellyfish, can reverse its development and escape aging, and biologists now have a genomic explanation for how it does it.\n\n**Naked mole-rat queens** keep other females from breeding with a chemical signal, isopropyl myristate, which solves a long-standing mystery of how their colonies work.\n\n**A New Zealand fossil whale**, Olympicetus kahurangi, suggests that early toothed whales did not have modern dolphin-style echolocation.",
-    "links": [
-     {
-      "text": "Immortal jellyfish",
-      "url": "https://www.nature.com/articles/d41586-026-04041-8"
-     },
-     {
-      "text": "Naked mole-rat queens",
-      "url": "https://www.nature.com/articles/d41586-026-03737-1"
-     },
-     {
-      "text": "Fossil whale",
-      "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html"
-     }
-    ]
-   },
-   {
-    "title": "A war that ended with a booby prize.",
-    "text": "On this day in 1836, the **Toledo War** quietly ended when Michigan accepted a deal that gave Ohio the Toledo Strip, in return for statehood and the Upper Peninsula, which was then considered close to worthless.",
-    "links": [
-     {
-      "text": "Toledo War",
-      "url": "https://en.wikipedia.org/wiki/Toledo_War"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Tonight's rain may turn to snow after 1:00 AM. Captain Picard has already given the order: \"Make it slush.\""
-   }
-  ]
- },
- "2026-12-13": {
-  "date": "Sunday Dec 13, 2026",
-  "intro": "Good morning, and happy Sunday. It is a gray, wet morning in Tipp City, a fine excuse to settle in with the football slate. The Bills visit the Packers tonight at 8:20, and Wall Street reopens tomorrow with Oracle's earnings on deck after a rough week.",
-  "items": [
-   {
-    "title": "First, the weather, a soggy Sunday and a cold turn.",
-    "text": "**Tipp City** has rain all day and tonight, a good afternoon for staying in, and the cold arrives behind it, with a chance of flakes by Tuesday.\n\n**The Gulf Coast and the Southeast** are soaked by a big storm, with flash flooding the main worry in Florida. Snow of 1 to 5 inches is forecast from the Ozarks through Illinois and Indiana into Lower Michigan Sunday night, the first of the season for some.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "The big storm",
-      "url": "https://www.foxweather.com/weather-news/powerful-storm-sweep-across-25-states-severe-weather-flooding-snow"
-     },
-     {
-      "text": "Midwest snow",
-      "url": "https://weather.com/2026/12/13/forecast/national/midwest-first-snow-of-season-indiana-michigan"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "49° / 41°",
-       "Rain"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Monday",
-      "lines": [
-       "48° / 30°",
-       "Rain, then\nrain and snow"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Tuesday",
-      "lines": [
-       "36° / 19°",
-       "Slight chance\nof snow"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed, and a heavy week ahead.",
-    "text": "**Wall Street** is closed today, and futures reopen at 6:00 tonight. After last week's slide, traders have lost hope for a year-end rally, and the week leans on inflation data and AI earnings.\n\n**Oracle** reports Monday after the close, with its cloud growth and data-center spending the main questions. Producer prices come Tuesday and retail sales Wednesday. **Micron** reports Thursday, a read on memory pricing, alongside the ECB and Bank of England rate decisions, and Friday brings the last triple witching of the year.\n\n**SpaceX** stock has Starship Flight 16 to watch. Both stages have completed full-duration static fires, and FAA airspace notices point to no earlier than Dec 20, though SpaceX has not announced a date.",
-    "links": [
-     {
-      "text": "Week ahead, from CNBC",
-      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
-     },
-     {
-      "text": "Starship Flight 16",
-      "url": "https://wetalktesla.com/2026/12/13/spacex-booster-23-static-fire-starship-flight-16/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Mon Dec 14",
-      "lines": [
-       "Oracle earnings",
-       "after the close"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Tue Dec 15",
-      "lines": [
-       "Producer prices"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Wed Dec 16",
-      "lines": [
-       "Retail sales"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Thu Dec 17",
-      "lines": [
-       "Micron earnings",
-       "ECB and BoE"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the stopgap is signed.",
-    "text": "**President Trump** signed the stopgap funding bill on Saturday, which keeps most federal agencies funded through March 19 and sets up the next spending fight then.",
-    "links": [
-     {
-      "text": "Trump signs the bill",
-      "url": "https://apnews.com/article/trump-government-shutdown-funding-march-deadline-f13c82f6a5b1f25e14dc8a0cf4792a03"
-     }
-    ]
-   },
-   {
-    "title": "Sports, a full NFL Sunday and bowl season under way.",
-    "text": "**The NFL** has a 1:00 slate with Chiefs at Bengals, Buccaneers at Ravens, Titans at Lions and Colts at Eagles on FOX, and Bears at Dolphins, Falcons at Browns and Broncos at Jets on CBS. Chargers at Raiders follows at 4:05, Giants at Seahawks and Rams at 49ers at 4:25, and Bills at Packers closes the day on NBC at 8:20.\n\nOn the injury front, Bears running back D'Andre Swift is out with a knee injury, and Lions running back Jahmyr Gibbs is unlikely to play with his ankle. For the 49ers, receivers Mike Evans and Deebo Samuel are expected to play, as is Falcons tight end Kyle Pitts.\n\n**College football** is in bowl season, and the playoff's top seeds are Georgia, Utah, Notre Dame and Wake Forest. Ohio State is not in the bracket, and its season is over. The next ranked bowl is No. 13 Alabama against Cincinnati on Friday, Dec 18.\n\n**The Bobcats** host Kent State-Tuscarawas at 4:00 on ESPN+, then visit Ball State on Wednesday at 7:00.",
-    "links": [
-     {
-      "text": "NFL Week 14 guide",
-      "url": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more"
-     },
-     {
-      "text": "Sunday injuries",
-      "url": "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season"
-     },
-     {
-      "text": "Playoff bracket",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-06/college-football-playoff-bracket-schedule-rankings-seeds"
-     },
-     {
-      "text": "Ohio basketball",
-      "url": "https://ohiobobcats.com/news/2026/12/12/ohio-mens-basketball-set-to-host-kent-state-tuscarawas-sunday-afternoon"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sun 8:20 ET · NBC",
-      "lines": [
-       "Buffalo Bills",
-       "(10-2)",
-       "Green Bay Packers",
-       "(7-5)"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Sun 4:00 ET · ESPN+",
-      "lines": [
-       "Kent State-Tuscarawas",
-       "(7-7)",
-       "Ohio Bobcats",
-       "(5-3)"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Neuromancer gets a date.",
-    "text": "**Neuromancer** is Apple TV's 10-episode adaptation of William Gibson's novel, starring Callum Turner, and a new trailer shows it premiering Jan 22, 2027.\n\n**Ray Gunn** is Brad Bird's animated sci-fi film for Netflix, with Sam Rockwell and Scarlett Johansson, and it arrives Friday Dec 18.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Neuromancer trailer",
-      "url": "https://www.themoviebox.net/p/tv-trailers-of-the-week-a-knight-of-the-seven-kingdoms-the-spot-harry-potter-bloodaxe-criminal-neuromancer"
-     },
-     {
-      "text": "Ray Gunn",
-      "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "lines": [
-       "Fri Dec 18",
-       "5 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, a tasting next Saturday.",
-    "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
-   },
-   {
-    "title": "From the science desk, a stretched cantilever and fiber-borne entanglement.",
-    "text": "**Physicists at MIT** squeezed the largest object yet, a micrometer-scale cantilever, close to a quantum state, pushing quantum behavior up toward things you could almost see.\n\n**Fermilab-led researchers** sent entangled photons more than 30 miles over standard fiber carrying ordinary internet traffic, which suggests quantum networks may not need their own cables.\n\n**Samples from asteroid Bennu** hold polyphosphates, chains of phosphate up to 7 units long, in what looks like the residue of phosphorus-rich brines on the asteroid's parent body.",
-    "links": [
-     {
-      "text": "Squeezing the largest object",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
-     },
-     {
-      "text": "Quantum networking",
-      "url": "https://news.fnal.gov/2026/12/fermilab-led-research-takes-the-noise-out-of-quantum-networking/"
-     },
-     {
-      "text": "Bennu polyphosphates",
-      "url": "https://www.nature.com/articles/s41550-026-03037-8"
-     }
-    ]
-   },
-   {
-    "title": "A pope who quit.",
-    "text": "On this day in 1294, **Pope Celestine V** resigned after only five months in office, hoping to return to life as a hermit. It was one of the earliest papal resignations on record, and a precedent that was cited again more than seven centuries later.",
-    "links": [
-     {
-      "text": "This day in history",
-      "url": "https://www.history.com/this-day-in-history/december-13"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "The rain told the snow on Monday night, \"Please, don't flake on me now.\""
-   }
-  ]
- },
- "2026-12-12": {
-  "date": "Saturday Dec 12, 2026",
-  "intro": "Good morning, and happy Saturday. It is a bright, mild morning in Tipp City, a pleasant condition for an evening out. The Army-Navy game kicks off at 3:00 and the Heisman ceremony follows at 7:00, while Bodega Market's Holiday Wine Show fills your evening. Wall Street is closed, and it was a bruising week.",
-  "items": [
-   {
-    "title": "First, the weather, a mild Saturday before the rain.",
-    "text": "**Tipp City** enjoys sunshine today, then rain settles in Sunday and lingers through Monday, with a few flakes possible Monday night.\n\n**The southern Plains and the Gulf Coast** are the active spots this weekend, with snow in the southern High Plains and the northern Rockies, and heavy rain and thunderstorms along the central Gulf Coast.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "Weekend storms",
-      "url": "https://www.theweather.com/news/forecasts/winter-storms-and-severe-weather-to-impact-several-states-this-weekend.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "54° / 43°",
-       "Mostly sunny"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Sunday",
-      "lines": [
-       "49° / 40°",
-       "Light rain"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Monday",
-      "lines": [
-       "47° / 28°",
-       "Light rain, flurries\nlate"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed after a week to forget.",
-    "text": "**Wall Street** is closed for the weekend after a week in which all five major indexes finished lower. Thursday's 3% drop in the Nasdaq over worries about the AI buildout was followed by a partial Friday rebound as oil prices tumbled and chip stocks bounced. Federal Reserve governors Lisa Cook and Christopher Waller then talked up the prospect of more rate hikes in 2027, which took some steam out of the late session. The S&P 500 bank index slipped into a bear market, now more than 20% below its August record.\n\n**Nvidia** gained on Friday but still lost more than 8% on the week.\n\n**SpaceX** had a strong Friday on volume well above its average, helped by launch progress, while **Tesla** edged higher. Next week brings producer prices on Tuesday and retail sales on Wednesday, plus the final triple witching of the year on Friday.",
-    "links": [
-     {
-      "text": "Friday's close, from Reuters",
-      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops"
-     },
-     {
-      "text": "SpaceX",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,066.17",
-       "+0.28% Fri",
-       "-3.16% week"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,587.96",
-       "+1.09% Fri",
-       "-2.48% week"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "48,993.88",
-       "-0.31% Fri",
-       "-3.48% week"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$349.17",
-       "+0.37% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$144.76",
-       "+3.98% Fri"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the shutdown is averted.",
-    "text": "**The Senate** passed the House's stopgap funding bill late Friday, 82-14, which keeps most of the government funded through March 19 and sends it to President Trump, who has said he will sign it. Senator Rick Scott held things up for hours seeking a vote on permanent daylight saving time, then lifted his hold after talking with Trump and Majority Leader Thune, though he says he expects a vote on his bill before the year ends. An amendment to restrict funding for the Iran war never got a vote.",
-    "links": [
-     {
-      "text": "Senate passes funding bill",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-     },
-     {
-      "text": "How it unfolded",
-      "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with Army-Navy, the Heisman and a Sunday slate.",
-    "text": "**Army-Navy** is at 3:00 on CBS at MetLife Stadium, the rivalry's first return to the Meadowlands since 2021. Navy has won three straight, and both defenses have had a rough year. At 7:00 on ABC the Heisman ceremony comes from New York, with Ohio State's Jeremiah Smith up against Utah's Devon Dampier, Wake Forest's Gio Lopez and Miami's Darian Mensah. Ohio State is No. 22 in this week's AP poll, and Notre Dame is No. 3.\n\n**College basketball** has Ohio State at Notre Dame at 2:30 on the ACC Network, with the Buckeyes looking to bounce back. The Bobcats host Kent State-Tuscarawas on Sunday, then visit Ball State on Wednesday at 7:00.\n\n**The NFL** has Bills at Packers on Sunday night at 8:20. Lions tight end Sam LaPorta agreed to a four-year, $76 million extension, and running back Jahmyr Gibbs is questionable with his ankle. Bengals quarterback Joe Burrow has no injury designation for Sunday's game against Kansas City, and Rams and 49ers meet at 4:25 with receiver Mike Evans questionable for San Francisco.\n\n**Baseball** is quiet because of the lockout, which has canceled the Winter Meetings, so only minor-league moves are allowed.",
-    "links": [
-     {
-      "text": "Army-Navy",
-      "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
-     },
-     {
-      "text": "Heisman weekend",
-      "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/"
-     },
-     {
-      "text": "Ohio State at Notre Dame",
-      "url": "https://ohiostatebuckeyes.com/news/2026/12/10/mens-basketball-buckeyes-head-to-south-bend-to-take-on-notre-dame-saturday"
-     },
-     {
-      "text": "NFL roundup",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
-     },
-     {
-      "text": "MLB lockout",
-      "url": "https://lowerbuckstimes.com/2026/12/11/phillies-lockout-winter-meetings-cancelled-offseason-needs-december-2026/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sat 3:00 ET · CBS",
-      "lines": [
-       "Army Black Knights",
-       "(6-5) o37.5",
-       "Navy Midshipmen",
-       "(5-6) -3"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Sat 2:30 ET · ACCN",
-      "lines": [
-       "Ohio State Buckeyes",
-       "(6-4)",
-       "Notre Dame Fighting Irish",
-       "(9-3)"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Heisman ceremony",
-      "lines": [
-       "Sat 7:00 ET",
-       "ABC"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Sun 8:20 ET",
-      "lines": [
-       "Buffalo Bills",
-       "(10-2)",
-       "Green Bay Packers",
-       "(7-5)"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Night City heads to Netflix.",
-    "text": "**Cyberpunk: Night City Stories** is an eight-episode animated anthology set in the Cyberpunk 2077 universe, announced at The Game Awards for Netflix in 2027. Keanu Reeves returns as Johnny Silverhand, and the stories come from animation studios around the world.\n\n**Planeswalker** is an animated Magic: The Gathering series, also coming to Netflix in 2027, with no date yet.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Night City Stories",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686"
-     },
-     {
-      "text": "Planeswalker",
-      "url": "https://www.netflix.com/tudum/articles/planeswalker-magic-the-gathering-series-release-date-news"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "lines": [
-       "Fri Dec 18",
-       "6 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, a wine show tonight and holiday lights ahead.",
-    "text": "**Holiday Lights at Lost Creek Reserve**, 2385 OH-41, Troy, is a mile of lit woods and farm lanes, open nightly from 6:00 to 9:00 PM through Dec 23, at $10 per car, cash only.\n\n**Photos with Santa** at Piqua Center, 987 E Ash St, Piqua, continues Fri Dec 18 from 4:00 to 8:00 PM, with photo packages starting at $20.\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person",
-    "links": [
-     {
-      "text": "Holiday Lights at Lost Creek",
-      "url": "https://www.homegrowngreat.com/event/holiday-lights-at-lost-creek-reserve/2026-12-18/"
-     },
-     {
-      "text": "Photos with Santa",
-      "url": "https://events.yodel.today/troy-oh/event/Piqua-Center/Photos-With-Santa/6ad30215317da6cf9d882e9d"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a horse's sulphur trick and a farmer's friend.",
-    "text": "**Horses** appear to run partly on sulphur. A study in Nature Communications finds that horses and donkeys carry a duplicated gene that helps their cells make reactive sulphur compounds, which boost mitochondrial respiration, and cells without it lose nearly 50% of that output.\n\n**The southern hairy-nosed wombat** may be a farmer's friend, according to the University of New England. Its digging cut soil compaction by up to 78% and raised water infiltration by up to 295% in South Australia's dry rangelands.",
-    "links": [
-     {
-      "text": "Horse energy study",
-      "url": "https://www.natureasia.com/en/info/press-releases/detail/9498"
-     },
-     {
-      "text": "Wombat study",
-      "url": "https://www.une.edu.au/about-une/news-and-events/news/2026/12/southern-hairy-nosed-wombat-found-to-deliver-key-environmental-benefits"
-     }
-    ]
-   },
-   {
-    "title": "A thief in a hotel.",
-    "text": "On this date in 1913, **Vincenzo Peruggia** was arrested at a Florence hotel, a day after he showed the stolen Mona Lisa to a local dealer and the Uffizi's director, who recognized it as the original. The painting had been missing from the Louvre since 1911.",
-    "links": [
-     {
-      "text": "Mona Lisa recovered",
-      "url": "https://www.history.com/this-day-in-history/december-12/mona-lisa-recovered-in-florence"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "What is a bear market's favorite carol? Let It Slow, Let It Slow, Let It Slow."
-   }
-  ]
- },
- "2026-12-11": {
-  "date": "Friday Dec 11, 2026",
-  "intro": "Good morning, and happy Friday. It is a crisp, bright start in Tipp City, a fine morning to be a carbon-based life form. Wall Street had its worst day in weeks on Thursday, the Senate has until midnight to keep the government open, and Saturday brings the Heisman ceremony and Army-Navy.",
-  "items": [
-   {
-    "title": "First, the weather, cold and bright, then wet by Sunday.",
-    "text": "**Tipp City** gets a cold but sunny day, a mild and breezy Saturday, and then rain moving in overnight into Sunday that lingers into Monday, with a rain and snow mix possible Monday night.\n\n**The Cascades and northern Rockies** are the active corner, with heavy mountain snow and strong winds in Montana. No severe thunderstorms are expected anywhere in the country today.",
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-     },
-     {
-      "text": "Weather Prediction Center",
-      "url": "https://www.wpc.ncep.noaa.gov/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "42° / 31°",
-       "Mostly sunny"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Saturday",
-      "lines": [
-       "54° / 43°",
-       "Increasing clouds,\nrain late"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Sunday",
-      "lines": [
-       "47° / 39°",
-       "Rain"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open after a rough Thursday.",
-    "text": "**Stocks** took a hard fall on Thursday as sticky inflation met worries about the debt-fueled AI buildout, with the S&P 500 now about 10% below its all-time high. The dollar jumped and gold snapped a six-day winning streak. Futures this morning are roughly flat as chip stocks try to bounce.\n\n**Nvidia** is at the center of it, with the fallout from its delayed filing, export-control and investigation disclosures, and a financing squeeze among the AI data-center companies it backs. Its stock has given back the entire bump from Jensen Huang's surprise return.\n\n**SpaceX** rose for a third straight session while the major indexes sank, helped by a 7-2 Cochise County zoning vote on its planned $50 billion Colossus 3 data center in Arizona, which still needs a binding county deal, a building permit and state power authorization. **Tesla** slipped slightly.",
-    "links": [
-     {
-      "text": "Thursday's close",
-      "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941"
-     },
-     {
-      "text": "Nvidia",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
-     },
-     {
-      "text": "SpaceX",
-      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-11-2026/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,046.57",
-       "-2.91% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "23,334.34",
-       "-3.03% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Dow",
-      "lines": [
-       "49,148.59",
-       "-3.13% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$347.87",
-       "-0.33% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$139.22",
-       "+0.90% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "10-year yield",
-      "lines": [
-       "4.93%",
-       "Thu close"
-      ],
-      "align": "left"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the Senate races the midnight deadline.",
-    "text": "**The Senate** holds a procedural vote at 11:45 this morning on the House-passed stopgap that funds the government through March 19. That vote is expected to clear, but a final vote before midnight needs every senator to agree to skip the 30 hours of debate, so a brief shutdown early Saturday is still possible if anyone objects.\n\nMajority Leader Thune gave up on his larger package, which would have carried the defense authorization and the farm bill. Export controls, a topic raised by the scrutiny of Nvidia, were among the add-ons left behind.",
-    "links": [
-     {
-      "text": "Senate vote",
-      "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-     },
-     {
-      "text": "Funding standoff",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Funding deadline",
-      "lines": [
-       "Tonight",
-       "Midnight"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Procedural vote",
-      "lines": [
-       "11:45 AM ET",
-       "60 needed"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Sports, with Army-Navy, the Heisman and a Sunday slate.",
-    "text": "**College football** has a big Saturday. Army and Navy meet at 3:00 on CBS at MetLife Stadium. Army is already bowl-eligible and bound for the Military Bowl, while Navy needs this game for its sixth win to get a bowl of its own. That evening at 7:00 the Heisman ceremony airs from New York, with Ohio State's Jeremiah Smith the overwhelming favorite among four finalists.\n\n**College basketball** has Ohio State at Notre Dame on Saturday afternoon. Neither team is ranked. Houston and Illinois still sit 1 and 2 in this week's AP poll. Ohio's Bobcats host Kent State-Tuscarawas on Sunday at 4:00.\n\n**The NFL** has Kansas City at Cincinnati and Tampa Bay at Baltimore among the Sunday games, with Jacksonville at Pittsburgh on Monday night. Lions running back Jahmyr Gibbs is still sidelined with an ankle sprain and may sit out against Tennessee, while linebacker Bobby Wagner is joining Detroit's active roster. Chargers linebacker Daiyan Henley is week to week with a knee injury after a failed Broncos trade.",
-    "links": [
-     {
-      "text": "Army-Navy",
-      "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa"
-     },
-     {
-      "text": "Bobby Wagner to the Lions",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-to-sign-to-lions-53-man-roster-play-against-titans"
-     },
-     {
-      "text": "Ohio vs Kent State-Tuscarawas",
-      "url": "https://ohiobobcats.com/game-center/9953"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Sat 3:00 ET · CBS",
-      "lines": [
-       "Army Black Knights",
-       "(6-5)",
-       "Navy Midshipmen",
-       "(5-6)"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Sat 2:30 ET",
-      "lines": [
-       "Ohio State Buckeyes",
-       "(6-4)",
-       "Notre Dame Fighting Irish",
-       "(9-3)"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Heisman ceremony",
-      "lines": [
-       "Sat 7:00 ET",
-       "ABC"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Colin Farrell heads to Amazon and Einstein gets a trailer.",
-    "text": "**We Begin at the End** is a new drama series at Prime Video starring Colin Farrell.\n\n**Einstein** is a new CBS series with Matthew Gray Gubler and Melissa Fumero as an unlikely duo, and it now has a trailer.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "We Begin at the End",
-      "url": "https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/"
-     },
-     {
-      "text": "Einstein",
-      "url": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/"
-     }
-    ],
-    "boxes": [
-     {
-      "title": "Dune: Part Three",
-      "lines": [
-       "Fri Dec 18",
-       "7 days"
-      ],
-      "align": "center"
-     }
-    ]
-   },
-   {
-    "title": "Around town, a speakeasy tonight and a wine show Saturday.",
-    "text": "Holiday Hideaway, downtown Tipp City · Roaring Twenties speakeasy night · Fri Dec 11 · $75 per person presale\n\nBodega Market, Tipp City · Holiday Wine Show · Sat Dec 12, 6:00 PM · $125 per person · **going**\n\nThe Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 PM · $15 per person"
-   },
-   {
-    "title": "From the science desk, a clam in a throat, a spider in mud and a battery that lasts.",
-    "text": "**A tiny new clam** lives inside the throat of a deep-sea sea urchin, according to Australia's CSIRO, which described the species this month.\n\n**A newly described spider** in Thailand covers itself in mud to stay hidden on the forest floor.\n\n**A new solid electrolyte** from Seoul National University melts during battery assembly to fill the gaps between electrodes, then solidifies. Cells built with it kept about 80% of their capacity after 5,900 high-voltage cycles without heavy external pressure.",
-    "links": [
-     {
-      "text": "Urchin clam",
-      "url": "https://www.csiro.au/en/news/All/News/2026/December/New-species-of-clam-found-in-urchin-throat"
-     },
-     {
-      "text": "Mud spider",
-      "url": "https://www.discovermagazine.com/newly-discovered-spider-covers-itself-in-mud-to-stay-hidden-on-the-forest-floor-50037"
-     },
-     {
-      "text": "Solid-state battery",
-      "url": "https://www.science.org/doi/10.1126/science.aei8355"
-     }
-    ]
-   },
-   {
-    "title": "A king by another name.",
-    "text": "On this evening in 1936, **Edward VIII** gave his farewell broadcast from Windsor Castle, having already signed away the throne. BBC chief Sir John Reith introduced him with \"This is Windsor Castle. His Royal Highness Prince Edward,\" a title chosen because he was no longer king.",
-    "links": [
-     {
-      "text": "Abdication broadcast",
-      "url": "https://www.bbc.co.uk/historyofthebbc/anniversaries/december/edward-viii-abdication-speech"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "A continuing resolution is a snooze button for the government. It fixes nothing, but it does buy until March 19."
-   }
-  ]
- }
+  }
 }
