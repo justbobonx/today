@@ -1,4 +1,233 @@
 {
+  "2026-12-21": {
+    "date": "Monday Dec 21, 2026",
+    "intro": "Good morning. Monday brings the winter solstice, a mild sunny stretch in Ohio before midweek rain, a blockbuster box-office record, and SpaceX taking another shot at Starship Flight 16 after Sunday's pad leak.",
+    "items": [
+      {
+        "title": "First, the weather, a mild solstice before Wednesday's soak.",
+        "text": "**Tipp City** gets a bright, calm Monday and an even warmer Tuesday before rain moves in late Tuesday night and turns gusty through Wednesday, followed by a sharp drop in temperature Wednesday night.\n\n**The Plains and Upper Midwest** face a much rougher travel setup ahead of Christmas. Winter storm watches now span 6 states from Kansas and Nebraska through Iowa into Minnesota and Wisconsin, where rain flips to heavy, wind-driven snow Tuesday night into Wednesday with 45 mph gusts, 6 to 12 inches possible in parts of northwest Wisconsin, and a quick flash freeze Wednesday evening.",
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "50° / 36°",
+              "Sunny"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Tuesday",
+            "lines": [
+              "58° / 46°",
+              "Mostly sunny,\nrain late"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Wednesday",
+            "lines": [
+              "62° / 31°",
+              "Rain, windy"
+            ],
+            "align": "center"
+          }
+        ],
+        "links": [
+          {
+            "text": "Tipp City forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+          },
+          {
+            "text": "Midwest winter storm watches",
+            "url": "https://ryanhallyall.com/news/winter-storm-watches-in-6-states-ahead-of-tuesday-night-and-wednesday-snow"
+          }
+        ]
+      },
+      {
+        "title": "Markets are open, and Starship tries again.",
+        "text": "Markets are open for a holiday-shortened week, and **Wall Street** is building on Friday's broad rally in early Monday trading as the Nasdaq-100's annual reshuffle takes effect at the open. Trading is light ahead of Thursday's early close and Friday's holiday shutdown, with Wednesday's PCE inflation and GDP prints still the week's main macro test.\n\n**Tesla** outperformed the broader tech tape on Friday after reports that the California DMV is reviewing the company's driverless testing application and Seaport Global Securities lifted its target. Meanwhile, merger chatter with SpaceX has officially cooled after the two sides walked away from talks over valuation and terms.\n\n**Starship Flight 16** is back on the schedule at Starbase, Texas, after a leak in the ground-side propellant loading system forced a scrub 21 minutes before Sunday's liftoff. Teams expect repairs in time for today's afternoon window to attempt the mission's first dual catch of both Super Heavy and the upper stage.",
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "7,301.33",
+              "+1.46% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "24,888.18",
+              "+1.92% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "TSLA",
+            "lines": [
+              "$393.33",
+              "+4.60% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SPCX",
+            "lines": [
+              "$153.97",
+              "+1.02% Fri"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Starship Flight 16",
+            "lines": [
+              "Mon 4:00 ET",
+              "75-min window"
+            ],
+            "align": "left"
+          }
+        ],
+        "links": [
+          {
+            "text": "Friday market close",
+            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
+          },
+          {
+            "text": "Tesla DMV review",
+            "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-21-2026/"
+          },
+          {
+            "text": "Starship Flight 16 retry",
+            "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+          }
+        ]
+      },
+      {
+        "title": "In politics, the House closes out its term on AI chips.",
+        "text": "**House Republicans** are spending their final scheduled legislative day in the majority voting on a combined package of China semiconductor export controls cleared by the Senate over the weekend. The bundle pairs location-tracking rules for restricted AI chips with curbs on overseas cloud rentals, serving as the outgoing Congress's last major floor business before new Democratic majorities take control of both chambers on Jan. 3.",
+        "links": [
+          {
+            "text": "House chip export vote",
+            "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/"
+          }
+        ]
+      },
+      {
+        "title": "Sports, Monday night in Arrowhead and MAC bowl week opens.",
+        "text": "**Monday Night Football** wraps up Week 15 in Kansas City, where the Chiefs welcome back a full-speed Patrick Mahomes against a New England offense leaning on backup quarterback Tommy DeVito, who is nursing a rib injury with Drake Maye out. Forecast winds near 20 mph at Arrowhead have pushed the total steadily down since opening.\n\n**MAC bowl week** kicks off this afternoon on Boise's blue turf in the Famous Idaho Potato Bowl. Western Michigan plays under interim head coach Walt Bell after Lance Taylor departed for Maryland, while Texas State arrives without top receiver Chris Dawn Jr. Tomorrow brings a doubleheader for the conference with Miami of Ohio facing Delaware and MAC champion Toledo meeting Georgia Southern.\n\n**Men's college basketball** has 9 ranked teams on Monday's slate, highlighted by a top-20 clash at Madison Square Garden as No. 17 Texas Tech meets No. 6 Duke at 7:00 Eastern on Amazon Prime Video. In the new Week 7 AP Top 25 released this morning, No. 1 Illinois holds the top spot just ahead of unbeaten No. 2 Texas, while No. 3 Houston slides two spots.",
+        "boxes": [
+          {
+            "title": "Mon 8:15 ET · ESPN/ABC",
+            "lines": [
+              "NE Patriots",
+              "(7-6) o37.5",
+              "KC Chiefs",
+              "(9-4) -10.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Mon 2:30 ET · ESPN",
+            "lines": [
+              "Western Michigan",
+              "(8-4) o55.5",
+              "Texas State",
+              "(7-5) -13.5"
+            ],
+            "align": "left"
+          }
+        ],
+        "links": [
+          {
+            "text": "Patriots at Chiefs preview",
+            "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
+          },
+          {
+            "text": "Famous Idaho Potato Bowl",
+            "url": "https://www.cbssports.com/betting/news/western-michigan-texas-state-odds-prediction-time-2026-famous-idaho-potato-bowl-picks-bets/"
+          },
+          {
+            "text": "Men's Top 25 Monday slate",
+            "url": "https://sports.iheart.com/content/2026-12-21-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-21-2026/"
+          }
+        ]
+      },
+      {
+        "title": "In entertainment, Dunesday rewrites the box-office record book.",
+        "text": "**Avengers: Doomsday** and Dune: Part Three powered the biggest overall weekend in North American box-office history, nearly doubling the 2023 Barbenheimer pairing as the two blockbusters combined for almost $1.2B worldwide. Doomsday alone shattered the single-film domestic opening mark set in July by Spider-Man: Brand New Day, while Dune: Part Three delivered a hefty second-place debut. Behind the two giants, The Hunger Games: Sunrise on the Reaping crossed $301.9M domestic in its fifth week, followed by Zero A.D.: The Birth of Christ at $3.2M and Focker-in-Law at $2.7M.\n\n**The Further Mis-Adventures of Cliff Booth**, director David Fincher's Brad Pitt-starring follow-up written by Quentin Tarantino, arrives on Netflix this Wednesday, Dec. 23, after its limited IMAX run.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
+        "boxes": [
+          {
+            "title": "Weekend box office",
+            "lines": [
+              "1. Doomsday · $365M",
+              "2. Dune: Part Three · $78M",
+              "3. Hunger Games · $6.0M"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Frame total",
+            "lines": [
+              "$465M",
+              "North American\nrecord"
+            ],
+            "align": "center"
+          }
+        ],
+        "links": [
+          {
+            "text": "Dunesday record weekend",
+            "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo"
+          },
+          {
+            "text": "Weekend box office chart",
+            "url": "https://boxofficewatch.com/weekend/"
+          },
+          {
+            "text": "Cliff Booth on Netflix",
+            "url": "https://www.mediaplaynews.com/brad-pitts-the-further-mis-adventures-of-cliff-booth-comes-to-netflix-dec-23/"
+          }
+        ]
+      },
+      {
+        "title": "Around town, holiday lights through Wednesday.",
+        "text": "Lost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
+      },
+      {
+        "title": "From the science desk, air-to-plastic chemistry, subterranean DNA, and a predicted superconductor.",
+        "text": "**Chemists in Japan** at RIKEN and the University of Tokyo have turned ordinary atmospheric carbon dioxide into a durable, recyclable plastic in seconds at room temperature, with no heat, pressure, or catalyst required. Published in Science, the reaction binds CO2 into cross-linked polymer chains that later break back down in a simple bath, locking the carbon into a mineral for reuse.\n\n**Tiny eyeless crustaceans** called bathynellaceans, which live between grains of sand in underground aquifers on every continent except Antarctica, have upended an evolutionary origin story. Genetic analysis by researchers at the Indian Institute of Science suggests the subterranean animals did not descend from a single ancient population on Pangaea, but evolved separately in northern and southern lineages.\n\n**A Cornell machine-learning model** trained on a century of superconductivity experiments predicted that a crystal of platinum, lead, and bismuth would lose electrical resistance at 2.93 Kelvin. Chemists at Princeton grew the material and measured 2.98 Kelvin, marking the first quantitative match between a predicted and measured superconducting temperature in a newly identified crystal family.",
+        "links": [
+          {
+            "text": "CO2 recyclable plastic",
+            "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+          },
+          {
+            "text": "Subterranean crustacean DNA",
+            "url": "https://scitechdaily.com/dna-from-eyeless-crustaceans-challenges-a-major-evolutionary-origin-story/"
+          },
+          {
+            "text": "AI-predicted superconductor",
+            "url": "https://www.technology.org/2026/12/21/chemical-clue-leads-custom-ai-model-to-new-family-of-superconductors/"
+          }
+        ]
+      },
+      {
+        "title": "Two peach baskets, a soccer ball, and no dribbling.",
+        "text": "On this day 135 years ago, **James Naismith** tacked 13 rules to a gym bulletin board in Springfield, Massachusetts, and introduced a restless class of 18 students to a winter indoor game inspired by his childhood memories of Duck on a Rock. The first contest was played with a soccer ball and two closed peach baskets borrowed from the building manager, meaning someone had to fish the ball out after every point, and Naismith made no provision for dribbling at all — once you caught the ball, you either passed or shot.",
+        "links": [
+          {
+            "text": "First basketball game, 1891",
+            "url": "https://www.smithsonianmag.com/smart-news/how-a-college-gym-teacher-in-massachusetts-invented-a-new-sport-to-keep-his-students-entertained-and-fit-during-the-frigid-winter-180985651/"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Two movies just pulled in nearly half a billion dollars over a single weekend, which does suggest something notable about holiday travel. Apparently, a great many people will gladly pay $20 to sit in a dark room for 3 hours where nobody is allowed to ask them about their plans for the new year."
+      }
+    ]
+  },
   "2026-12-20": {
     "date": "Sunday Dec 20, 2026",
     "intro": "Good morning. Sunday brings a milder Ohio afternoon, a full Week 15 NFL slate capped by a prime-time clash of 10-3 rivals in Minneapolis, and SpaceX aiming for a historic dual-catch Starship launch from Texas.",
@@ -1480,236 +1709,6 @@
       {
         "title": "And finally,",
         "text": "Oracle burned through billions in cash last quarter and announced that it is fully funded. At Thursday's $10 poker table, I believe that is called a bluff."
-      }
-    ]
-  },
-  "2026-12-14": {
-    "date": "Monday Dec 14, 2026",
-    "intro": "Good morning, and happy Monday. It is a cold, gray rain in Tipp City, a good day to keep the umbrella close. Wall Street reopens with Oracle's earnings after the close, world leaders are gathering in Miami for the G20, and Monday Night Football sends the Steelers to Jacksonville.",
-    "items": [
-      {
-        "title": "First, the weather, rain all day and a cold clear-out.",
-        "text": "**Tipp City** has steady rain today that may turn to a little snow after 1:00 tonight, with little or no accumulation, then a cold, bright Wednesday.\n\n**The nation's soggy middle and South** are still working through the big storm, and the first snow of the season is falling across parts of Indiana and Lower Michigan.",
-        "links": [
-          {
-            "text": "Tipp City forecast",
-            "url": "https://forecast.weather.gov/MapClick.php?lat=39.95839&lon=-84.17216"
-          }
-        ],
-        "boxes": [
-          {
-            "title": "Today",
-            "lines": [
-              "50° / 29°",
-              "Rain, then\nrain and snow"
-            ],
-            "align": "center"
-          },
-          {
-            "title": "Tuesday",
-            "lines": [
-              "37° / 20°",
-              "Mostly cloudy"
-            ],
-            "align": "center"
-          },
-          {
-            "title": "Wednesday",
-            "lines": [
-              "35° / 23°",
-              "Sunny"
-            ],
-            "align": "center"
-          }
-        ]
-      },
-      {
-        "title": "Markets are open, and Oracle reports tonight.",
-        "text": "**Wall Street** opens after a second straight losing week, with futures pointing higher this morning. Friday's rebound in tech steadied things after Thursday's sell-off over how the AI build-out will be paid for.\n\n**Oracle** reports after the close, and analysts are watching its cloud growth, data-center financing and spending, with options pricing in a swing of nearly 15%. Producer prices arrive Tuesday, retail sales Wednesday, and Micron on Thursday.\n\n**SpaceX** stock jumped on Friday as the Tesla merger talks ended, and Tesla has been busy with Cybercab rides in Miami. Starship Flight 16 is listed for no earlier than Dec 20.",
-        "links": [
-          {
-            "text": "Friday's close, from CNBC",
-            "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-          },
-          {
-            "text": "Oracle earnings preview",
-            "url": "https://www.marketwatch.com/story/oracle-seen-posting-lower-2q-profit-as-investors-scrutinize-data-center-buildout-earnings-preview-b07a29a5"
-          },
-          {
-            "text": "SpaceX and Tesla",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
-          }
-        ],
-        "boxes": [
-          {
-            "title": "S&P 500",
-            "lines": [
-              "7,066.17",
-              "+0.28% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Nasdaq",
-            "lines": [
-              "23,587.96",
-              "+1.09% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Dow",
-            "lines": [
-              "48,993.88",
-              "-0.31% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Tesla",
-            "lines": [
-              "$349.17",
-              "+0.37% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "SpaceX",
-            "lines": [
-              "$144.76",
-              "+3.98% Fri"
-            ],
-            "align": "left"
-          }
-        ]
-      },
-      {
-        "title": "In politics, a G20 in Miami and a crowded last week for Congress.",
-        "text": "**President Trump** hosts the two-day G20 summit at his Doral resort in Miami, with a dinner with Xi Jinping and a Vietnam trade deal expected, though little is expected on China. Zelenskyy and Saudi Crown Prince Mohammed bin Salman are among the absences, and Putin joins by video.\n\n**Congress** has its last week of the year to pass the defense bill, a FISA renewal and the farm bill. Trump has threatened a veto if the defense bill restricts funding for offensive operations against Iran, which Senate Democrats want, and a miss would break a 65-year streak of on-time passage.",
-        "links": [
-          {
-            "text": "G20 in Miami",
-            "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-          },
-          {
-            "text": "Year-end bills",
-            "url": "https://www.politico.com/newsletters/inside-congress/2026/12/14/year-end-bills-wait-on-defense-deal-01209111"
-          },
-          {
-            "text": "Veto threat",
-            "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/"
-          }
-        ]
-      },
-      {
-        "title": "Sports, Monday night in Jacksonville and a Heisman aftermath.",
-        "text": "**The NFL** closes Week 14 with the Steelers at the Jaguars at 8:15 tonight on ESPN. Elsewhere, Bears linebacker Devin Bush is feared to have an MCL sprain and is expected to miss several games, and Packers tight end Tucker Kraft hurt his knee in Sunday's game in a way that could end his season, though Green Bay does not believe it is serious.\n\nOn the trade front, the Jets may consider moving running back Breece Hall after Braelon Allen's breakout, and the Cowboys see receiver George Pickens' return as a 50-50 proposition.\n\n**College football** has Ohio State receiver Jeremiah Smith as this year's Heisman winner, and quarterback Julian Sayin is coming back for another season.\n\n**College basketball** has Houston at No. 1 in the latest poll, with Illinois and Texas behind it. The Ohio Bobcats visit Ball State on Wednesday at 7:00 on ESPN+, and the women's team is at Southern Illinois today at noon.",
-        "links": [
-          {
-            "text": "Monday Night Football",
-            "url": "https://www.espn.com/nfl/story/_/id/50753729/steelers-vs-jaguars-watch-monday-night-football-week-14"
-          },
-          {
-            "text": "Devin Bush",
-            "url": "https://www.espn.com/nfl/story/_/id/50779767/sources-bears-lb-devin-bush-feared-mcl-sprain"
-          },
-          {
-            "text": "Tucker Kraft",
-            "url": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/"
-          },
-          {
-            "text": "Breece Hall",
-            "url": "https://www.profootballrumors.com/2026/12/jets-could-consider-breece-hall-trade-after-braelon-allen-breakout"
-          },
-          {
-            "text": "Heisman",
-            "url": "https://www.landgrantholyland.com/ohio-state-news/128097/ohio-state-football-jeremiah-smith-heisman-trophu-julian-sayin-return"
-          },
-          {
-            "text": "Ohio at Ball State",
-            "url": "https://ohiobobcats.com/game-center/9884"
-          }
-        ]
-      },
-      {
-        "title": "In entertainment, a quiet box office before Dunesday.",
-        "text": "**Zero A.D.: The Birth of Christ** opened at No. 1 for the weekend, ahead of The Hunger Games: Sunrise on the Reaping in its fourth week and Focker In-Law in third. Disney's Hexed was fourth. The whole top 25 was down about 19% from last weekend as theaters wait for Dune: Part Three.\n\nTheaters · Dune: Part Three · opens Fri Dec 18\n\nTheaters · Avengers: Doomsday · opens Fri Dec 18\n\nNetflix · Ray Gunn · arrives Fri Dec 18\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-        "links": [
-          {
-            "text": "Weekend box office",
-            "url": "https://apnews.com/article/zero-ad-hunger-games-box-office-8fba3f81d81f5d8bc26acfedf1820378"
-          }
-        ],
-        "boxes": [
-          {
-            "title": "Zero A.D.",
-            "lines": [
-              "$14.02M",
-              "opening"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Hunger Games",
-            "lines": [
-              "$13.18M",
-              "week 4"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Focker In-Law",
-            "lines": [
-              "$6.00M",
-              "week 3"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Dune: Part Three",
-            "lines": [
-              "Fri Dec 18",
-              "4 days"
-            ],
-            "align": "center"
-          }
-        ]
-      },
-      {
-        "title": "Around town, a tasting Saturday and lights nightly.",
-        "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only\n\nPiqua Center, Piqua · Photos with Santa · Fri Dec 18, 4:00 to 8:00 PM · packages from $20"
-      },
-      {
-        "title": "From the science desk, an immortal jellyfish and a mole-rat queen.",
-        "text": "**Turritopsis dohrnii**, the so-called immortal jellyfish, can reverse its development and escape aging, and biologists now have a genomic explanation for how it does it.\n\n**Naked mole-rat queens** keep other females from breeding with a chemical signal, isopropyl myristate, which solves a long-standing mystery of how their colonies work.\n\n**A New Zealand fossil whale**, Olympicetus kahurangi, suggests that early toothed whales did not have modern dolphin-style echolocation.",
-        "links": [
-          {
-            "text": "Immortal jellyfish",
-            "url": "https://www.nature.com/articles/d41586-026-04041-8"
-          },
-          {
-            "text": "Naked mole-rat queens",
-            "url": "https://www.nature.com/articles/d41586-026-03737-1"
-          },
-          {
-            "text": "Fossil whale",
-            "url": "https://phys.org/news/2026-12-ancient-toothed-whale-fossil-reveals.html"
-          }
-        ]
-      },
-      {
-        "title": "A war that ended with a booby prize.",
-        "text": "On this day in 1836, the **Toledo War** quietly ended when Michigan accepted a deal that gave Ohio the Toledo Strip, in return for statehood and the Upper Peninsula, which was then considered close to worthless.",
-        "links": [
-          {
-            "text": "Toledo War",
-            "url": "https://en.wikipedia.org/wiki/Toledo_War"
-          }
-        ]
-      },
-      {
-        "title": "And finally,",
-        "text": "Tonight's rain may turn to snow after 1:00 AM. Captain Picard has already given the order: \"Make it slush.\""
       }
     ]
   }
