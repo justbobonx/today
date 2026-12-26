@@ -1,4 +1,216 @@
 {
+  "2026-12-26": {
+    "date": "Saturday Dec 26, 2026",
+    "intro": "Good morning, and welcome to the quieter side of Christmas week. Today brings Boxing Day, an NFL Saturday doubleheader on NFL Network, and 5 college football bowl games running from noon into the evening.",
+    "items": [
+      {
+        "title": "First, the weather, a milder Saturday before Sunday rain.",
+        "text": "**Tipp City** gets a pleasant, partly sunny break today with a light southwest breeze before rain moves in late tonight and lingers through much of Sunday, followed by drier, cooler air to start the workweek.\n\n**Across the country**, NOAA's Weather Prediction Center is watching a fast-moving storm system sweep across the southern tier with showers and thunderstorms before potentially intensifying sharply Sunday night into Monday near the Carolinas and Mid-Atlantic coast, bringing heavy rain, strong coastal winds, and snow over higher interior elevations. Meanwhile, Freeze Warnings cover parts of southeast Alabama, southern Georgia, and northern Florida with morning lows 15 to 20 degrees below normal, and heavy coastal rain and mountain snow persist across the Cascades, Sierra Nevada, and Northern Intermountain Region.",
+        "boxes": [
+          {
+            "title": "Today",
+            "lines": [
+              "48° / 33°",
+              "Partly sunny,\nlate shower"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Sunday",
+            "lines": [
+              "42° / 31°",
+              "Light rain\nlikely"
+            ],
+            "align": "center"
+          },
+          {
+            "title": "Monday",
+            "lines": [
+              "42° / 28°",
+              "Partly sunny"
+            ],
+            "align": "center"
+          }
+        ],
+        "links": [
+          {
+            "text": "Weather Prediction Center",
+            "url": "https://www.wpc.ncep.noaa.gov/discussions/pmdspd.html"
+          }
+        ]
+      },
+      {
+        "title": "Markets are closed for the weekend after a second straight winning week.",
+        "text": "U.S. stock markets are closed for the weekend and reopen Monday morning, wrapping up a shortened holiday week that kept the late-December climb intact. Both the **S&P 500** and **Nasdaq** finished higher for a second consecutive week, lifted by communication services, megacap tech, and an extension of the U.S.–China trade truce, with the Nasdaq now up 6.78% over the last 2 weeks.\n\n**SpaceX** edged higher over the holiday-shortened stretch to extend its post-IPO advance, while **Tesla** finished the week nearly flat after an uneven month.",
+        "boxes": [
+          {
+            "title": "S&P 500",
+            "lines": [
+              "7,430.93",
+              "+1.78% wk"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Nasdaq",
+            "lines": [
+              "25,187.15",
+              "+1.20% wk"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "TSLA",
+            "lines": [
+              "$393.52",
+              "+0.05% wk"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "SPCX",
+            "lines": [
+              "$155.15",
+              "+0.77% wk"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Markets",
+            "lines": [
+              "Closed",
+              "Reopen Mon"
+            ],
+            "align": "left"
+          }
+        ],
+        "links": [
+          {
+            "text": "Thursday market close",
+            "url": "https://ndaq.com/market-close-thursday-december-24-2026/"
+          }
+        ]
+      },
+      {
+        "title": "In politics, the 119th Congress closes an era.",
+        "text": "The **119th Congress** wraps up its term marking the legislative retirements of longtime party leaders Representative Nancy Pelosi of California and Senator Mitch McConnell of Kentucky. Their departure closes out a session whose final unanimous act was the bipartisan AI chip export-control bill now headed for the president's signature.",
+        "links": [
+          {
+            "text": "NPR Week in Politics",
+            "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+          }
+        ]
+      },
+      {
+        "title": "Sports, an NFL Saturday doubleheader and 5 college bowl games.",
+        "text": "The **NFL** continues Week 16 with a pair of games on NFL Network. In the afternoon opener, Cincinnati visits Indianapolis with quarterback Joe Burrow playing through sore ribs and running back Chase Brown listed as questionable with an ankle injury, while the Bengals are also without linebacker Swayze Bozeman, defensive end Cedric Johnson, and safety Kyle Dugger. The Colts enter badly shorthanded on defense after losing 3 starters in Grover Stewart, CJ Allen, and Justin Walley.\n\nIn prime time, **Kirk Cousins** faces his former team as Washington visits Minnesota. Cousins has thrown an interception in all 6 games since returning to the Vikings, while the Commanders travel without receiver Treylon Burks and defensive end Charles Omenihu.\n\n**College football** returns with 5 bowl games across ABC and ESPN, several reshaped by opt-outs and the transfer portal. The Pinstripe Bowl at Yankee Stadium matches Virginia against a Northwestern roster missing quarterback Aidan Chiles and safety Robert Fitzgerald, followed by the Fenway Bowl where James Madison meets a Pittsburgh squad still sorting out its quarterback plan after losing Mason Heintschel for the season.\n\nIn Charlotte, **Illinois** hands freshman Dane Eisenmenger his first start against Bill Belichick's North Carolina Tar Heels in the Duke's Mayo Bowl, while the **MAC** takes the spotlight in Mobile as Central Michigan turns to third-string quarterback Marcus Beamon against Marshall in the 68 Ventures Bowl. The bowl slate closes at 7:30 Eastern on ABC with Minnesota facing UCF in the Cactus Bowl in Tempe.",
+        "boxes": [
+          {
+            "title": "Sat 4:30 ET · NFLN",
+            "lines": [
+              "Cincinnati Bengals",
+              "(9-5) o54.5",
+              "Indianapolis Colts",
+              "(4-10) +9.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 8:00 ET · NFLN",
+            "lines": [
+              "Washington Commanders",
+              "(6-7-1) o42.5",
+              "Minnesota Vikings",
+              "(10-4) -7"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 12:00 ET · ABC",
+            "lines": [
+              "Virginia Cavaliers",
+              "(7-5) o44.5",
+              "Northwestern Wildcats",
+              "(7-5) -1.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 2:00 ET · ESPN",
+            "lines": [
+              "James Madison Dukes",
+              "(9-3) o49.5",
+              "Pittsburgh Panthers",
+              "(6-6) +8.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 3:30 ET · ABC",
+            "lines": [
+              "Illinois Fighting Illini",
+              "(6-6) o46.5",
+              "North Carolina Tar Heels",
+              "(6-6) -7.5"
+            ],
+            "align": "left"
+          },
+          {
+            "title": "Sat 5:30 ET · ESPN",
+            "lines": [
+              "Marshall Thundering Herd",
+              "(7-5) o43.5",
+              "Central Michigan Chippewas",
+              "(6-6) +4.5"
+            ],
+            "align": "left"
+          }
+        ],
+        "links": [
+          {
+            "text": "NFL Saturday schedule",
+            "url": "https://www.sportingnews.com/us/nfl/news/nfl-games-tv-today-schedule-times-channels-streams-christmas/20c889965bdd47178f6a593a"
+          },
+          {
+            "text": "College bowl schedule",
+            "url": "https://fbschedules.com/college-football-bowl-games-2026-schedule-tv-channels-for-dec-26/"
+          }
+        ]
+      },
+      {
+        "title": "From the science desk, a hidden mode of decay, a mammalian brain atlas, and atoms under graphene.",
+        "text": "**Radioactive decay** may have a hybrid trick physicists overlooked for decades. Wenqiang Zhang of the Chinese Academy of Sciences and Chong Qi of KTH Royal Institute of Technology in Sweden propose that an unstable nucleus can undergo alpha and beta decay simultaneously in a single quantum event rather than in sequence, and that signatures of it may already be hiding in older experimental data previously chalked up to two-step decay.\n\n**Mammalian brain wiring** just got its sharpest blueprint yet. An international team with a leading role from George Mason University reported in Nature the most comprehensive anatomical map of neuronal circuitry in the mouse brain, linking the branching shapes of individual nerve cells directly to brain-wide connections between regions.\n\n**Graphene** is famously tight enough to block even helium, yet 8 researchers across 6 Japanese institutions reported in Carbon that firing a beam of high-energy copper ions at a single-atom-thick carbon sheet on copper left isolated argon atoms from the surrounding gas trapped beneath it. The unexpected stowaways appear to preserve a physical trace of a fleeting structural opening that lasted only while the ion beam struck.",
+        "links": [
+          {
+            "text": "Simultaneous radioactive decay",
+            "url": "https://www.sciencealert.com/physicists-find-hints-of-a-new-form-of-radioactivity-hiding-in-decades-old-experiments"
+          },
+          {
+            "text": "Mouse brain wiring atlas",
+            "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
+          },
+          {
+            "text": "Argon beneath graphene",
+            "url": "https://japan.co.jp/e/reports/japan-graphene-argon-atoms-copper-interface-ion-irradiation-discovery-2026.html"
+          }
+        ]
+      },
+      {
+        "title": "Why December 26 has nothing to do with boxing gloves.",
+        "text": "Here is a bit of word history for the calendar today. **Boxing Day**, attested in Britain by 1743, takes its name from the 17th-century custom of the Christmas box — a seasonal gratuity or gift box handed out to tradespeople and household servants on the first weekday after Christmas, and noted as early as Samuel Pepys' diary in December 1663. Servants who had worked through Christmas Day were given the next day off to visit their families, carrying home boxes of bonuses, gifts, and leftovers from their employers.",
+        "links": [
+          {
+            "text": "Boxing Day history",
+            "url": "https://en.wikipedia.org/wiki/Boxing_Day"
+          }
+        ]
+      },
+      {
+        "title": "And finally,",
+        "text": "Why did the calendar feel so exhausted on December 26? Because its days were officially numbered."
+      }
+    ]
+  },
   "2026-12-25": {
     "date": "Friday Dec 25, 2026",
     "intro": "Good morning, and Merry Christmas. Markets are closed today after wrapping up a second straight winning week, while the holiday brings an NFL tripleheader from afternoon into prime time and the Christmas Day debut of HBO's new Harry Potter series.",
@@ -1321,264 +1533,6 @@
       {
         "title": "And finally,",
         "text": "Tomorrow is the winter solstice, the shortest day of the year. Fortunately, the Senate already used up most of the spare darkness before sunrise this morning."
-      }
-    ]
-  },
-  "2026-12-19": {
-    "date": "Saturday Dec 19, 2026",
-    "intro": "Good morning. Saturday arrives with a brisk Ohio chill, a five-game football marathon stretching from noon past midnight, and theaters bracing for the biggest box-office weekend of the year.",
-    "items": [
-      {
-        "title": "First, the weather, crisp today before a Sunday warm-up.",
-        "text": "**Tipp City** gets a bright, cold Saturday before breezy southwest winds bring a milder, mostly sunny stretch into early next week.\n\n**The Pacific Northwest** remains under the gun as its atmospheric river aims squarely into southwestern Washington and northwestern Oregon today, bringing heavy rain and mountain snow before sagging south tonight.",
-        "boxes": [
-          {
-            "title": "Today",
-            "lines": [
-              "37° / 31°",
-              "Partly sunny"
-            ],
-            "align": "center"
-          },
-          {
-            "title": "Sunday",
-            "lines": [
-              "47° / 31°",
-              "Mostly sunny"
-            ],
-            "align": "center"
-          },
-          {
-            "title": "Monday",
-            "lines": [
-              "48° / 36°",
-              "Sunny"
-            ],
-            "align": "center"
-          }
-        ],
-        "links": [
-          {
-            "text": "Tipp City forecast",
-            "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
-          },
-          {
-            "text": "Pacific Northwest atmospheric river",
-            "url": "https://cw3e.ucsd.edu/cw3e-ar-outlook-18-december-2026/"
-          }
-        ]
-      },
-      {
-        "title": "Markets are closed after a big comeback week.",
-        "text": "Markets are closed for the weekend after **Wall Street** notched a third straight advance on Friday to finish the week firmly higher. The **S&P 500** climbed 3.33% on the week, the Nasdaq jumped 5.51%, and the Dow added 1.19%, with Apple, Microsoft, and Nvidia powering Friday's triple-witching rally past a post-earnings slide in Micron.\n\n**Tesla** led consumer discretionary stocks higher on Friday while **SpaceX** edged up into a packed launch weekend. A Falcon 9 carrying 24 Amazon Leo satellites is slated to lift off from Cape Canaveral early today ahead of Sunday's **Starship Flight 16** window, which aims for the first intact recovery of an entire orbital rocket pending FAA approval.",
-        "boxes": [
-          {
-            "title": "S&P 500",
-            "lines": [
-              "7,301.33",
-              "+1.46% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Nasdaq",
-            "lines": [
-              "24,888.18",
-              "+1.92% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Dow",
-            "lines": [
-              "49,574.63",
-              "+1.23% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Tesla",
-            "lines": [
-              "$393.33",
-              "+4.60% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "SpaceX",
-            "lines": [
-              "$153.97",
-              "+1.02% Fri"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Starship Flight 16",
-            "lines": [
-              "Sun 4:00 ET",
-              "Pending FAA"
-            ],
-            "align": "left"
-          }
-        ],
-        "links": [
-          {
-            "text": "Friday market close",
-            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
-          },
-          {
-            "text": "SpaceX close and launches",
-            "url": "https://tickerfury.com/article/spcx-stock-summary-2026-12-18-close"
-          }
-        ]
-      },
-      {
-        "title": "In politics, the farm bill clears the Senate.",
-        "text": "**The Senate** passed the $1.4 trillion farm bill by an 88 to 9 vote on Friday, sending the bipartisan agriculture and food-aid package to President Trump's desk. Senators also confirmed four federal district judges and advanced a 103-nominee en bloc package.\n\n**FISA Section 702** remains the main unfinished fight after the House approved a six-month extension 333 to 88, with the administration pressing senators to renew the surveillance authority while a bipartisan coalition pushes for a warrant requirement.",
-        "links": [
-          {
-            "text": "Senate Friday wrap-up",
-            "url": "https://www.democrats.senate.gov/2026/12/18/wrap-up-for-friday-december-18-2026"
-          },
-          {
-            "text": "FISA Section 702 debate",
-            "url": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it"
-          }
-        ]
-      },
-      {
-        "title": "Sports, a five-game football Saturday.",
-        "text": "**The College Football Playoff** first round takes over campus stadiums today with a tripleheader in Knoxville, Austin, and Miami Gardens. Late betting action has nudged the Tennessee-Iowa spread tighter and shaded the Texas Tech-Miami total lower since yesterday, while **MAC** bowl season opens early next week with Western Michigan facing Texas State on Monday and Miami of Ohio and Toledo both playing Tuesday.\n\n**The NFL** counters with a Week 15 Saturday doubleheader before Sunday's main slate. Philadelphia enters today's opener without tight end Dallas Goedert and cornerbacks Kelee Ringo and Tariq Woolen, while Chicago will miss tight end Colston Loveland in tonight's clash of 11-2 contenders in Buffalo, where Bills pass rusher Gregory Rousseau is questionable. Looking ahead to Sunday at 1:00 Eastern, Cincinnati visits Carolina with linebacker Oren Burks doubtful and Panthers tight end Darren Waller doubtful, while Cleveland visits the Giants without running back Quinshon Judkins and defensive tackle Michael Hall Jr. due to concussions.\n\n**Men's college basketball** runs a lighter television card opposite football, led by **Ohio State** meeting No. 12 Kansas at noon Eastern on CBS at Madison Square Garden in the CBS Sports Classic. Elsewhere, No. 4 Michigan State faces Gonzaga in Palm Springs at 5:00 Eastern on CBS, and **Ohio** hosts Buffalo at 2:00 Eastern on ESPN+ in Athens.",
-        "boxes": [
-          {
-            "title": "Sat 12:00 ET · ABC/ESPN",
-            "lines": [
-              "11 IOWA Hawkeyes",
-              "(10-2) o36.5",
-              "6 TENN Volunteers",
-              "(10-2) -3.5"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Sat 3:30 ET · TNT",
-            "lines": [
-              "12 BOIS Broncos",
-              "(11-2) o51.5",
-              "5 TEX Longhorns",
-              "(10-3) -17.5"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Sat 7:30 ET · TNT",
-            "lines": [
-              "10 TTU Red Raiders",
-              "(11-2) o62.5",
-              "7 MIA Hurricanes",
-              "(11-2) -7.5"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Sat 5:00 ET · FOX",
-            "lines": [
-              "SEA Seahawks",
-              "(8-5) o39.5",
-              "PHI Eagles",
-              "(4-9) +11.5"
-            ],
-            "align": "left"
-          },
-          {
-            "title": "Sat 8:20 ET · CBS",
-            "lines": [
-              "CHI Bears",
-              "(11-2) o56.5",
-              "BUF Bills",
-              "(11-2) -3"
-            ],
-            "align": "left"
-          }
-        ],
-        "links": [
-          {
-            "text": "College football odds",
-            "url": "https://gridironandwine.com/ncaaf/games/odds/"
-          },
-          {
-            "text": "NFL Week 15 injury report",
-            "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
-          },
-          {
-            "text": "Ohio State basketball",
-            "url": "https://www.cbssports.com/college-basketball/teams/OHIOST/ohio-state-buckeyes/"
-          }
-        ]
-      },
-      {
-        "title": "In entertainment, Dunesday chases history.",
-        "text": "**Avengers: Doomsday** cleared $100M in pure Friday ticket sales on top of Thursday's previews, putting the Russo brothers' film on pace to topple the all-time domestic opening record set this summer by Spider-Man: Brand New Day. **Dune: Part Three** is posting a strong debut of its own beside it, though box-office trackers are watching whether middling early fan exit scores cool Saturday walk-ups for Doomsday.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-        "boxes": [
-          {
-            "title": "Doomsday outlook",
-            "lines": [
-              "$360M–$380M",
-              "Projected U.S.\nopening"
-            ],
-            "align": "center"
-          },
-          {
-            "title": "Dune 3 outlook",
-            "lines": [
-              "$85M",
-              "Projected U.S.\nopening"
-            ],
-            "align": "center"
-          }
-        ],
-        "links": [
-          {
-            "text": "Weekend box office tracking",
-            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
-          }
-        ]
-      },
-      {
-        "title": "Around town, holiday outings for the weekend.",
-        "text": "The Links Golf Social, Troy · A Very Merry Wine Tasting · Sat Dec 19, 4:00 to 7:00 PM · $15 per person\n\nLost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-      },
-      {
-        "title": "From the science desk, honeybee defenses, a far-off tectonic pull, and a laser-opened cage.",
-        "text": "**Honeybees** carry an unexpected chemical shield against one of their worst enemies. Researchers at the University of California, Riverside found that male bees produce protective acids in their seminal fluid — compounds also present in lemons and rhubarb — that help fend off the deadly Nosema gut parasite, and supplementing hives with extra doses boosted colony defenses.\n\n**Baja California** may owe its split from mainland Mexico to tectonic forces more than 9,000 kilometers away. Computer simulations led by the University of Texas at Austin suggest that two interacting subduction zones off Japan generated extra Pacific-wide stress nearly 12 million years ago, accelerating the opening of the Gulf of California by 30 to 80 million years.\n\n**Cobalt cages** that chemists long treated as completely inert turn out to have a light-activated door. Working at Berlin's BESSY II synchrotron, Helmholtz-Zentrum Berlin researchers showed that intense ultraviolet laser pulses stretch and snap a single cobalt-nitrogen bond within picoseconds, briefly letting water slip inside a molecular cage designed to lock heavy metals away.",
-        "links": [
-          {
-            "text": "Honeybee parasite defense",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
-          },
-          {
-            "text": "Baja California tectonics",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm"
-          },
-          {
-            "text": "UV laser cobalt cage",
-            "url": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html"
-          }
-        ]
-      },
-      {
-        "title": "How home refrigerators invented the Zamboni.",
-        "text": "The **Zamboni** exists because electric refrigerators ruined Frank Zamboni's first ice business. In 1927, Frank and his brother Lawrence built an ice-making plant in southern California to supply 300-pound slabs for refrigerated railcars, but as mechanical cooling caught on in the late 1930s they sold the plant, stripped out the refrigeration equipment, and opened Iceland Skating Rink across the street in January 1940. Resurfacing that rink by hand took five workers an hour and a half with scrapers, hoses, and squeegees, which finally pushed Frank to build his first self-propelled ice machine.",
-        "links": [
-          {
-            "text": "The Zamboni story",
-            "url": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/"
-          }
-        ]
-      },
-      {
-        "title": "And finally,",
-        "text": "With three playoff games and two NFL matchups on television today, the average living room couch is officially listed as questionable with a lower-body load-management issue."
       }
     ]
   }
