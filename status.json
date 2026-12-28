@@ -1,4 +1,241 @@
 {
+ "2026-12-28": {
+  "date": "Monday Dec 28, 2026",
+  "intro": "Good morning. It is a cold, quiet Monday at the start of the last week of 2026, with two college bowl games this afternoon and the Giants visiting Detroit on Monday Night Football tonight. The morning's biggest story came overnight, when the United States struck a military site in Havana.",
+  "items": [
+   {
+    "title": "First, the weather, a chilly, dry run toward the new year.",
+    "text": "**Tipp City** stays cold and dry through midweek, with the sun making its best showing Wednesday and a slight chance of rain and snow sneaking in late on New Year's Eve.\n\n**The nor'easter** deepened into a bomb cyclone overnight as forecast. More than 340,000 customers lost power in Virginia and West Virginia, where heavy snow and fierce gusts hit the border country hardest, and nearly 60 million people from the Mid-Atlantic into New England are under flood watches today, with gusts to 60 mph and more than a foot of snow possible in New York's Adirondacks.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+     },
+     {
+      "text": "Nor'easter",
+      "url": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "43° / 30°",
+       "Partly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Tuesday",
+      "lines": [
+       "39° / 26°",
+       "Mostly cloudy"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Wednesday",
+      "lines": [
+       "43° / 27°",
+       "Sunny"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "Markets are open, and a strike on Cuba sets a cautious tone.",
+    "text": "The stock market is open for the first of 4 sessions this week. Futures slid before the bell after the U.S. strike on Cuba and fresh nerves about the AI trade, with the **Nasdaq** taking the hardest hit while the dollar and the VIX fear gauge jumped. That follows a strong finish to last week, which ended with Thursday's shortened Christmas Eve session.\n\n**Tesla** is among the tech-heavy names leaning lower in the first hour. Going the other way are **rare-earth miners** such as MP Materials and USA Rare Earth, which rose early after President Trump said he would let the bill restricting China's access to advanced AI chips become law without his signature.\n\n**Treasury** sells 2-year and 5-year notes today, the start of a heavy week of auctions, and Wednesday's Fed minutes remain the main event.",
+    "links": [
+     {
+      "text": "Morning preview",
+      "url": "https://www.eoption.com/morning-preview-december-28-2026/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,430.93",
+       "+0.7% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "25,187.15",
+       "+0.6% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla",
+      "lines": [
+       "$393.52",
+       "-0.1% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX",
+      "lines": [
+       "$155.15",
+       "+0.2% Thu"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In politics, the U.S. strikes Cuba and Congress pushes back.",
+    "text": "**The U.S. military** struck a military facility and naval shipyard in the Port of Havana at about 2:00 this morning, Eastern time. President Trump said the targets housed a Cuban program building attack drones, both aerial and amphibious, that could threaten the United States. Defense Secretary Pete Hegseth said F-35s delivered the strike from outside Cuban airspace, and U.S. officials say no further strikes are planned unless Cuba retaliates. Cuban President Miguel Díaz-Canel called the attack unjustified and said Cuba has no offensive weapons aimed at the U.S.\n\n**Congress** split quickly. Cuban-American Republicans from Florida, including Carlos Giménez and María Elvira Salazar, cheered the strike, while Republicans Thomas Massie and Mike Lee objected that Congress never authorized it. Senate Democratic leader Chuck Schumer said Congress was not consulted, and Sen. Tim Kaine promised war powers resolutions and limits on Pentagon funding once Democrats take control of both chambers on Sunday.\n\n**The AI chip export bill** will become law without the president's signature. Mr. Trump said Sunday he would not sign the Export Controls Modernization Act, which bans sales of Nvidia's Blackwell chips to China, arguing it damages relations with Beijing, but he will not veto a bill that passed the Senate unanimously and the House 331-0. It becomes law on January 1, when his 10-day window runs out.",
+    "links": [
+     {
+      "text": "Cuba strike",
+      "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+     },
+     {
+      "text": "Congress reacts",
+      "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+     },
+     {
+      "text": "AI chip bill",
+      "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+     }
+    ]
+   },
+   {
+    "title": "Sports, two bowls and a Monday night in Detroit.",
+    "text": "**Monday Night Football** closes Week 16 with the Giants at Detroit. The Lions will be without tackle Penei Sewell, out with a knee injury, and Amon-Ra St. Brown is still questionable with his ribs. The Giants arrive thin at cornerback with Paulson Adebo and Deonte Banks both out, along with receiver Darnell Mooney and guard Jon Runyan.\n\n**The bowl schedule** picks back up with Army and Virginia Tech in the Military Bowl in Annapolis this afternoon, where former Yankees star Bernie Williams sings the national anthem. Then Duke meets No. 16 Arizona in the Holiday Bowl in San Diego, the first football meeting between two schools better known for basketball, with Arizona chasing just the fifth 10-win season in its history. The Onion is dressing up that broadcast with satirical commercials and sketches, and the halftime show is an All Elite Wrestling match.\n\n**Ohio University** gets its bowl turn Saturday, when the Bobcats meet North Dakota State in the Arizona Bowl in Tucson at 4:30 Eastern on The CW.",
+    "links": [
+     {
+      "text": "Giants at Lions",
+      "url": "https://www.sportingnews.com/us/nfl/news/monday-night-football-time-channel-schedule-stream-nfl-week-16/f8d91778becf4d511501a0cb"
+     },
+     {
+      "text": "Monday's bowls",
+      "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-monday-dec-28-army-virginia-tech-arizona-duke"
+     },
+     {
+      "text": "Holiday Bowl",
+      "url": "https://www.cbssports.com/college-football/news/arizona-eyes-10th-win-against-duke-in-holiday-bowl/"
+     },
+     {
+      "text": "Arizona Bowl",
+      "url": "https://ohiobobcats.com/game-center/10002"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Mon 2:00 ET · ESPN",
+      "lines": [
+       "Army Black Knights",
+       "(7-5) o43.5",
+       "Virginia Tech Hokies",
+       "(6-6) +3.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Mon 5:00 ET · CW",
+      "lines": [
+       "Duke Blue Devils",
+       "(7-5) o50.5",
+       "16 Arizona Wildcats",
+       "(9-3) -9.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Mon 8:15 ET · ESPN",
+      "lines": [
+       "New York Giants",
+       "(8-5-1) o50.5",
+       "Detroit Lions",
+       "(11-3) -6.5"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In entertainment, Doctor Doom keeps the crown and an old detective returns.",
+    "text": "**Avengers: Doomsday** led the Christmas weekend for a second straight week, pushing its worldwide total past $1.5 billion, though the weekend landed a bit under some forecasts. Jumanji: Open World was the strongest newcomer in second, Dune: Part Three held third, and the werewolf picture Werwulf opened fourth.\n\n**The Rockford Files** returns Saturday night on NBC, with David Boreanaz stepping in as Jim Rockford, the ex-con private investigator James Garner made famous in the 1970s.\n\n**The Day**, a British heist thriller that unfolds across a single day, premieres Thursday on Paramount+ with Minnie Driver as a police negotiator. Half of its 8 episodes arrive at once.",
+    "links": [
+     {
+      "text": "Weekend box office",
+      "url": "https://www.the-numbers.com/weekend-box-office-chart"
+     },
+     {
+      "text": "New this week on TV",
+      "url": "https://www.avclub.com/what-to-watch-on-tv-decemeber-27-january-2-rockford-files-onion-holiday-bowl"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "1. Avengers:\nDoomsday",
+      "lines": [
+       "$118M weekend",
+       "$637.2M total"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "2. Jumanji:\nOpen World",
+      "lines": [
+       "$56M opening"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "3. Dune:\nPart Three",
+      "lines": [
+       "$39.3M weekend",
+       "$156.1M total"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, a volcano that chilled the ice age, a very small shrew, and starlight on a chip.",
+    "text": "**The Younger Dryas**, a 1,200-year cold snap that abruptly interrupted the warming at the end of the last ice age about 12,900 years ago, may have had a volcanic trigger. A team led by the Korea Polar Research Institute sampled three Greenland ice cores at 2-to-4-year resolution and found sulfur from a massive tropical eruption about 20 years before the cold set in, followed by a sharp temperature drop, then expanding sea ice and shifting winds.\n\n**The Miipuvuchi shrew**, newly described from Colorado's San Juan Mountains, is the smallest mammal now known in North America and the first new U.S. land mammal described from fresh specimens in 88 years. It weighs about as much as a single peanut M&M, and its name means \"tiny\" in the Ute language.\n\n**CHARIOT**, an experimental instrument on Mount Wilson in California, merged starlight from two telescopes using a glass chip about an inch wide, with channels written inside the glass by laser. On its last run it picked up a star about 100 times fainter in infrared than Vega, beyond the reach of the system it replaced.",
+    "links": [
+     {
+      "text": "Younger Dryas eruption",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_national/1293931.html"
+     },
+     {
+      "text": "Miipuvuchi shrew",
+      "url": "https://www.nationalgeographic.com/animals/article/new-mammal-shrew"
+     },
+     {
+      "text": "Starlight chip",
+      "url": "https://www.earth.com/space/astronomers-merged-starlight-from-two-telescopes-using-a-glass-chip-about-an-inch-wide/"
+     }
+    ]
+   },
+   {
+    "title": "A dentist's invention, chewed over.",
+    "text": "Here is a bit of Ohio lore for the date. On December 28, 1869, **William Finley Semple**, a dentist in Mount Vernon, Ohio, received U.S. Patent No. 98,304 for an \"improved chewing-gum,\" often called the first chewing gum patent in the country. His gum was made of rubber and meant to clean the teeth, with additives such as powdered licorice root and charcoal to do the scrubbing. He never brought it to market, and gum went on to become the candy aisle's sweetest argument against his whole idea.",
+    "links": [
+     {
+      "text": "Patent No. 98,304",
+      "url": "https://patentimages.storage.googleapis.com/a2/0c/35/bd3824625461b3/US98304.pdf"
+     },
+     {
+      "text": "William F. Semple",
+      "url": "https://en.wikipedia.org/wiki/William_F._Semple"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Starfleet regulations contain exactly one exemption for the week between Christmas and New Year's. During this period, any officer may enter the stardate in the captain's log as \"whatever day it is,\" and no one on the bridge will be able to correct them."
+   }
+  ]
+ },
  "2026-12-27": {
   "date": "Sunday Dec 27, 2026",
   "intro": "Good morning. It is a gray, unhurried Sunday in the lull between the holidays, with a full NFL afternoon leading into a Jaguars-Cowboys game on Sunday Night Football. The day's biggest weather story belongs to the East Coast, where a nor'easter is set to wind up overnight.",
@@ -1259,235 +1496,6 @@
    {
     "title": "And finally,",
     "text": "Why do reindeer make such terrible poker players? Because they can never keep a straight face when there are a lot of bucks on the table."
-   }
-  ]
- },
- "2026-12-21": {
-  "date": "Monday Dec 21, 2026",
-  "intro": "Good morning. Monday brings the winter solstice, a mild sunny stretch in Ohio before midweek rain, a blockbuster box-office record, and SpaceX taking another shot at Starship Flight 16 after Sunday's pad leak.",
-  "items": [
-   {
-    "title": "First, the weather, a mild solstice before Wednesday's soak.",
-    "text": "**Tipp City** gets a bright, calm Monday and an even warmer Tuesday before rain moves in late Tuesday night and turns gusty through Wednesday, followed by a sharp drop in temperature Wednesday night.\n\n**The Plains and Upper Midwest** face a much rougher travel setup ahead of Christmas. Winter storm watches now span 6 states from Kansas and Nebraska through Iowa into Minnesota and Wisconsin, where rain flips to heavy, wind-driven snow Tuesday night into Wednesday with 45 mph gusts, 6 to 12 inches possible in parts of northwest Wisconsin, and a quick flash freeze Wednesday evening.",
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "50° / 36°",
-       "Sunny"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Tuesday",
-      "lines": [
-       "58° / 46°",
-       "Mostly sunny,\nrain late"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Wednesday",
-      "lines": [
-       "62° / 31°",
-       "Rain, windy"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
-     },
-     {
-      "text": "Midwest winter storm watches",
-      "url": "https://ryanhallyall.com/news/winter-storm-watches-in-6-states-ahead-of-tuesday-night-and-wednesday-snow"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, and Starship tries again.",
-    "text": "Markets are open for a holiday-shortened week, and **Wall Street** is building on Friday's broad rally in early Monday trading as the Nasdaq-100's annual reshuffle takes effect at the open. Trading is light ahead of Thursday's early close and Friday's holiday shutdown, with Wednesday's PCE inflation and GDP prints still the week's main macro test.\n\n**Tesla** outperformed the broader tech tape on Friday after reports that the California DMV is reviewing the company's driverless testing application and Seaport Global Securities lifted its target. Meanwhile, merger chatter with SpaceX has officially cooled after the two sides walked away from talks over valuation and terms.\n\n**Starship Flight 16** is back on the schedule at Starbase, Texas, after a leak in the ground-side propellant loading system forced a scrub 21 minutes before Sunday's liftoff. Teams expect repairs in time for today's afternoon window to attempt the mission's first dual catch of both Super Heavy and the upper stage.",
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,301.33",
-       "+1.46% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "24,888.18",
-       "+1.92% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$393.33",
-       "+4.60% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$153.97",
-       "+1.02% Fri"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Starship Flight 16",
-      "lines": [
-       "Mon 4:00 ET",
-       "75-min window"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Friday market close",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026"
-     },
-     {
-      "text": "Tesla DMV review",
-      "url": "https://www.heygotrade.com/en/news/tesla-tsla-stock-news-december-21-2026/"
-     },
-     {
-      "text": "Starship Flight 16 retry",
-      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the House closes out its term on AI chips.",
-    "text": "**House Republicans** are spending their final scheduled legislative day in the majority voting on a combined package of China semiconductor export controls cleared by the Senate over the weekend. The bundle pairs location-tracking rules for restricted AI chips with curbs on overseas cloud rentals, serving as the outgoing Congress's last major floor business before new Democratic majorities take control of both chambers on Jan. 3.",
-    "links": [
-     {
-      "text": "House chip export vote",
-      "url": "https://www.rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, Monday night in Arrowhead and MAC bowl week opens.",
-    "text": "**Monday Night Football** wraps up Week 15 in Kansas City, where the Chiefs welcome back a full-speed Patrick Mahomes against a New England offense leaning on backup quarterback Tommy DeVito, who is nursing a rib injury with Drake Maye out. Forecast winds near 20 mph at Arrowhead have pushed the total steadily down since opening.\n\n**MAC bowl week** kicks off this afternoon on Boise's blue turf in the Famous Idaho Potato Bowl. Western Michigan plays under interim head coach Walt Bell after Lance Taylor departed for Maryland, while Texas State arrives without top receiver Chris Dawn Jr. Tomorrow brings a doubleheader for the conference with Miami of Ohio facing Delaware and MAC champion Toledo meeting Georgia Southern.\n\n**Men's college basketball** has 9 ranked teams on Monday's slate, highlighted by a top-20 clash at Madison Square Garden as No. 17 Texas Tech meets No. 6 Duke at 7:00 Eastern on Amazon Prime Video. In the new Week 7 AP Top 25 released this morning, No. 1 Illinois holds the top spot just ahead of unbeaten No. 2 Texas, while No. 3 Houston slides two spots.",
-    "boxes": [
-     {
-      "title": "Mon 8:15 ET · ESPN/ABC",
-      "lines": [
-       "NE Patriots",
-       "(7-6) o37.5",
-       "KC Chiefs",
-       "(9-4) -10.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Mon 2:30 ET · ESPN",
-      "lines": [
-       "Western Michigan",
-       "(8-4) o55.5",
-       "Texas State",
-       "(7-5) -13.5"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Patriots at Chiefs preview",
-      "url": "https://www.covers.com/nfl/patriots-vs-chiefs-prediction-picks-odds-dec-21-2026"
-     },
-     {
-      "text": "Famous Idaho Potato Bowl",
-      "url": "https://www.cbssports.com/betting/news/western-michigan-texas-state-odds-prediction-time-2026-famous-idaho-potato-bowl-picks-bets/"
-     },
-     {
-      "text": "Men's Top 25 Monday slate",
-      "url": "https://sports.iheart.com/content/2026-12-21-how-to-watch-top-25-college-basketball-on-tv-or-streaming-december-21-2026/"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Dunesday rewrites the box-office record book.",
-    "text": "**Avengers: Doomsday** and Dune: Part Three powered the biggest overall weekend in North American box-office history, nearly doubling the 2023 Barbenheimer pairing as the two blockbusters combined for almost $1.2B worldwide. Doomsday alone shattered the single-film domestic opening mark set in July by Spider-Man: Brand New Day, while Dune: Part Three delivered a hefty second-place debut. Behind the two giants, The Hunger Games: Sunrise on the Reaping crossed $301.9M domestic in its fifth week, followed by Zero A.D.: The Birth of Christ at $3.2M and Focker-in-Law at $2.7M.\n\n**The Further Mis-Adventures of Cliff Booth**, director David Fincher's Brad Pitt-starring follow-up written by Quentin Tarantino, arrives on Netflix this Wednesday, Dec. 23, after its limited IMAX run.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "boxes": [
-     {
-      "title": "Weekend box office",
-      "lines": [
-       "1. Doomsday · $365M",
-       "2. Dune: Part Three · $78M",
-       "3. Hunger Games · $6.0M"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Frame total",
-      "lines": [
-       "$465M",
-       "North American\nrecord"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Dunesday record weekend",
-      "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo"
-     },
-     {
-      "text": "Weekend box office chart",
-      "url": "https://boxofficewatch.com/weekend/"
-     },
-     {
-      "text": "Cliff Booth on Netflix",
-      "url": "https://www.mediaplaynews.com/brad-pitts-the-further-mis-adventures-of-cliff-booth-comes-to-netflix-dec-23/"
-     }
-    ]
-   },
-   {
-    "title": "Around town, holiday lights through Wednesday.",
-    "text": "Lost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, air-to-plastic chemistry, subterranean DNA, and a predicted superconductor.",
-    "text": "**Chemists in Japan** at RIKEN and the University of Tokyo have turned ordinary atmospheric carbon dioxide into a durable, recyclable plastic in seconds at room temperature, with no heat, pressure, or catalyst required. Published in Science, the reaction binds CO2 into cross-linked polymer chains that later break back down in a simple bath, locking the carbon into a mineral for reuse.\n\n**Tiny eyeless crustaceans** called bathynellaceans, which live between grains of sand in underground aquifers on every continent except Antarctica, have upended an evolutionary origin story. Genetic analysis by researchers at the Indian Institute of Science suggests the subterranean animals did not descend from a single ancient population on Pangaea, but evolved separately in northern and southern lineages.\n\n**A Cornell machine-learning model** trained on a century of superconductivity experiments predicted that a crystal of platinum, lead, and bismuth would lose electrical resistance at 2.93 Kelvin. Chemists at Princeton grew the material and measured 2.98 Kelvin, marking the first quantitative match between a predicted and measured superconducting temperature in a newly identified crystal family.",
-    "links": [
-     {
-      "text": "CO2 recyclable plastic",
-      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-     },
-     {
-      "text": "Subterranean crustacean DNA",
-      "url": "https://scitechdaily.com/dna-from-eyeless-crustaceans-challenges-a-major-evolutionary-origin-story/"
-     },
-     {
-      "text": "AI-predicted superconductor",
-      "url": "https://www.technology.org/2026/12/21/chemical-clue-leads-custom-ai-model-to-new-family-of-superconductors/"
-     }
-    ]
-   },
-   {
-    "title": "Two peach baskets, a soccer ball, and no dribbling.",
-    "text": "On this day 135 years ago, **James Naismith** tacked 13 rules to a gym bulletin board in Springfield, Massachusetts, and introduced a restless class of 18 students to a winter indoor game inspired by his childhood memories of Duck on a Rock. The first contest was played with a soccer ball and two closed peach baskets borrowed from the building manager, meaning someone had to fish the ball out after every point, and Naismith made no provision for dribbling at all — once you caught the ball, you either passed or shot.",
-    "links": [
-     {
-      "text": "First basketball game, 1891",
-      "url": "https://www.smithsonianmag.com/smart-news/how-a-college-gym-teacher-in-massachusetts-invented-a-new-sport-to-keep-his-students-entertained-and-fit-during-the-frigid-winter-180985651/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Two movies just pulled in nearly half a billion dollars over a single weekend, which does suggest something notable about holiday travel. Apparently, a great many people will gladly pay $20 to sit in a dark room for 3 hours where nobody is allowed to ask them about their plans for the new year."
    }
   ]
  }
