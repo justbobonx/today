@@ -1,4 +1,242 @@
 {
+ "2026-12-29": {
+  "date": "Tuesday Dec 29, 2026",
+  "intro": "Good morning. The year has 3 days left, counting today, and this Tuesday brings 3 college bowl games, ending with a ranked matchup in San Antonio tonight. Beyond that, the UN Security Council is holding an emergency meeting today over yesterday's U.S. strike on Cuba.",
+  "items": [
+   {
+    "title": "First, the weather, staying quiet and cold in Tipp City.",
+    "text": "**Tipp City** starts the day under mostly cloudy skies and barely any wind. Sunshine returns for Wednesday and Thursday, bringing gradually milder afternoons, though the nights stay well below freezing.\n\n**The nor'easter** is weakening as it moves off toward Canada, leaving more than 650,000 homes and businesses without power this morning. At least 3 people died in the storm.\n\n**An atmospheric river** has reached California, the first of several Pacific storms expected over the coming days. Forecasters warn of flash flooding and debris flows, and some Sierra peaks could get 6 to 12 feet of snow under blizzard conditions.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+     },
+     {
+      "text": "National storms",
+      "url": "https://www.usatoday.com/story/news/weather/2026/12/29/noreaster-storm-california-atmospheric-river-weather-latest-updates/93407458007/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "37° / 24°",
+       "Mostly cloudy"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Wednesday",
+      "lines": [
+       "41° / 23°",
+       "Sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Thursday",
+      "lines": [
+       "43° / 30°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "On Wall Street, chips drag as Treasury sells more debt.",
+    "text": "The stock market is open for the third-to-last trading session of 2026. After a slight decline Monday, the **S&P 500** and Nasdaq started this morning lower again, led by chip stocks such as Micron, Arm and Marvell. The Dow has been holding up a little better.\n\n**Tesla** fell more sharply than the broader market Monday as electric-vehicle stocks slipped ahead of early January's fourth-quarter delivery report. On Monday the company also began offering its supervised Assisted Driving system in Sweden, after that country's transport agency decided not to wait for final approval across the European Union.\n\n**SpaceX** ended Monday nearly unchanged. Tonight it plans to launch a classified mission for the U.S. Space Force from Vandenberg Space Force Base in California.\n\n**Treasury** auctions 7-year notes at 1:00 this afternoon. Monday's 2-year and 5-year auctions drew weaker demand than expected, and yields are rising again this morning. Before the bell, home-price data showed October gains remaining modest and mixed.",
+    "links": [
+     {
+      "text": "Morning market",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897"
+     },
+     {
+      "text": "Tesla in Sweden",
+      "url": "https://teslanorth.com/2026/12/28/tesla-assisted-driving-sweden-approval/"
+     },
+     {
+      "text": "SpaceX launch",
+      "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/"
+     },
+     {
+      "text": "Treasury yields",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,418.97",
+       "-0.2% Mon"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "25,090.63",
+       "-0.4% Mon"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla",
+      "lines": [
+       "$385.83",
+       "-2.0% Mon"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX",
+      "lines": [
+       "$154.47",
+       "-0.4% Mon"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX launch",
+      "lines": [
+       "Tue 8:20 ET",
+       "4-hour window"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "In Washington and abroad, the dispute over Cuba widens.",
+    "text": "**Cuba** has severed diplomatic ties with the United States and requested today's emergency meeting of the UN Security Council. Britain has declined to support the strike and France has called it a violation of international law, and President Trump later acknowledged that U.S. intelligence had not indicated an imminent attack. Russian President Vladimir Putin called Cuban President Miguel Díaz-Canel this morning to express support. Tonight Trump is due to have dinner with leaders of the Shield of the Americas, a U.S.-led group of Latin American countries.\n\n**The Strait of Hormuz** remains dangerous for shipping. President Trump said Monday that the U.S. has total control of the waterway, while Iran's Revolutionary Guard said 3 oil tankers struck mines there. Iran is urging Washington to show it is serious about diplomacy, and the U.S. naval blockade of Iranian ports continues.",
+    "links": [
+     {
+      "text": "Cuba developments",
+      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+     },
+     {
+      "text": "Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+     }
+    ]
+   },
+   {
+    "title": "Sports, an all-day bowl tripleheader and new NFL injuries.",
+    "text": "**The Birmingham Bowl** opens today's tripleheader on ESPN, with East Carolina meeting South Carolina for the first time in a bowl game. The Pop-Tarts Bowl in Orlando follows, pairing Oklahoma State, which has the nation's top offense, with Clemson, in the first meeting between the 2 programs.\n\n**The Alamo Bowl** puts No. 18 Houston against No. 17 Oregon in San Antonio tonight. Houston's freshman quarterback Keisean Henderson took over after Conner Weigman's shoulder injury, and Oregon will be without quarterback Dante Moore, who is out for the season; Nebraska transfer Dylan Raiola has been playing in his place. The College Football Playoff quarterfinals begin tomorrow night.\n\n**Ohio University** and North Dakota State have never met on the football field before Saturday's Arizona Bowl. North Dakota State is in its first season in the top FBS division.\n\n**The NFL** begins Week 17 on Thursday night, New Year's Eve, when the Ravens visit the Bengals. Baltimore confirmed that quarterback Lamar Jackson will miss the final 2 games with his thumb injury, while Cincinnati's Joe Burrow took full part in Monday's walkthrough despite a rib injury. Also in the AFC North, Cleveland lost defensive tackle Maliek Collins for the season to a torn Achilles.\n\n**Detroit** safety Brian Branch was taken to a hospital during last night's game and is in concussion protocol while doctors evaluate his back and torso. The Giants' J.J. McCarthy hurt his right hand in the same game and was due for an MRI today. Elsewhere, Dallas receiver CeeDee Lamb entered concussion protocol, and Miami quarterback Malik Willis will undergo surgery that ends his season.\n\n**Men's college basketball** starts with No. 7 Virginia at Clemson at noon on ESPN2, and the late game is San Diego State at No. 10 UCLA. In Monday's final Coaches Poll of 2026, Kentucky returned to the rankings in place of Louisville, while Texas Tech and Utah State each dropped several spots. No. 12 Kansas will be without guard Melvin Council Jr. tonight, but he is practicing again after foot surgery and could return for Saturday's conference opener.",
+    "links": [
+     {
+      "text": "Today's bowls",
+      "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-tuesday-dec-29-east-south-carolina-oklahoma-state-clemson-houston-oregon"
+     },
+     {
+      "text": "Ohio University",
+      "url": "https://ohiobobcats.com/news/2026/12/28/ohio-football-set-for-arizona-bowl-against-ndsu"
+     },
+     {
+      "text": "NFL news",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+     },
+     {
+      "text": "Coaches Poll",
+      "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/28/college-basketball-rankings-top-25-ap-coaches-poll-new-dec-28/93397115007/"
+     },
+     {
+      "text": "Kansas injuries",
+      "url": "https://heavy.com/sports/mens-college-basketball/kansas-jayhawks/kansas-bill-self-melvin-council-tyran-stokes-injury-update/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Tue 2:00 ET · ESPN",
+      "lines": [
+       "ECU Pirates",
+       "(7-5) o47.5",
+       "SC Gamecocks",
+       "(6-6) -14"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tue 5:30 ET · ESPN",
+      "lines": [
+       "OKST Cowboys",
+       "(8-4) o50.5",
+       "Clemson Tigers",
+       "(8-4) -3"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tue 9:00 ET · ESPN",
+      "lines": [
+       "18 HOU Cougars",
+       "(9-3) o60.5",
+       "17 ORE Ducks",
+       "(8-4) -4.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tue 10:00 ET · FS1",
+      "lines": [
+       "SDSU Aztecs",
+       "(10-2) o147.5",
+       "10 UCLA Bruins",
+       "(12-1) -9.5"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "On screen, an extended Spider-Man and a possible return for Lando.",
+    "text": "**Spider-Man: Brand New Day** made its streaming debut on Netflix today in an extended cut. Tom Holland's summer blockbuster now includes longer action scenes and a restored cameo by Rosario Dawson.\n\n**Lando Calrissian** may yet get his own Star Wars movie. An industry insider has suggested Lucasfilm plans to revive the long-troubled solo film, and although the studio hasn't confirmed it, Lucasfilm filed a trademark for \"Lando Star Wars\" last week covering film, television and games.\n\nParamount+ · The Day series premiere · Thu Dec 31\n\nNBC · The Rockford Files series premiere · Sat Jan 2, 8:00 PM",
+    "links": [
+     {
+      "text": "Spider-Man",
+      "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598/"
+     },
+     {
+      "text": "Lando Calrissian",
+      "url": "https://gizmodo.com/lando-calrissian-star-wars-movie-may-be-back-on-at-lucasfilm-2000857470"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, batteries for lunch and new life in the deep.",
+    "text": "**An edible battery** shaped like a strand of spaghetti could power medical devices inside the digestive tract. Researchers writing in Science describe swallowing one so that magnets guide it to the implanted device. It works for about 24 hours, then detaches and breaks down on its way out. So far it has been tested only in rats and pigs.\n\n**The midwater off Brazil** yielded 31 species new to science during a recent Schmidt Ocean Institute expedition, including 9 jellyfish, 7 siphonophores and several comb jellies. The team identified them within days, partly by sequencing genomes aboard the ship, whereas the process can take decades.\n\n**Tornado Alley** may shift toward the southeastern United States. Researchers at the University of Illinois Urbana-Champaign ran climate models detailed enough to represent individual thunderstorms, and under a worst-case emissions scenario they project about 30% more tornadoes nationwide in 2040 to 2059.",
+    "links": [
+     {
+      "text": "Edible batteries",
+      "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330"
+     },
+     {
+      "text": "Midwater species",
+      "url": "https://www.marinetechnologynews.com/news/schmidt-ocean-institute-research-663043"
+     },
+     {
+      "text": "Tornado projections",
+      "url": "https://gizmodo.com/atmospheric-scientists-predict-americas-tornado-alley-could-move-by-midcentury-2000857385"
+     }
+    ]
+   },
+   {
+    "title": "An overlooked grave turns out to hold a bead maker.",
+    "text": "Here's a small mystery from a museum collection. A grave at **Uthaug, Norway**, excavated in 1998, drew little attention until an archaeologist studying old beads came across it again. The person buried there in the mid-8th century, at the dawn of the Viking Age, wore a belt with 16 beads and was laid to rest with a pregnant sheep, a comb, and pieces of raw glass, including fragments of Roman mosaic. The raw glass suggests that beads were being made in this coastal village, well away from the known workshops of southern Scandinavia.",
+    "links": [
+     {
+      "text": "Uthaug burial",
+      "url": "https://phys.org/news/2026-12-pregnant-sheep-roman-glass-belt.html"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Why did the calendar refuse to play poker this week? It only had 3 days left, and it didn't want to fold on New Year's Eve."
+   }
+  ]
+ },
  "2026-12-28": {
   "date": "Monday Dec 28, 2026",
   "intro": "Good morning. It is a cold, quiet Monday at the start of the last week of 2026, with two college bowl games this afternoon and the Giants visiting Detroit on Monday Night Football tonight. The morning's biggest story came overnight, when the United States struck a military site in Havana.",
@@ -1280,222 +1518,6 @@
    {
     "title": "And finally,",
     "text": "A chemist and a chef walk into a kitchen on Christmas Eve. The chef asks for a pinch of salt; the chemist hands over sodium chloride and warns that it is 100% volatile if you forget the chlorine. This is why nobody invites the science officer to glaze the ham."
-   }
-  ]
- },
- "2026-12-22": {
-  "date": "Tuesday Dec 22, 2026",
-  "intro": "Good morning. Tuesday brings a mild Ohio afternoon before Wednesday's soak, a MAC bowl doubleheader on ESPN, chip stocks sliding after Congress passed China export curbs, and SpaceX aiming for the first-ever tower catch of an orbital Starship upper stage.",
-  "items": [
-   {
-    "title": "First, the weather, one more mild day before rain and a sharp chill.",
-    "text": "**Tipp City** gets a pleasant, breezy Tuesday before rain arrives overnight and turns heavy and gusty through Wednesday, followed by a sudden plunge in temperatures heading into Christmas Eve.\n\n**Across the country**, the Christmas week storm is sharpening its hazards. NOAA's Weather Prediction Center now flags a moderate risk of flash flooding from southern Alabama into Georgia tomorrow with up to 6 inches of rain possible, while the Upper Midwest braces for 5 to 8 inches of snow in the Twin Cities and locally over 15 inches in northern Wisconsin.",
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "58° / 45°",
-       "Mostly sunny,\nrain late"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Wednesday",
-      "lines": [
-       "63° / 30°",
-       "Rain, windy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Thursday",
-      "lines": [
-       "34° / 25°",
-       "AM rain chance,\nmostly cloudy"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
-     },
-     {
-      "text": "Christmas week storm",
-      "url": "https://forecastquant.com/news/christmas-week-storm-day-by-day-6-inches-rain-15-inches-snow/"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, chips slide, and Ship 43 comes home.",
-    "text": "Markets are open, and **tech stocks** are under pressure in early Tuesday trading after Congress unanimously cleared new semiconductor export curbs late Monday. Nvidia and other chipmakers are pulling the Nasdaq lower and threatening to snap a four-day winning streak ahead of tomorrow's PCE inflation and GDP prints.\n\n**SpaceX** cleared the first half of its milestone yesterday when Starship Flight 16 lifted off from Starbase, caught Super Heavy Booster 23 back on the tower, and deployed all 24 Starlink V3 satellites into orbit. Ship 43 is set to attempt the first orbital upper-stage tower catch this afternoon if controllers clear its return path over land. Shares slipped Monday after the company and Elon Musk confirmed distributing roughly 18.4 million shares to children's Trump Accounts.\n\n**Tesla** gave back a sliver of Friday's surge in Monday's session, drifting modestly lower while broader equities extended their rebound.",
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,349.16",
-       "+0.66% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "25,017.28",
-       "+0.52% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$391.54",
-       "-0.46% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$151.77",
-       "-1.43% Mon"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Ship 43 catch",
-      "lines": [
-       "Tue ~2:45 ET",
-       "Starbase tower"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Monday market close",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-21-2026"
-     },
-     {
-      "text": "Starship Flight 16",
-      "url": "https://thespaceroad.com/articles/is-starship-flight-16-ready/"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the 119th Congress closes with a unanimous chip vote.",
-    "text": "**The House** wrapped up the final floor business of the 119th Congress late Monday, passing the bipartisan Export Controls Modernization Act 331-0 to tighten limits on advanced AI chips and chipmaking gear headed for China. The package now heads to President Donald Trump at Mar-a-Lago, though the White House has not yet confirmed whether he will sign it before Speaker Mike Johnson hands the gavel to incoming Democratic majorities on Jan. 3.",
-    "links": [
-     {
-      "text": "119th Congress final votes",
-      "url": "https://rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority"
-     }
-    ]
-   },
-   {
-    "title": "Sports, a MAC bowl doubleheader and Week 16 quarterback news.",
-    "text": "**MAC bowl week** hits full stride with two conference matchups on ESPN. First up is the inaugural Puerto Rico Bowl in Bayamón, where an injury-depleted Miami of Ohio team turns to freshman quarterback Drew Bellisari against Delaware's Nick Minicucci. Then MAC champion Toledo puts its 7-game winning streak against Sun Belt champion Georgia Southern in Orlando's Cure Bowl, though the Rockets are without starting quarterback John Alan Richter, who entered the transfer portal after throwing 388 of the team's 395 passes this season.\n\n**The Independence Bowl** closes the football night in Shreveport as former Pac-12 rivals reunite. No. 22 Washington arrives at full strength behind returning quarterback Demond Williams Jr. and receiver Chris Lawson, while Arizona State turns to quarterback Jake Fette following heavy roster departures.\n\n**In the NFL**, Week 16 opens Thursday night with Houston visiting Philadelphia, and Eagles coach Nick Sirianni confirmed this morning that Tanner McKee will start at quarterback after Joe Milton's injury, with Cole Payton backing him up. Elsewhere, Saints coach Kellen Moore ruled quarterback Tyler Shough out for Sunday against Arizona with a shoulder injury.\n\n**Men's college basketball** has 8 ranked teams on Tuesday's slate, led by unbeaten No. 4 LSU hosting Louisiana, No. 13 Indiana hosting Fairleigh Dickinson, No. 5 Michigan State facing Oakland, No. 10 UCLA hosting UC Riverside, and No. 12 Kansas meeting Indiana State.",
-    "boxes": [
-     {
-      "title": "Tue 1:30 ET · ESPN",
-      "lines": [
-       "Delaware",
-       "(6-6) o55.5",
-       "Miami (OH)",
-       "(8-4) +2"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tue 5:00 ET · ESPN",
-      "lines": [
-       "Toledo",
-       "(11-2) o52",
-       "Georgia Southern",
-       "(9-4) -11"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Tue 8:30 ET · ESPN",
-      "lines": [
-       "Arizona State",
-       "(6-6) o49.5",
-       "22 Washington",
-       "(8-4) -9.5"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Bowl schedule",
-      "url": "https://www.ncaa.com/news/football/article/2026-12-22/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-     },
-     {
-      "text": "Cure Bowl preview",
-      "url": "https://www.cbssports.com/college-football/news/conference-champions-toledo-georgia-southern-meet-in-cure-bowl/"
-     },
-     {
-      "text": "Eagles quarterback news",
-      "url": "https://clutchpoints.com/nfl/philadelphia-eagles/eagles-news-nick-sirianni-reveals-qb1-tnf-vs-texans-after-joe-milton-injury"
-     },
-     {
-      "text": "Top 25 basketball schedule",
-      "url": "https://wtop.com/sports/2026/12/ncaa-mens-basketball-top-25-schedule-53/"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Hyrule gets its first trailer and Carl gets a movie.",
-    "text": "**The Legend of Zelda** live-action film debuted its first trailer this morning to cap the franchise's 40th anniversary, giving fans a sweeping look at director Wes Ball's Hyrule with Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda ahead of its April theatrical release.\n\n**Dungeon Crawler Carl** is expanding into a broader franchise at NBCUniversal, which announced a theatrical movie directed by Taika Waititi alongside the already greenlighted Peacock television series from Seth MacFarlane's Fuzzy Door and writer Chris Yost.\n\nNetflix · The Further Mis-Adventures of Cliff Booth · premieres Wed Dec 23\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "The Legend of Zelda trailer",
-      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-     },
-     {
-      "text": "Dungeon Crawler Carl movie",
-      "url": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/"
-     }
-    ]
-   },
-   {
-    "title": "Around town, two nights left for holiday lights.",
-    "text": "Lost Creek Reserve, Troy · Holiday Lights · nightly 6:00 to 9:00 PM through Dec 23 · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, a nerve-ring anemone, self-aware hearing, and magnetic whirlwinds.",
-    "text": "**A brainless sea anemone** called Nematostella vectensis has surprised researchers at the Stowers Institute for Medical Research, who discovered a clustered, ganglion-like nerve ring around its mouth that processes information and coordinates feeding in a way usually associated with centralized nervous systems.\n\n**Human hearing** carries its own built-in confidence meter, according to an MIT McGovern Institute study showing that when echoes or background noise make a sound hard to place, the brain accurately estimates its own perceptual uncertainty rather than guessing blindly.\n\n**Nanoscale magnetic whirlwinds** that form naturally inside magnetic tunnel junctions have given Brown University physicists a non-destructive way to map hidden energy landscapes and microscopic flaws inside next-generation computer memory and quantum sensors while the devices are running.",
-    "links": [
-     {
-      "text": "Sea anemone nerve ring",
-      "url": "https://www.eurekalert.org/news-releases/1156947"
-     },
-     {
-      "text": "Brain uncertainty study",
-      "url": "https://mcgovern.mit.edu/2026/12/21/study-finds-the-brain-knows-when-its-sensory-perceptions-may-be-off/"
-     },
-     {
-      "text": "Magnetic tunnel junction vortices",
-      "url": "https://www.brown.edu/news/2026-12-22/magnetic-tunnel-junction-vortex"
-     }
-    ]
-   },
-   {
-    "title": "Eighty bulbs and a revolving parlor tree.",
-    "text": "On Dec. 22, 1882, **Edward Hibberd Johnson**, vice president of the Edison Electric Light Company, unveiled the first electrically lit Christmas tree in his Manhattan parlor. Rather than risk open candles, he hand-wired 80 walnut-sized red, white, and blue bulbs around a tree mounted on a motorized rotating stand, drawing a crowd of baffled Victorians to his window to watch the tree spin in color.",
-    "links": [
-     {
-      "text": "First electric Christmas tree",
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians.html"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Why do reindeer make such terrible poker players? Because they can never keep a straight face when there are a lot of bucks on the table."
    }
   ]
  }
