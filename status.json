@@ -1,4 +1,247 @@
 {
+ "2026-12-30": {
+  "date": "Wednesday Dec 30, 2026",
+  "intro": "Good morning. Two days remain in 2026, and this Wednesday brings the first College Football Playoff quarterfinal tonight in the Arizona desert, where the last unbeaten team in the country takes the field. On Wall Street, the afternoon belongs to the Federal Reserve's meeting minutes.",
+  "items": [
+   {
+    "title": "First, the weather, bright but cold.",
+    "text": "**Tipp City** gets a fine sunny day with hardly a breath of wind, and Thursday looks much the same. Clouds move in for New Year's Day, with nights a little less bitter.\n\n**California** is taking one Pacific storm after another. Flash floods swamped Bay Area neighborhoods overnight, evacuation orders are in place, and today is the peak of a Sierra Nevada blizzard that could bury the passes under 2 to 5 more feet of snow and close mountain travel entirely.\n\n**The nor'easter's** death toll on the East Coast has risen to 5.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+     },
+     {
+      "text": "California storms",
+      "url": "https://weather.com/2026/12/30/storms/severe/california-storms-swamp-streets-force-evacuations-and-shut-ski-resorts"
+     },
+     {
+      "text": "Storm week",
+      "url": "https://www.washingtonpost.com/weather/2026/12/30/series-storms-is-pummeling-california-all-week/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "42° / 23°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Thursday",
+      "lines": [
+       "43° / 30°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Friday",
+      "lines": [
+       "45° / 35°",
+       "Mostly cloudy"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "On Wall Street, waiting on the Fed's notes.",
+    "text": "The stock market is open for the second-to-last session of 2026. The **S&P 500** and Nasdaq slipped for a second straight day on Tuesday, with chip stocks leading the way down again; Micron was the index's worst performer. Alphabet also fell after Google said an attacker had copied code from 2 of its Gemini AI models, though it saw no sign that customer or training data was touched. Futures are edging higher this morning.\n\n**The Federal Reserve** releases the minutes of its December meeting at 2:00 this afternoon. Traders already expect a rate increase in January, so the question is how many more officials have in mind, with the 10-year Treasury yield sitting above 5%.\n\n**Tesla** barely moved on Tuesday, but it is headed for its first yearly decline since 2022. The fourth-quarter delivery report comes early in January, and Wall Street's average forecast leaves it roughly 2,000 cars shy of the record set in 2023.\n\n**SpaceX** ended flat a day after asking the FCC to approve Lunarlink, a network of satellites around the Moon and along the route from Earth, relaying traffic home through Starlink. Last night's Space Force launch from Vandenberg was scrubbed for weather.",
+    "links": [
+     {
+      "text": "Tuesday's close",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897"
+     },
+     {
+      "text": "Fed minutes",
+      "url": "https://etf.net/news/fed-minutes-due-as-oil-slides-2026-12-30"
+     },
+     {
+      "text": "Tesla deliveries",
+      "url": "https://www.reuters.com/business/autos-transportation/musks-tesla-set-end-delivery-slump-europe-gains-offset-china-us-declines-2026-12-30/"
+     },
+     {
+      "text": "Lunarlink",
+      "url": "https://orbitalpulse.io/daily/2026-12-30"
+     },
+     {
+      "text": "Launch scrub",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,393.40",
+       "-0.3% Tue"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "24,936.33",
+       "-0.6% Tue"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla",
+      "lines": [
+       "$384.24",
+       "-0.4% Tue"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX",
+      "lines": [
+       "$154.50",
+       "Flat Tue"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Fed minutes",
+      "lines": [
+       "Wed 2:00 ET"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "In Washington and at the UN, the Cuba fight moves to Congress.",
+    "text": "**The UN Security Council** ended more than 3 hours of emergency debate on Cuba without a vote or a joint statement. Secretary-General António Guterres called the strikes a violation of international law, and only Colombia and Argentina sided with Washington.\n\n**Congress** is where the next round will be fought. Democrats take control of both chambers on Sunday, and incoming House Foreign Affairs chairman Gregory Meeks says his committee will take up a war powers resolution on Cuba next Tuesday. Senators Chris Coons and Tim Kaine are working on companion measures to bar further strikes without congressional approval.\n\n**President Trump** said today that he spoke with Vladimir Putin about a prisoner swap, and he described Iran as desperate for a deal.",
+    "links": [
+     {
+      "text": "Security Council",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885/"
+     },
+     {
+      "text": "War powers",
+      "url": "https://english.elpais.com/usa/2026-12-30/trumps-next-battle-is-in-congress-as-he-seeks-to-block-war-powers-resolution.html"
+     },
+     {
+      "text": "Putin call",
+      "url": "https://www.reuters.com/world/europe/trump-says-he-speaks-putin-about-prisoner-swap-russia-pounds-ukraine-2026-12-30/"
+     },
+     {
+      "text": "Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
+     }
+    ]
+   },
+   {
+    "title": "Sports, the playoff resumes in the desert.",
+    "text": "**The Fiesta Bowl** opens the College Football Playoff quarterfinals tonight, with No. 2 Utah, the last unbeaten team in the top division, facing No. 7 Miami. It is a duel of Heisman finalists, Utah's Devon Dampier and Miami's Darian Mensah. Miami will be without running back CharMar Brown, lost for the season to a knee injury, and Javian Mallory is questionable. The other 3 quarterfinals follow on New Year's Day.\n\n**The Gator Bowl** leads off the day with Louisville and No. 23 Auburn, which is making its first Gator Bowl trip since 1974. In the afternoon, Penn State meets No. 24 Kentucky in the Music City Bowl, where Kentucky is chasing a 9th win in Will Stein's first season.\n\n**The NFL** has more quarterback trouble heading into Week 17. The Giants' J.J. McCarthy reportedly has a fractured thumb and is expected to miss this week, and Detroit's Jahmyr Gibbs is nursing a hip contusion ahead of the game against Chicago that decides the NFC North. Pittsburgh will start rookie Drew Allar against Tennessee, and Arizona fired general manager Monti Ossenfort.\n\n**Men's college basketball** has a light Wednesday, led by No. 14 St. John's at Providence and No. 15 USC at Purdue, both at 6:00. In this week's AP poll, Illinois sits at No. 1 and unbeaten Texas at No. 2.",
+    "links": [
+     {
+      "text": "Fiesta Bowl",
+      "url": "https://www.cbssports.com/betting/news/fiesta-bowl-preview-heisman-finalists-darian-mensah-devon-dampier-lead-hurricanes-utes-into-playoff-quarter/"
+     },
+     {
+      "text": "Miami injuries",
+      "url": "https://en.as.com/ncaa/miami-vs-utah-injury-report-whos-out-for-the-college-football-playoff-quaterfinal-game-f202612-n/"
+     },
+     {
+      "text": "Music City Bowl",
+      "url": "https://ukathletics.com/news/2026/12/29/big-blue-preview-kentucky-vs-penn-state-music-city-bowl/"
+     },
+     {
+      "text": "NFL news",
+      "url": "https://sports.yahoo.com/nfl/live/nfl-injury-news-live-updates-140206473.html"
+     },
+     {
+      "text": "AP Top 25",
+      "url": "https://apnews.com/hub/ap-top-25-college-basketball-poll"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Wed 11:30 ET · ESPN",
+      "lines": [
+       "LOU Cardinals",
+       "(8-4) o50.5",
+       "23 AUB Tigers",
+       "(8-4) -14.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Wed 3:00 ET · ESPN",
+      "lines": [
+       "PSU Nittany Lions",
+       "(7-5) o43.5",
+       "24 UK Wildcats",
+       "(8-4) -2.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Wed 7:30 ET · TNT",
+      "lines": [
+       "7 MIA Hurricanes",
+       "(12-2) o62.5",
+       "2 UTAH Utes",
+       "(13-0) +1.5"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "On screen, a record-setting wizard and a new home for The X-Files.",
+    "text": "**Harry Potter and the Philosopher's Stone** set a new high for HBO Max. The series premiere drew 46.8 million viewers worldwide in its first 3 days, far beyond the 28.8 million that House of the Dragon managed in 2022.\n\n**The X-Files** reboot from Ryan Coogler is moving its production from Vancouver to Chicago.\n\n**The Twin**, a 6-episode Netflix limited series with Jamie Dornan playing a dual role opposite Mackenzie Davis, arrives all at once on New Year's Day.\n\nParamount+ · The Day series premiere · Thu Dec 31\n\nNBC · The Rockford Files series premiere · Sat Jan 2, 8:00 PM",
+    "links": [
+     {
+      "text": "Harry Potter",
+      "url": "https://www.hollywoodreporter.com/dailyedition/29-12-2026/1236786609/"
+     },
+     {
+      "text": "The X-Files",
+      "url": "https://gizmodo.com/io9/movies"
+     },
+     {
+      "text": "The Twin",
+      "url": "https://www.tvtick.app/blog/new-tv-shows-january-2027"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, a brainless planner and a bat in disguise.",
+    "text": "**A sea anemone** with no brain turns out to have something brain-like after all. Scientists at the Stowers Institute found a tight ring of clustered neurons around the mouth of Nematostella vectensis, resembling the information-processing cells of more complex animals, which may help it decide when to swallow its prey. Textbooks have long described such creatures as running on a loose nerve net, and the find offers a clue to how brains first evolved.\n\n**The rufous dog-faced bat** of South America turns out to be 2 species. Brazilian researchers reexamined 54 museum specimens and found, through DNA and measurements, a larger, darker bat in the Amazon and a smaller one in the Atlantic Forest, now named Molossops olrogi. The new species lives only in one of the continent's most heavily cleared forests.",
+    "links": [
+     {
+      "text": "Sea anemone",
+      "url": "https://ecomagazine.com/news/research/stowers-institute-finds-neural-complexity-in-brainless-sea-anemone/"
+     },
+     {
+      "text": "Dog-faced bat",
+      "url": "https://www.futura-sciences.com/en/scientists-examined-54-museum-specimens-of-the-rufous-dog-faced-bat-they-found-two-species-not-one_905555/"
+     }
+    ]
+   },
+   {
+    "title": "The last piece of the lower 48, bought for a railroad.",
+    "text": "Here is a bit of map history for the date. On December 30, 1853, **James Gadsden**, the U.S. minister to Mexico, signed a treaty with Santa Anna's government to buy a strip of desert south of the Gila River, chiefly because it offered the easiest ground for a southern railroad to the Pacific. The deal as signed covered 45,000 square miles for $15 million, but the Senate trimmed it to about 30,000 square miles for $10 million before ratifying it. Tucson came with it, and the purchase fixed the shape of the southern border of Arizona and New Mexico that is still on the map today.",
+    "links": [
+     {
+      "text": "Gadsden Purchase",
+      "url": "https://www.archives.gov/legislative/features/nm-az-statehood/gadsden.html"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "The Federal Reserve releases its minutes at 2:00 this afternoon. Investors would settle for just a few seconds of clarity."
+   }
+  ]
+ },
  "2026-12-29": {
   "date": "Tuesday Dec 29, 2026",
   "intro": "Good morning. The year has 3 days left, counting today, and this Tuesday brings 3 college bowl games, ending with a ranked matchup in San Antonio tonight. Beyond that, the UN Security Council is holding an emergency meeting today over yesterday's U.S. strike on Cuba.",
@@ -1288,236 +1531,6 @@
    {
     "title": "And finally,",
     "text": "Someone asked whether the stock market closing at 1:00 today counts as a half day. Given how many people have already checked out by 10:30, it is really more of a quarter day with a very generous lunch break."
-   }
-  ]
- },
- "2026-12-23": {
-  "date": "Wednesday Dec 23, 2026",
-  "intro": "Good morning. Christmas Eve arrives tomorrow, and Wednesday opens with a wet, blustery sweep across Ohio, a four-game bowl slate, a fresh inflation test for Wall Street, and SpaceX celebrating the first double tower catch of an orbital Starship.",
-  "items": [
-   {
-    "title": "First, the weather, a windy soak before a frosty Christmas Eve.",
-    "text": "**Tipp City** is in for a damp, gusty Wednesday with rain continuing into the evening and a slight chance of overnight thunder before temperatures drop sharply into a chilly, breezy Christmas Eve and a brighter Christmas Day.\n\n**Across the country**, NOAA's Weather Prediction Center warns that the central U.S. winter storm peaks today for holiday travelers. Heavy snow and strong winds are sweeping from the central Plains into the northern Great Lakes with sub-zero wind chills, while the same system drives heavy rain and a risk of severe thunderstorms across the South and Ohio Valley.",
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "62° / 29°",
-       "Rain, windy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Thursday",
-      "lines": [
-       "32° / 24°",
-       "Chance snow,\nbreezy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Friday",
-      "lines": [
-       "35° / 31°",
-       "Mostly sunny,\nbreezy"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
-     },
-     {
-      "text": "Christmas week storm",
-      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open, inflation bites, and SpaceX catches both stages.",
-    "text": "Markets are open for the last full session before Christmas, and **inflation data** is setting a cautious tone. The Federal Reserve's preferred core PCE gauge hit a 3-year high of 3.4% year-over-year in November, cooling early futures after Tuesday's chip-led pullback snapped a four-session winning streak. Meanwhile, the third estimate of third-quarter **GDP** held unrevised at an annualized 4.3% — the fastest pace since late 2023 — while November durable goods orders slipped 1.6%.\n\n**SpaceX** completed the first recovery of both stages of an orbital rocket on a single mission yesterday afternoon, catching Ship 43 at Starbase Pad 2 roughly 22 and a half hours after liftoff and confirming contact with all 24 newly deployed Starlink V3 satellites. Even with the milestone, shares slipped modestly Tuesday alongside the broader tech retreat, though holding up better than the Nasdaq.\n\n**Tesla** bucked Tuesday's semiconductor drag, edging slightly higher into the close.",
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,318.09",
-       "-0.42% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "24,745.98",
-       "-1.08% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$392.16",
-       "+0.16% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$150.35",
-       "-0.94% Tue"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Christmas Eve",
-      "lines": [
-       "Thu 1:00 ET",
-       "Early close"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Tuesday market close",
-      "url": "https://www.thestar.com.my/business/2026/12/23/sp-500-nasdaq-fall-on-chip-curbs-nvidia-downgrade"
-     },
-     {
-      "text": "Core PCE inflation",
-      "url": "https://www.investors.com/news/pce-inflation-nov-federal-reserve-rate-hike-sp-500/"
-     },
-     {
-      "text": "Q3 GDP",
-      "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/"
-     },
-     {
-      "text": "Starship Flight 16",
-      "url": "https://newspaceeconomy.ca/2026/12/22/spacex-starship-flight-16-first-double-catch/"
-     }
-    ]
-   },
-   {
-    "title": "In politics, a long-awaited farm bill reaches the president's desk.",
-    "text": "**President Donald Trump** is scheduled to sign the first five-year farm bill since 2018 at Mar-a-Lago at 4:00 Eastern today. Projected at nearly $1.4 trillion over 10 years, the legislation updates crop-price safety nets, reauthorizes nutrition assistance with new rules, and clears the way for year-round sales of higher-ethanol gasoline. White House officials have not yet said whether he plans to sign the AI chip export-control bill that cleared the House on Monday.",
-    "links": [
-     {
-      "text": "Farm bill signing",
-      "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
-     }
-    ]
-   },
-   {
-    "title": "Sports, four bowl games and Christmas Eve NFL injury watch.",
-    "text": "**College football** serves up four bowl games today, opening with a 2023 New Orleans Bowl rematch between Sun Belt contender Louisiana and CUSA champion Jacksonville State, which is missing opt-out quarterback Caden Creel. Fort Worth's Armed Forces Bowl pairs American Conference champion UTSA — chasing a program-record 12th win under interim coach Jess Loepp — against Air Force's nation-leading triple-option rushing attack. Later, former Pac-12 rivals Stanford and Oregon State reunite in San Diego's Poinsettia Bowl before two 11-win conference champions, Liberty and Mountain West winner New Mexico, close the night in the Frisco Bowl.\n\n**In the NFL**, injury reports are taking shape ahead of tomorrow night's Christmas Eve Week 16 opener between Houston and Philadelphia. Eagles running back Saquon Barkley and defensive tackle Jalen Carter remained sidelined at Tuesday's walkthrough with neck injuries, while receivers DeVonta Smith and Dallas Goedert trended upward; for Houston, linebacker Henry To'oTo'o and guard Ed Ingram sat out while wide receiver Tank Dell was limited. Looking ahead to Christmas Day, Friday brings a holiday NFL slate on Netflix starting with Green Bay at Chicago at 1:00 Eastern and Buffalo at Denver at 4:30 Eastern.\n\n**Men's college basketball** trims down to a compact pre-Christmas schedule with two ranked teams in action: No. 21 UConn opens Big East play at home against Georgetown at 3:00 Eastern on Peacock, and No. 14 St. John's visits Seton Hall at 8:00 Eastern on FS1. Closer to home, the Ohio Bobcats visit Robert Morris at 2:00 Eastern on ESPN+, and Dayton hosts Southeastern Louisiana at 7:00 Eastern.",
-    "boxes": [
-     {
-      "title": "Wed 2:00 ET · ESPN",
-      "lines": [
-       "Jacksonville State",
-       "(10-3) o48.5",
-       "Louisiana",
-       "(9-3) -3.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Wed 5:30 ET · ESPN",
-      "lines": [
-       "UTSA",
-       "(11-2) o54.5",
-       "Air Force",
-       "(9-3) -10"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Wed 7:30 ET · CW",
-      "lines": [
-       "Stanford",
-       "(7-5) o64.5",
-       "Oregon State",
-       "(7-5) -1.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Wed 9:00 ET · ESPN",
-      "lines": [
-       "New Mexico",
-       "(11-2) o45.5",
-       "Liberty",
-       "(11-2) -3.5"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Wednesday bowl schedule",
-      "url": "https://www.si.com/fannation/college/cfb-hq/schedules/college-football-bowl-schedule-today-what-games-to-watch-wednesday"
-     },
-     {
-      "text": "Eagles injury report",
-      "url": "https://theeagleswire.usatoday.com/story/sports/nfl/eagles/2026/12/22/eagles-injury-report-texans-saquon-barkley-jalen-carter-nolan-smith-tuesday/93353971007/"
-     },
-     {
-      "text": "College basketball slate",
-      "url": "https://bustingbrackets.com/ncaa-basketball-schedule-game-times-and-tv-networks-for-wednesday-december-23-basketball"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, the Schwartz returns and Cliff Booth hits Netflix.",
-    "text": "**Spaceballs: The New One** dropped a new trailer ahead of its April theatrical release, reuniting Rick Moranis, Bill Pullman, and Mel Brooks with newcomers Josh Gad, Keke Palmer, and Lewis Pullman — and opening with a deadpan spoof of the Dune films.\n\n**The Further Mis-Adventures of Cliff Booth** premieres on Netflix today, bringing Brad Pitt back as the stuntman from Once Upon a Time in Hollywood.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Spaceballs: The New One",
-      "url": "https://www.jpost.com/international/article-918934"
-     },
-     {
-      "text": "Cliff Booth on Netflix",
-      "url": "https://www.tvline.com/2350070/what-to-watch-december-23-2026-tv-shows-movies-streaming/"
-     }
-    ]
-   },
-   {
-    "title": "Around town, the final night for Troy's holiday lights.",
-    "text": "Lost Creek Reserve, Troy · Holiday Lights · final night Wed Dec 23, 6:00 to 9:00 PM · $10 per car, cash only"
-   },
-   {
-    "title": "From the science desk, hidden Antarctic life, synced time crystals, and liquid-crystal memory.",
-    "text": "**Antarctic seabed sediments** are far livelier than their frozen reputation suggests. Researchers from Universidad Complutense de Madrid, IRSA-CNR Verbania, and the University of Genoa used environmental DNA from the Ross Sea floor to uncover a remarkably diverse web of microscopic sediment-dwelling animals called meiofauna, challenging the view that polar cold strips marine diversity to a bare minimum.\n\n**Three time crystals** arranged side by side on a semiconductor chip have locked into a shared rhythm above 10 gigahertz. Physicists at Berlin's Paul-Drude-Institut and Argentina's Centro Atómico Bariloche showed that the self-oscillating systems sense one another and synchronize, with laser power steering their alignment.\n\n**Liquid crystals**, the century-old phase of matter inside everyday screens, could help computers remember and calculate in the same material. University of Colorado Boulder physicists led by Ivan Smalyukh used light to write and reconfigure microscopic defect patterns that persist without power, pointing toward energy-efficient nonvolatile storage.",
-    "links": [
-     {
-      "text": "Antarctic seabed DNA",
-      "url": "https://phys.org/news/2026-12-dna-reveals-wealth-tiny-animals.html"
-     },
-     {
-      "text": "Synchronized time crystals",
-      "url": "https://phys.org/news/2026-12-crystals-chip-rhythm.html"
-     },
-     {
-      "text": "Liquid crystal memory",
-      "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html"
-     }
-    ]
-   },
-   {
-    "title": "Two islands separated by two miles and nearly a full day.",
-    "text": "In the middle of the Bering Strait, **the Diomede Islands** sit just 2.4 miles apart — Russia's Big Diomede to the west and Alaska's Little Diomede to the east — yet the International Date Line threads straight between them. Because Big Diomede runs 21 hours ahead of its neighbor, locals call them Tomorrow Island and Yesterday Island, making Little Diomede one of the few places on Earth where you can stand on American soil and look across the water at tomorrow.",
-    "links": [
-     {
-      "text": "Yesterday and Tomorrow Islands",
-      "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "A chemist and a chef walk into a kitchen on Christmas Eve. The chef asks for a pinch of salt; the chemist hands over sodium chloride and warns that it is 100% volatile if you forget the chlorine. This is why nobody invites the science officer to glaze the ham."
    }
   ]
  }
