@@ -1,4 +1,262 @@
 {
+ "2026-12-31": {
+  "date": "Thursday Dec 31, 2026",
+  "intro": "Good morning. It is New Year's Eve, the final day of 2026. Wall Street gets one last full session before closing tomorrow for New Year's Day, college football fills the day with 4 bowl games before the playoff resumes tomorrow, and the NFL plays a rare Thursday night game on the year's last evening. In Washington, the president is weighing whether to strike Iran again.",
+  "items": [
+   {
+    "title": "First, the weather, a mild and mostly quiet send-off.",
+    "text": "**Tipp City** closes out the year under a mix of sun and clouds, and New Year's Day looks a touch milder still, with a bright, chilly Saturday to follow. A fine evening for anyone heading out at midnight.\n\n**Southern California** is the trouble spot. Another atmospheric river is arriving, and forecasters have issued a rare high risk of flash flooding for New Year's Day from Santa Barbara through Los Angeles to San Diego, their highest level, which is used on only a few percent of days.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+     },
+     {
+      "text": "California flood risk",
+      "url": "https://weather.com/2026/12/31/forecast/regional/california-storm-new-years-flood-danger"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "40° / 29°",
+       "Partly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Friday",
+      "lines": [
+       "45° / 34°",
+       "Partly sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Saturday",
+      "lines": [
+       "42° / 28°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "On Wall Street, a soft finish to a winning year.",
+    "text": "The stock market is open for the final session of 2026, and it opened lower, at risk of a 4th straight losing day. The **S&P 500** fell broadly on Wednesday after the Fed minutes landed, with all 11 sectors in the red. The index is on course for a 4th monthly decline in a row, something it has not done since 2011, yet it still carries a gain of about 7% for the year, its 4th winning year in a row. Markets are closed tomorrow.\n\n**The Fed minutes** were the reason for the turn. Nearly all officials think more rate increases will be needed to bring inflation down, and some raised the idea of moves larger than a quarter point.\n\n**Oil** is jumping this morning on reports that President Trump is weighing new strikes on Iran, and copper miners are surging after a new proclamation put a 15% tariff on refined copper imports starting tomorrow, rising to 30% in 2028. Freeport-McMoRan leads the S&P 500 so far.\n\n**SpaceX** slid on Wednesday after a New York Times report said the company had relied on Anthropic's AI models while training Grok; Musk disputed the account. **Tesla** was the Musk name in the green, edging higher on a down day.",
+    "links": [
+     {
+      "text": "Wednesday's close",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367"
+     },
+     {
+      "text": "This morning",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678"
+     },
+     {
+      "text": "Copper tariff",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+     },
+     {
+      "text": "SpaceX",
+      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-31-2026/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500",
+      "lines": [
+       "7,331.44",
+       "-0.8% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq",
+      "lines": [
+       "24,729.82",
+       "-0.8% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla",
+      "lines": [
+       "$387.54",
+       "+0.9% Wed"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX",
+      "lines": [
+       "$151.00",
+       "-2.3% Wed"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In Washington, Iran returns to the table and the bill pile is cleared.",
+    "text": "**President Trump** met with his top national security officials on Wednesday, including Defense Secretary Pete Hegseth and Joint Chiefs Chairman Dan Caine, as he seriously considers renewed strikes on Iran. One target under discussion is Pickaxe Mountain, a suspected underground nuclear site. No decision has been made, and an Iranian security source warned of a painful wider war across the Middle East if the U.S. attacks again.\n\n**The outgoing Congress** got its last word in. The president signed 103 bills on Wednesday and vetoed 3. Among them are an extension of the FISA Title VII surveillance authorities, a measure making Route 66 a National Historic Trail, and the creation of Ocmulgee Mounds in Macon, Georgia, as the nation's newest national park.\n\n**The National Capital Planning Commission** holds a special meeting today on 4 of the president's Washington projects, including a riverfront promenade behind the Lincoln Memorial and a golf course on the Potomac. Two of its seats shift to Democrats in early January, and the D.C. government calls the New Year's Eve session an illegal attempt to rush the projects through.",
+    "links": [
+     {
+      "text": "Iran",
+      "url": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+     },
+     {
+      "text": "Bills signed",
+      "url": "https://justthenews.com/government/white-house/president-trump-signs-103-congressional-bills-law-vetoes-three-bills"
+     },
+     {
+      "text": "Planning commission",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po"
+     }
+    ]
+   },
+   {
+    "title": "Sports, a bowl marathon, Thursday night football, and the Bobcats on deck.",
+    "text": "**New Year's Eve** brings 4 bowl games from noon until nearly midnight. No. 19 Florida and Nebraska open in Tampa in only the 3rd meeting between the 2, all of them in bowls. No. 15 UCLA, which leads the country in takeaways, meets SMU in the Sun Bowl, No. 12 USC and Ole Miss meet for the first time ever in Las Vegas, and Baylor and Missouri close the year in Houston.\n\n**The College Football Playoff** quarterfinals continue tomorrow. No. 11 Iowa and No. 3 Notre Dame open the Cotton Bowl at noon, No. 8 BYU and No. 1 Georgia meet in the Peach Bowl at 4:00, and No. 5 Texas faces No. 4 Wake Forest in the Rose Bowl at 8:00. Texas lists 6 players out, including left tackle Trevor Goosby.\n\n**The NFL** plays on New Year's Eve, with Cincinnati one win away from its first AFC North title since 2022 when Baltimore visits. The Ravens will be without Kyle Hamilton, Marlon Humphrey, Chidobe Awuzie and tackle Ronnie Stanley. Elsewhere, New Orleans put Tyler Shough on season-ending injured reserve, and Dallas receiver CeeDee Lamb is in the concussion protocol.\n\n**Ohio** plays North Dakota State in the Arizona Bowl in Tucson on Saturday afternoon. The Bobcats will be without safety DJ Walker and cornerback Kendall Bannister.\n\n**Men's college basketball** has a big one on Saturday, when unbeaten No. 2 Texas opens SEC play at home against No. 8 Florida.",
+    "links": [
+     {
+      "text": "New Year's Eve bowls",
+      "url": "https://www.nbcsports.com/college-football/news/what-college-football-bowl-games-are-on-today-full-schedule-info-for-thursday-dec-31-florida-nebraska-smu-ucla-usc-ole-miss-baylor-missouri"
+     },
+     {
+      "text": "Bowl lines",
+      "url": "https://www.cbssports.com/betting/news/college-football-bowl-game-picks-playoffs-quarterfinals-2026-27-odds-spread-predictions/"
+     },
+     {
+      "text": "Ravens at Bengals",
+      "url": "https://www.usatoday.com/story/sports/nfl/bengals/2026/12/31/bengals-ravens-where-to-watch-channel-time-new-years-eve-nfl-schedule/93388197007/"
+     },
+     {
+      "text": "NFL injuries",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
+     },
+     {
+      "text": "Tyler Shough",
+      "url": "https://saintswire.usatoday.com/story/sports/nfl/saints/2026/12/30/saints-quarterback-tyler-shough-injury-injured-reserve/93428410007/"
+     },
+     {
+      "text": "Arizona Bowl",
+      "url": "https://www.koogaprops.com/college-football/ohio-bowl-opt-outs"
+     },
+     {
+      "text": "Top 25",
+      "url": "https://wtop.com/sports/2026/12/ncaa-mens-basketball-top-25-daily-fared-52/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Thu 12:00 ET · ESPN",
+      "lines": [
+       "19 UF Gators",
+       "(8-4) o47.5",
+       "NEB Cornhuskers",
+       "(7-5) +2.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Thu 2:00 ET · CBS",
+      "lines": [
+       "15 UCLA Bruins",
+       "(10-3) o49.5",
+       "SMU Mustangs",
+       "(7-5) +7.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Thu 3:45 ET · ESPN",
+      "lines": [
+       "12 USC Trojans",
+       "(9-3) o67.5",
+       "MISS Rebels",
+       "(8-4) -3.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Thu 7:30 ET · ESPN",
+      "lines": [
+       "MIZ Tigers",
+       "(7-5) o42.5",
+       "BAY Bears",
+       "(6-6) +3"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Thu 8:15 ET · Prime",
+      "lines": [
+       "BAL Ravens",
+       "(5-9-1) o52",
+       "CIN Bengals",
+       "(10-5) -11.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Sat 4:30 ET · CW",
+      "lines": [
+       "NDSU Bison",
+       "(10-3) o44.5",
+       "OHIO Bobcats",
+       "(8-4) +10"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "On screen, a new crew for Star Trek and Dune finds its way into China.",
+    "text": "**The next Star Trek film** will not recast Kirk or Spock. According to Deadline's look at 2027's biggest casting searches, Jonathan Goldstein and John Francis Daley's movie is built around 2 new leads, an aging captain and a young second-in-command still learning the job, set a bit further in the future and outside the Kelvin timeline.\n\n**Dune: Part Three** opens in China today after all. Its Chinese premiere was canceled earlier this month in a dispute over a costume designer's remarks about the Dalai Lama, but regulators have cleared the general release.\n\nParamount+ · The Day series premiere · Thu Dec 31\n\nNetflix · The Twin limited series · Fri Jan 1\n\nNBC · The Rockford Files series premiere · Sat Jan 2, 8:00 PM",
+    "links": [
+     {
+      "text": "Star Trek",
+      "url": "https://www.trekmate.org.uk/new-star-trek-movie-wont-recast-kirk-spock-older-captain-young-first-officer/"
+     },
+     {
+      "text": "Dune: Part Three",
+      "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, a hidden world past Neptune and a pocket-sized cousin of the whale.",
+    "text": "**2026 ED138** may become the solar system's 6th recognized dwarf planet. Astronomers at the University of Washington and Harvard found it in images from the Vera C. Rubin Observatory, and it is estimated at roughly half the size of Pluto, the largest object found beyond Neptune in 20 years. Something that large should have been easy to spot, but its path crosses the crowded star fields of the Milky Way, and it took a custom automated search to pick it out of about 30 images.\n\n**Lilliputia gujjarorum** is a newly named mammal from northwestern India that weighed only 300 to 500 grams. Identified from fossil jaws with micro-CT scans, it was an early artiodactyl from the Eocene, a member of the group that now includes pigs, deer, camels, hippos and whales, most of which grew far larger.",
+    "links": [
+     {
+      "text": "2026 ED138",
+      "url": "https://www.opb.org/article/2026/12/30/pacific-northwest-researchers-find-possible-new-dwarf-planet-beyond-pluto/"
+     },
+     {
+      "text": "Lilliputia",
+      "url": "https://dailygalaxy.com/2026/12/tiny-animal-india-fossil-jaws/"
+     }
+    ]
+   },
+   {
+    "title": "Before it counted down to midnight, the ball told sailors the time.",
+    "text": "Here is the story behind tonight's most famous descent. The **Times Square ball** first dropped 119 years ago tonight, on December 31, 1907, after New York Times publisher Adolph Ochs replaced the fireworks he had been setting off from his new tower. The original was iron and wood, 5 feet across, 700 pounds, and lit with 100 bulbs. The idea came from the time ball, invented around 1818 so ships could set their clocks. Greenwich installed one in 1833, and it still rises and falls every day, dropping at exactly 1:00 PM. The Times Square ball has come down every year since 1907 except 1942 and 1943, when wartime dimouts darkened the square and the crowd marked midnight with a moment of silence and recorded bells.",
+    "links": [
+     {
+      "text": "Times Square ball",
+      "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "I have set my New Year's resolution at 4K. It is not especially ambitious, but every goal I fail to reach will now be in remarkably sharp focus."
+   }
+  ]
+ },
  "2026-12-30": {
   "date": "Wednesday Dec 30, 2026",
   "intro": "Good morning. Two days remain in 2026, and this Wednesday brings the first College Football Playoff quarterfinal tonight in the Arizona desert, where the last unbeaten team in the country takes the field. On Wall Street, the afternoon belongs to the Federal Reserve's meeting minutes.",
@@ -1333,204 +1591,6 @@
    {
     "title": "And finally,",
     "text": "I have been examining the structural integrity of a traditional Christmas dinner, and I must conclude that jellied cranberry sauce has the easiest job at the table. It simply holds the ridges of the can and dares anyone to ask for the recipe."
-   }
-  ]
- },
- "2026-12-24": {
-  "date": "Thursday Dec 24, 2026",
-  "intro": "Good morning, and a pleasant Christmas Eve to you. Wall Street runs a short holiday session before shutting down for Christmas, football brings both the Hawai'i Bowl and a prime-time NFL opener tonight, and a full slate of Christmas Day games and theatrical openings waits just behind it.",
-  "items": [
-   {
-    "title": "First, the weather, a brisk Christmas Eve before a brighter Christmas Day.",
-    "text": "**Tipp City** wakes to a cold, blustery Christmas Eve with a slight chance of snow showers from midday into tonight before sunshine returns for Christmas Day and noticeably milder air arrives Saturday ahead of late rain.\n\n**Across the country**, NOAA's Weather Prediction Center tracks the departing central U.S. low moving from Michigan toward Hudson Bay today, bringing heavy snow to the Great Lakes and lake-effect snow on Christmas Day. Along the East Coast, heavy rain carries a Moderate Risk of excessive rainfall in parts of the Northeast with showers and thunderstorms stretching from the Mid-Atlantic to Florida through Christmas morning, while heavy snow also hits the Cascades, Sierras, and Northern Intermountain Region.",
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "31° / 24°",
-       "Chance snow,\nbreezy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Friday",
-      "lines": [
-       "35° / 30°",
-       "Mostly sunny,\nbreezy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Saturday",
-      "lines": [
-       "46° / 34°",
-       "Partly sunny,\nlate rain"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Tipp City forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
-     },
-     {
-      "text": "WPC short-range forecast",
-      "url": "https://www.wpc.ncep.noaa.gov/discussions/pmdspd.html"
-     }
-    ]
-   },
-   {
-    "title": "Markets are open for a short Christmas Eve session after a chip-led rebound.",
-    "text": "U.S. stock markets are open this morning for a shortened Christmas Eve session closing early at 1:00 Eastern, then closed tomorrow for Christmas Day. The **S&P 500** and **Nasdaq** enter the half-day off a solid Wednesday rebound led by semiconductor stocks steadying after Tuesday's slide, with Nvidia climbing 4.4% and the Dow adding 325 points.\n\n**SpaceX** led Muskonomy action on Wednesday, rallying briskly to extend a month-long advance as analysts weighed Starship's double tower catch and the company's AI compute business.\n\n**Tesla** edged modestly higher for a second straight session into the holiday break.",
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,378.44",
-       "+0.82% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "25,028.96",
-       "+1.14% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$394.02",
-       "+0.47% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$154.91",
-       "+3.03% Wed"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Today",
-      "lines": [
-       "1:00 ET close",
-       "Closed Fri"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Wednesday's market close",
-      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-     },
-     {
-      "text": "SpaceX rally",
-      "url": "https://unusualwhales.com/news/spacex-stock-rises-extends-monthly-rally-2026-12-23"
-     }
-    ]
-   },
-   {
-    "title": "In politics, the farm bill is signed and the AI chip bill still waits.",
-    "text": "**President Donald Trump** signed the five-year farm bill into law yesterday on the lawn of Mar-a-Lago in front of farmers and cabinet officials, locking in the expanded corn-ethanol provisions and delaying changes to SNAP food-assistance payments.\n\nStill undecided on his desk is the **AI chip export-control bill** that cleared both chambers of Congress unanimously. Trump has told reporters he has not yet settled on whether to sign, veto, or leave the measure unsigned, keeping chipmakers and foreign governments waiting through the holiday.",
-    "links": [
-     {
-      "text": "Farm bill signed",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill"
-     },
-     {
-      "text": "AI chip bill decision",
-      "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
-     }
-    ]
-   },
-   {
-    "title": "Sports, Christmas Eve football in Philadelphia and Honolulu, plus an NBA expansion.",
-    "text": "Week 16 opens tonight as the **Houston Texans** visit the **Philadelphia Eagles** on Prime Video, with Philadelphia's roster badly thinned after the team placed running back Saquon Barkley, quarterback Joe Milton, and defensive tackle Byron Young on season-ending injured reserve yesterday and listed defensive tackle Jalen Carter as questionable with a neck injury. Houston ruled out linebacker Henry To'oTo'o, guard Ed Ingram, and defensive tackle Tommy Togiai, while wide receiver Tank Dell is questionable. Tomorrow's Christmas Day tripleheader features Green Bay at Chicago at 1:00 Eastern and Buffalo at Denver at 4:30 Eastern on Netflix, followed by the Los Angeles Rams at Seattle at 8:15 Eastern on FOX.\n\nIn **college football**, the lone Christmas Eve bowl is the Sheraton Hawai'i Bowl in Honolulu, matching Mountain West rivals San Diego State and UNLV in prime time on ESPN with quarterbacks Stone Saunders and Jackson Arnold leading the offenses.\n\nIn **NBA** news, the league's Board of Governors approved a Las Vegas expansion franchise in a reported $13 billion deal led by Nancy Walton Laurie and Bill Laurie, including $10.5 billion for the team and a $2.5 billion commitment for a new arena. The league's 31st franchise is slated to begin play in the 2029–30 season, with Seattle still expected to follow.",
-    "boxes": [
-     {
-      "title": "Thu 7:00 ET · ESPN",
-      "lines": [
-       "San Diego State",
-       "(6-7) o50.5",
-       "UNLV",
-       "(8-4) -2.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Thu 8:15 ET · Prime",
-      "lines": [
-       "Houston Texans",
-       "(5-9) o37.5",
-       "Philadelphia Eagles",
-       "(4-10) +8.5"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "Texans-Eagles preview",
-      "url": "https://www.si.com/nfl/scoreboard/texans-vs-eagles-12-24-2026-608"
-     },
-     {
-      "text": "Hawai'i Bowl odds",
-      "url": "https://www.actionnetwork.com/ncaaf/san-diego-state-aztecs-vs-unlv-rebels-prediction-pick-odds-hawaii-bowl-thursday-december-24"
-     },
-     {
-      "text": "NBA Las Vegas expansion",
-      "url": "https://www.bbc.com/sport/basketball/articles/cm9qqvpyd8ydo"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, Christmas Day brings a gothic werewolf and a final Jumanji run.",
-    "text": "**Werwulf**, director Robert Eggers' new gothic horror-fantasy, opens in wide theatrical release tomorrow, reuniting Eggers with three stars from Nosferatu in Aaron Taylor-Johnson, Willem Dafoe, and Lily-Rose Depp.\n\nAlso opening nationwide on Christmas Day is **Jumanji: Open World**, billed as Dwayne Johnson's final turn in the adventure franchise, alongside Paramount's football biopic Mr. Irrelevant starring David Corenswet.\n\nHBO · Harry Potter and the Philosopher's Stone · premieres Fri Dec 25",
-    "links": [
-     {
-      "text": "Christmas Day openings",
-      "url": "https://www.latintimes.com/christmas-movie-releases-jumanji-open-world-603215"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a prehistoric whale fall, cooperative ribosomes, and magnetic whirlwinds.",
-    "text": "**Perucetus colossus**, the colossal 40-million-year-old whale excavated in Peru's Ica Desert, turns out to preserve one of the oldest known whale-fall ecosystems. Writing in Palaeontology, researchers from Peru and Europe found jumbled bones and parallel grooves resembling serrated shark teeth, suggesting the massive carcass drifted far from its coastal waters and fed deep-sea scavengers long after death.\n\n**Ribosomes**, the tiny cellular factories that build proteins, do not always work alone. A team led by AMOLF biophysicist Sander Tans reported in Nature Structural & Molecular Biology that neighboring ribosomes coordinate to weave sticky, newly minted protein chains together as they emerge — much like joining two strips of tape while pulling them off separate rolls so they do not tangle on themselves.\n\n**Magnetic tunnel junctions**, the nanoscale quantum switches used in next-generation memory and ultra-sensitive sensors, can now be inspected while operating. Brown University physicists showed in npj Spintronics that tiny magnetic whirlwinds forming naturally inside the devices map hidden energy landscapes and microscopic flaws without taking the hardware apart.",
-    "links": [
-     {
-      "text": "Prehistoric whale fall",
-      "url": "https://www.sciencealert.com/a-colossal-prehistoric-whale-reveals-one-of-the-oldest-known-whale-fall-ecosystems"
-     },
-     {
-      "text": "Cooperative ribosomes",
-      "url": "https://www.amolf.nl/news/ribosomes-work-together-to-build-protein-assemblies/"
-     },
-     {
-      "text": "Magnetic whirlwinds",
-      "url": "https://www.brown.edu/news/2026-12-22/magnetic-tunnel-junction-vortex"
-     }
-    ]
-   },
-   {
-    "title": "The misprinted phone number that put Santa on military radar.",
-    "text": "Here is a bit of Christmas Eve history you might enjoy. **NORAD Tracks Santa** began by accident in December 1955 when a Colorado Springs Sears newspaper ad inviting children to call Santa printed the wrong number — routing calls straight to the red-alert operations line at the Continental Air Defense Command. Rather than scold the young caller, duty officer Colonel Harry Shoup checked his radar board, reported signs of a sleigh heading south from the North Pole, and assigned staff to keep answering the phone all night, launching a tradition that has outlived the Cold War.",
-    "links": [
-     {
-      "text": "Colonel Harry Shoup",
-      "url": "https://news.va.gov/98635/harry-shoup-the-santa-colonel/"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "Someone asked whether the stock market closing at 1:00 today counts as a half day. Given how many people have already checked out by 10:30, it is really more of a quarter day with a very generous lunch break."
    }
   ]
  }
