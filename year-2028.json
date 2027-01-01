@@ -1,0 +1,482 @@
+{
+  "year": 2028,
+  "updated": "2027-01-01T15:22:10Z",
+  "tz": "America/New_York",
+  "label_max": 40,
+  "days": {
+    "2027-12-25": [
+      {
+        "kind": "holiday",
+        "who": "Holiday",
+        "what": "Christmas Day"
+      }
+    ],
+    "2027-12-30": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2027-12-31": [
+      {
+        "kind": "holiday",
+        "who": "Holiday",
+        "what": "New Year's Eve"
+      }
+    ],
+    "2028-01-06": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-01-13": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-01-18": [
+      {
+        "kind": "event",
+        "who": "Event",
+        "what": "Jay's birthday"
+      }
+    ],
+    "2028-01-20": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-01-27": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-02-03": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-02-10": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-02-17": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-02-24": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-03-02": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-03-09": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-03-16": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-03-23": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-03-30": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-04-06": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-04-09": [
+      {
+        "kind": "event",
+        "who": "Event",
+        "what": "Lucy's birthday"
+      }
+    ],
+    "2028-04-13": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-04-20": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-04-27": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-05-04": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-05-11": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-05-13": [
+      {
+        "kind": "event",
+        "who": "Event",
+        "what": "Bob's birthday"
+      }
+    ],
+    "2028-05-18": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-05-25": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-06-01": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-06-08": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-06-15": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-06-22": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-06-29": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-07-06": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-07-13": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-07-20": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-07-27": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-08-03": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-08-10": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-08-17": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-08-24": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-08-26": [
+      {
+        "kind": "event",
+        "who": "Event",
+        "what": "Emily's birthday"
+      }
+    ],
+    "2028-08-31": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-09-07": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-09-14": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-09-21": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-09-28": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-10-05": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-10-12": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-10-19": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-10-26": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-11-02": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-11-09": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-11-16": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-11-23": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-11-30": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-12-07": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-12-14": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-12-21": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2028-12-28": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ],
+    "2029-01-04": [
+      {
+        "kind": "plan",
+        "who": "Bob",
+        "what": "Pool at the Eagles 3:30 PM ET, then $10 bar poker at Tony's",
+        "repeat": true
+      }
+    ]
+  }
+}

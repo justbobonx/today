@@ -1,4 +1,284 @@
 {
+ "2027-01-01": {
+  "date": "Friday Jan 1, 2027",
+  "intro": "Good morning, and happy new year. Welcome to 2027, a quiet holiday morning for Wall Street but a busy one for college football, with 3 playoff quarterfinals running from noon into the evening. Investors begin the year after a 4-day slide to close out 2026.",
+  "items": [
+   {
+    "title": "First, the weather, a cloudy start to January.",
+    "text": "**Tipp City** starts the year under a mostly cloudy sky, with light winds and no precipitation expected through Sunday. The weekend turns sunny, though the nights remain below freezing.\n\n**Southern California** is now in the thick of its storm. The National Weather Service confirmed that a tornado touched down in Altadena, and flash flooding has been reported across the region. The rain pushed Pasadena's Rose Parade to Saturday, the first postponement in 20 years.",
+    "links": [
+     {
+      "text": "Tipp City forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=39.9584&lon=-84.1722"
+     },
+     {
+      "text": "Southern California storm",
+      "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+     },
+     {
+      "text": "Rose Parade",
+      "url": "https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Today",
+      "lines": [
+       "45° / 30°",
+       "Mostly cloudy"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Saturday",
+      "lines": [
+       "42° / 28°",
+       "Sunny"
+      ],
+      "align": "center"
+     },
+     {
+      "title": "Sunday",
+      "lines": [
+       "44° / 33°",
+       "Mostly sunny"
+      ],
+      "align": "center"
+     }
+    ]
+   },
+   {
+    "title": "On Wall Street, the books close on 2026.",
+    "text": "The stock market is closed today for New Year's Day and reopens Monday morning. The closing figures shown are from Thursday, December 31, the last session of 2026. The **S&P 500** lost ground every day of the shortened final week, ending with a 4th straight losing month, but it still finished the year up 6.1%, its 4th annual gain in a row. The Nasdaq gained 5.4% for the year.\n\n**Travel stocks** took the hardest hit on Thursday as oil rose again on the possibility of new action against Iran. Norwegian Cruise Line was the S&P 500's biggest decliner, falling 5%, and several major airlines dropped about 4%. Anthropic was close behind, down nearly 6%, while Freeport-McMoRan led the index with a jump of nearly 13% ahead of the copper tariff.\n\n**Tesla** and SpaceX both bucked Thursday's decline with small gains. Tesla nevertheless finished 2026 down about 13%. Tomorrow it is expected to report its 4th-quarter and full-year deliveries, including the first Cybercab deliveries, which gives investors something concrete to weigh before trading resumes.\n\nThe **December jobs report** arrives next Friday, January 8, closing out the first full trading week of the new year. Before that, manufacturing surveys and job-openings data come out Tuesday, and the services survey follows on Thursday.",
+    "links": [
+     {
+      "text": "Thursday's close",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678"
+     },
+     {
+      "text": "Tesla deliveries",
+      "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2"
+     },
+     {
+      "text": "Week ahead",
+      "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "S&P 500 · Thu close",
+      "lines": [
+       "7,265.61",
+       "-0.9% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Nasdaq · Thu close",
+      "lines": [
+       "24,493.17",
+       "-1.0% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Tesla · Thu close",
+      "lines": [
+       "$389.99",
+       "+0.6% Thu"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "SpaceX · Thu close",
+      "lines": [
+       "$152.34",
+       "+0.9% Thu"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "In Washington, Iran on hold and a new tariff for Canada.",
+    "text": "**President Trump** said on Thursday evening that nothing is imminent against Iran, though he again accused the country of misbehaving. Earlier on Thursday, Iranian Foreign Minister Abbas Araghchi had warned that Iran's armed forces are ready to confront any new aggression.\n\n**Canadian passenger vehicles** will face a 35% U.S. tariff, up from 25%, under a proclamation the president signed Thursday. That is less than the 50% duty he had threatened. No exact start date has been given, and Prime Minister Mark Carney called the move unjustified and said Canada would respond quickly if it takes effect.\n\n**The National Capital Planning Commission** advanced the president's Washington construction plans after hours of public opposition on New Year's Eve. His proposed golf course passed by a vote of 7 to 4, but a federal judge's order still blocks that project.",
+    "links": [
+     {
+      "text": "Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o"
+     },
+     {
+      "text": "Canada tariffs",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+     },
+     {
+      "text": "Planning commission",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+     }
+    ]
+   },
+   {
+    "title": "Sports, 3 quarterfinals today and the NFL's weekend ahead.",
+    "text": "In the **Cotton Bowl**, No. 11 Iowa is without running back Kamari Moulton, wide receiver KJ Parker and defensive back Tyler Brown, but expects starting cornerback Deshaun Lee to play. No. 3 Notre Dame quarterback CJ Carr says he is fully healthy. In the Peach Bowl, No. 1 Georgia will have safety Rasean Dinkins available against No. 8 BYU. Tonight's Rose Bowl has interim coach Justin Kramer leading No. 4 Wake Forest against No. 5 Texas.\n\n**Ohio** had still not announced a starting quarterback for Saturday's Arizona Bowl as of Thursday evening. Nick Poulos was hurt in the regular-season finale, and freshman Levi Davis replaced him in that game.\n\n**USC** defensive end Luke Wafle has agreed to a new 2-year deal with the Trojans through 2028, according to ESPN. Air Force, meanwhile, extended longtime coach Troy Calhoun through 2032.\n\n**The NFL** resumes Week 17 tomorrow with Washington at Jacksonville and Kansas City at the Los Angeles Chargers, both on national television. The NFC North title is at stake Sunday when Detroit visits Chicago, and the Broncos and Patriots play Sunday night. Houston at Green Bay finishes the week Monday night.\n\n**Christian McCaffrey** is expected to sit out Sunday's game between the 49ers and Eagles with a kidney injury, according to NFL Network. Detroit running back Jahmyr Gibbs is day-to-day with what is considered a minor ankle injury after missing Thursday's practice, and he remains hopeful of playing against the Bears.\n\n**Tennessee** will give fans a replica of Nissan Stadium on Sunday, when Pittsburgh visits for the Titans' final game in the building.\n\nIn **men's college basketball**, Saturday also brings No. 1 Illinois to Wisconsin and No. 5 Michigan State to No. 20 Nebraska. Ohio, 10-3, plays at Bowling Green that afternoon.\n\n**The Lakers** moved closer to new ownership Thursday, when Josh Kushner and Bob Iger signed a definitive agreement to buy the team from Mark Walter for $12.5 billion. The NBA still has to approve the sale. Separately, the Warriors announced plans to retire Draymond Green's No. 23 jersey.\n\n**Nikita Kucherov**, the reigning NHL Most Valuable Player, is willing to sit out the rest of the season if necessary, a source close to him told ESPN. Tampa Bay suspended him without pay on Wednesday while it tries to trade him.",
+    "links": [
+     {
+      "text": "Cotton Bowl injuries",
+      "url": "https://en.as.com/ncaa/iowa-vs-notre-dame-injury-report-whos-out-for-the-goodyear-cotton-bowl-classic-game-f202701-n/"
+     },
+     {
+      "text": "Peach Bowl",
+      "url": "https://www.espn.com/college-football/story/_/id/50933046/georgia-rasean-dinkins-available-cfp-matchup-vs-byu"
+     },
+     {
+      "text": "Rose Bowl",
+      "url": "https://www.espn.com/college-football/story/_/id/50925441/college-football-playoff-unconventional-bowl-coaches"
+     },
+     {
+      "text": "Arizona Bowl",
+      "url": "https://www.cbssports.com/college-football/news/north-dakota-state-makes-bowl-debut-vs-ohio-in-arizona-bowl/"
+     },
+     {
+      "text": "USC",
+      "url": "https://www.espn.com/college-football/story/_/id/50938113/sources-usc-wafle-agrees-new-2-year-deal-2028"
+     },
+     {
+      "text": "Lions and Bears",
+      "url": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting"
+     },
+     {
+      "text": "Christian McCaffrey",
+      "url": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles"
+     },
+     {
+      "text": "Jahmyr Gibbs",
+      "url": "https://www.rotoballer.com/player-news"
+     },
+     {
+      "text": "Titans",
+      "url": "https://www.espn.com/nfl/story/_/id/50935269/nissan-stadium-final-game-replica"
+     },
+     {
+      "text": "College basketball",
+      "url": "https://www.espn.com/mens-college-basketball/schedule"
+     },
+     {
+      "text": "Lakers",
+      "url": "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/"
+     },
+     {
+      "text": "Draymond Green",
+      "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey"
+     },
+     {
+      "text": "Nikita Kucherov",
+      "url": "https://www.nhl.com/news/tampa-bay-lightning-in-uncharted-territory-without-nikita-kucherov"
+     }
+    ],
+    "boxes": [
+     {
+      "title": "Fri 12:00 ET · TNT",
+      "lines": [
+       "11 IOWA Hawkeyes",
+       "(11-2) o44.5",
+       "3 ND Fighting Irish",
+       "(11-1) -10"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Fri 4:00 ET · ABC/ESPN",
+      "lines": [
+       "8 BYU Cougars",
+       "(11-2) o49.5",
+       "1 UGA Bulldogs",
+       "(12-1) -17.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Fri 8:00 ET · ESPN",
+      "lines": [
+       "5 TEX Longhorns",
+       "(11-3) o45.5",
+       "4 WAKE Demon Deacons",
+       "(12-1) +3.5"
+      ],
+      "align": "left"
+     },
+     {
+      "title": "Sat 4:30 ET · CW",
+      "lines": [
+       "OHIO Bobcats",
+       "(8-4) o44.5",
+       "NDSU Bison",
+       "(10-3) -10"
+      ],
+      "align": "left"
+     }
+    ]
+   },
+   {
+    "title": "On screen, a New Year's horror opening and a reassembled monster.",
+    "text": "**Pendulum** opens in theaters today. Mark Heyman's horror film stars Joseph Gordon-Levitt and Phoebe Dynevor as a grieving couple who retreat to New Mexico, where Jacki Weaver plays the leader of a spiritual group.\n\n**Frankenstein: The Reborn Cut** arrives on Netflix today. Guillermo del Toro's extended version restores about 8 and a half minutes of footage and comes with his commentary; until now, this cut had been available only in the Criterion Collection's physical edition.\n\nNetflix · The Twin limited series · Fri Jan 1\n\nNBC · The Rockford Files series premiere · Sat Jan 2, 8:00 PM",
+    "links": [
+     {
+      "text": "Pendulum",
+      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/"
+     },
+     {
+      "text": "Frankenstein",
+      "url": "https://variety.com/2026/artisans/news/guillermo-del-toro-frankenstein-the-reborn-cut-january-1236976334/"
+     }
+    ]
+   },
+   {
+    "title": "Around the area, 2 wine tastings in Troy.",
+    "text": "**Gary's on Main**, formerly The Cellar, will host a guided tasting of 7 new wines from Italy and Spain with VineCraft Selections in Troy on Wednesday, January 13, from 7:00 to 9:00 PM. It costs $20 per person, and tickets are available in the store or online. The seated tasting starts promptly at 7:00.\n\n**The Links Golf Social** in Troy will hold a winter wine tasting with VineCraft Selections on Saturday, January 16, from 4:00 to 7:00 PM. Five wines can be sampled for $15 per person, and no reservation is needed.",
+    "links": [
+     {
+      "text": "Gary's on Main",
+      "url": "https://www.vinecraftselections.com/calendar/new-wines-of-italy-spain-wine-tasting-at-garys-on-main"
+     },
+     {
+      "text": "The Links Golf Social",
+      "url": "https://www.vinecraftselections.com/calendar/winter-wine-tasting-at-the-links-golf-social"
+     }
+    ]
+   },
+   {
+    "title": "From the science desk, a sponge that saves eggs and a fruit that tricks the tongue.",
+    "text": "**A sponge soaked in hydrogel** protected eggs dropped from a height of 13 meters, about 4 stories. Researchers used the material as a lining only 1 centimeter thick, and 5 of 6 eggs survived, while every comparison material failed. The gel stiffens when struck suddenly and barely rebounds, reducing the peak force by more than 3 quarters compared with plain sponge. The remaining problem is that microbes grow in it over time.\n\n**Thaumatin**, a protein from a West African fruit, is more than 100,000 times sweeter than table sugar, molecule for molecule. It is also far too large to fit into the pocket where the human sweet taste receptor normally binds sugar. Scientists at Columbia University have now mapped how it works anyway. The protein attaches to several places on the outside of the receptor and causes it to close, which switches the receptor on.\n\n**El Niño** is expected to persist at least through March, according to the World Meteorological Organization, which calls this the strongest such event since modern records began in 1950. There is an 80% chance it will last until May. Its effects on heat and rainfall are expected to outlast its peak.",
+    "links": [
+     {
+      "text": "Hydrogel sponge",
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
+     },
+     {
+      "text": "Thaumatin",
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
+     },
+     {
+      "text": "El Niño",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+     }
+    ]
+   },
+   {
+    "title": "Shakespeare's early career came with a collections problem.",
+    "text": "Here is a discovery for anyone resolving to pay off debts this year. Benjamin Breen, a historian at the University of California, Santa Cruz, has found a previously unknown 1593 lawsuit against **William Shakespeare**, described in the record as a yeoman of London, for failing to pay a debt of £40. That was roughly 2 years' salary for a craftsman. What convinced Breen that this was the playwright was the list of co-defendants, which included Richard Burbage, the actor believed to have first played Hamlet. The case fills a gap in Shakespeare's biography, because very little documentation shows whom he worked with during those years.",
+    "links": [
+     {
+      "text": "Shakespeare",
+      "url": "https://gizmodo.com/historian-finds-unknown-lawsuit-against-shakespeare-filling-a-crucial-gap-in-his-life-story-2000859022"
+     }
+    ]
+   },
+   {
+    "title": "And finally,",
+    "text": "Many Americans will eat black-eyed peas today for good luck. I consider this an unfair distribution of responsibility, since the peas have never been issued a calendar and do not appear to know what year it is."
+   }
+  ]
+ },
  "2026-12-31": {
   "date": "Thursday Dec 31, 2026",
   "intro": "Good morning. It is New Year's Eve, the final day of 2026. Wall Street gets one last full session before closing tomorrow for New Year's Day, college football fills the day with 4 bowl games before the playoff resumes tomorrow, and the NFL plays a rare Thursday night game on the year's last evening. In Washington, the president is weighing whether to strike Iran again.",
@@ -1387,210 +1667,6 @@
    {
     "title": "And finally,",
     "text": "Why did the calendar feel so exhausted on December 26? Because its days were officially numbered."
-   }
-  ]
- },
- "2026-12-25": {
-  "date": "Friday Dec 25, 2026",
-  "intro": "Good morning, and Merry Christmas. Markets are closed today after wrapping up a second straight winning week, while the holiday brings an NFL tripleheader from afternoon into prime time and the Christmas Day debut of HBO's new Harry Potter series.",
-  "items": [
-   {
-    "title": "First, the weather, a bright, breezy Christmas before weekend rain and snow.",
-    "text": "**Tipp City** gets a crisp, mostly sunny Christmas Day with a brisk southwest breeze before milder air moves in Saturday ahead of a rain-and-snow mix arriving late Saturday night and lingering through Sunday.\n\n**Across the country**, NOAA's Weather Prediction Center is tracking active holiday weather on both coasts. A potent cold front sweeping off the East Coast is flipping New England rain briefly to snow before clearing, while heavy lake-effect snow bands pound western New York — with the Buffalo metro facing 12 to 20 inches — and much colder air drops highs across central and northern Florida by 20 to 25 degrees below normal. Out West, heavy coastal rain and high-elevation snow continue across the Cascades, Sierra Nevada, and Northern Intermountain Region.",
-    "boxes": [
-     {
-      "title": "Today",
-      "lines": [
-       "35° / 30°",
-       "Mostly sunny,\nbreezy"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Saturday",
-      "lines": [
-       "46° / 33°",
-       "Mostly cloudy,\nlate rain/snow"
-      ],
-      "align": "center"
-     },
-     {
-      "title": "Sunday",
-      "lines": [
-       "40° / 27°",
-       "Rain and snow"
-      ],
-      "align": "center"
-     }
-    ],
-    "links": [
-     {
-      "text": "Weather Prediction Center",
-      "url": "https://www.wpc.ncep.noaa.gov/discussions/pmdspd.html"
-     }
-    ]
-   },
-   {
-    "title": "Markets are closed for Christmas after a second straight winning week.",
-    "text": "U.S. stock markets are closed today for Christmas Day and reopen Monday morning, capping a shortened holiday week on a steady note. Both the **S&P 500** and **Nasdaq** finished Thursday's 1:00 Eastern half-day session higher to log a second consecutive weekly gain, leaving the S&P 500 back within 5% of its all-time high and opening the Santa Claus rally window in the green.\n\n**SpaceX** ticked modestly higher into the break to finish the shortened week in positive territory, as the company highlighted that 9.2 million American children received two SpaceX shares apiece in Trump Accounts — one from the company and one from Elon Musk.\n\n**Tesla** slipped marginally in light Christmas Eve trading to end the week nearly flat.",
-    "boxes": [
-     {
-      "title": "S&P 500",
-      "lines": [
-       "7,430.93",
-       "+0.71% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Nasdaq",
-      "lines": [
-       "25,187.15",
-       "+0.63% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "TSLA",
-      "lines": [
-       "$393.52",
-       "-0.13% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "SPCX",
-      "lines": [
-       "$155.15",
-       "+0.15% Thu"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Today",
-      "lines": [
-       "Closed",
-       "Reopens Mon"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "AP market wrap",
-      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-dcbd87ad2f33878336d558458af1d023"
-     },
-     {
-      "text": "Elon Musk Brief",
-      "url": "https://elonmuskbrief.com/"
-     }
-    ]
-   },
-   {
-    "title": "In politics, Trump will sign the AI chip bill while the defense bill stalls.",
-    "text": "**President Donald Trump** ended the wait on the unanimous AI chip export-control bill Thursday at Mar-a-Lago, saying he plans to sign the measure restricting advanced chip shipments to China despite earlier concerns about U.S.–China relations.\n\nOn Capitol Hill, the annual **defense policy bill** failed to clear Congress for the first time in 65 years after partisan disputes over the war in Iran deadlocked negotiations before lawmakers adjourned. House and Senate Democrats say they plan to advance their own version once the new Congress convenes in January.",
-    "links": [
-     {
-      "text": "AI chip bill",
-      "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill"
-     },
-     {
-      "text": "Stalled defense bill",
-      "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
-     }
-    ]
-   },
-   {
-    "title": "Sports, an NFL Christmas tripleheader with playoff stakes and key injuries.",
-    "text": "The **NFL** delivers three Christmas Day matchups across Netflix and FOX. Green Bay visits Chicago in the afternoon opener with running back Josh Jacobs and receiver Christian Watson both cleared to play, while the Bears welcome tight end Colston Loveland back after a three-week absence.\n\nThe late-afternoon centerpiece in **Denver** carries AFC top-seed implications as Buffalo visits a Broncos defense missing league tackle leader Alex Singleton, who is out for the rest of the regular season following an ankle procedure, alongside edge rusher Jonathon Cooper. Buffalo lists edge rusher Greg Rousseau as questionable.\n\nIn prime time, the **Los Angeles Rams** head to Seattle without receiver Davante Adams due to a hamstring injury and with edge rusher Myles Garrett listed as questionable, while the Seahawks ruled out running back Zach Charbonnet with a concussion.\n\n**College football** takes Christmas Day off before bowl season resumes Saturday with the Pinstripe Bowl between Virginia and Northwestern at noon Eastern on ABC and the Fenway Bowl matching James Madison and Pittsburgh at 2:00 Eastern on ESPN. Meanwhile, the transfer portal remains active, with Michigan quarterback Bryce Underwood among the headline names entering.",
-    "boxes": [
-     {
-      "title": "Fri 1:00 ET · Netflix",
-      "lines": [
-       "Green Bay Packers",
-       "(8-6) o48.0",
-       "Chicago Bears",
-       "(11-3) -3.5"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Fri 4:30 ET · Netflix",
-      "lines": [
-       "Buffalo Bills",
-       "(12-2) o52.5",
-       "Denver Broncos",
-       "(11-3) +3"
-      ],
-      "align": "left"
-     },
-     {
-      "title": "Fri 8:15 ET · FOX",
-      "lines": [
-       "Los Angeles Rams",
-       "(8-6) o39.0",
-       "Seattle Seahawks",
-       "(9-5) -3.5"
-      ],
-      "align": "left"
-     }
-    ],
-    "links": [
-     {
-      "text": "NFL Christmas injury report",
-      "url": "https://primetimesportstalk.com/nfl-christmas-games-injury-report/"
-     },
-     {
-      "text": "NFL Week 16 odds",
-      "url": "https://gridironandwine.com/nfl/games/odds/"
-     },
-     {
-      "text": "Bowl schedule",
-      "url": "https://collegefootballpass.com/bowl-schedule/"
-     }
-    ]
-   },
-   {
-    "title": "In entertainment, HBO's new Harry Potter series arrives on Christmas morning.",
-    "text": "**Harry Potter and the Philosopher's Stone**, HBO's live-action television adaptation of the seven-book fantasy series, debuted early this morning on HBO and HBO Max with a two-episode premiere. The eight-episode first season introduces an all-new lead trio in Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley.\n\nTheaters · Werwulf · opens today\n\nTheaters · Jumanji: Open World · opens today\n\nTheaters · Mr. Irrelevant · opens today",
-    "links": [
-     {
-      "text": "Harry Potter premiere",
-      "url": "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/"
-     }
-    ]
-   },
-   {
-    "title": "From the science desk, a methane enzyme snapshot, mineral-making proteins, and light-steered electrons.",
-    "text": "**Methyl-coenzyme M reductase**, the fragile microbial enzyme responsible for most biological methane production on Earth, has been captured in its active state for the first time after a nearly 40-year search. University of Michigan and SLAC National Accelerator Laboratory researchers reported in Nature that X-ray snapshots showed water replacing protein ligands at the enzyme's nickel center, revealing chemistry that could help scientists either curb or synthesize methane.\n\n**Mineral-building proteins** designed with AI at the University of Washington's Institute for Protein Design can steer crystal growth much the way collagen builds bone. In companion studies, researchers crafted nanoscale protein rings, tubes, and sheets that roughly triple in stiffness when filled with bone-like calcium phosphate, along with other proteins that direct metal oxides such as zinc oxide and hematite for potential sensors and computer chips.\n\n**Single-molecule electron switches** can now be redirected using only the color of light. Researchers from Shizuoka University, Kindai University, and RIKEN reported in Nature Communications that keeping a laser fixed on one spot and shifting its wavelength between 415 and 390 nanometers flipped escaping electrons from a ring into a two-lobed pattern — a step toward optical switches 1,000 to 1 million times faster than today's electronics.",
-    "links": [
-     {
-      "text": "Methane enzyme snapshot",
-      "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html"
-     },
-     {
-      "text": "Mineral-building proteins",
-      "url": "https://www.geekwire.com/?p=981927"
-     },
-     {
-      "text": "Light-steered electrons",
-      "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"
-     }
-    ]
-   },
-   {
-    "title": "The 12-year-old who unlocked the world's vanilla crop.",
-    "text": "Here is a bit of food history you might enjoy. Almost every vanilla pod sold today traces back to **Edmond Albius**, a 12-year-old enslaved boy on Réunion Island in 1841. For centuries, vanilla orchids refused to bear fruit outside their native Mexico because the bees that pollinate them never traveled abroad; Albius devised a swift thumb-and-splinter hand-pollination method that launched the global vanilla industry, yet he was never compensated and died nearly penniless.",
-    "links": [
-     {
-      "text": "Edmond Albius",
-      "url": "https://www.linnean.org/news/2019/10/16/edmond-albius"
-     }
-    ]
-   },
-   {
-    "title": "And finally,",
-    "text": "I have been examining the structural integrity of a traditional Christmas dinner, and I must conclude that jellied cranberry sauce has the easiest job at the table. It simply holds the ridges of the can and dares anyone to ask for the recipe."
    }
   ]
  }
